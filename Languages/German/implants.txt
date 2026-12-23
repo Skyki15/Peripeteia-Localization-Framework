@@ -1,0 +1,30 @@
+# German: implants
+
+Thermoptic Camo = Thermoptische Tarnung
+Makes you completely invisible to all enemies. = Macht dich für alle Feinde völlig unsichtbar.
+Puppeteer = Puppenspieler
+Grants control over characters without dialog options. = Gibt dir die Kontrolle über Personen, mit denen man nicht reden kann.
+Reflex enhancement = Reflexverstärkung
+Greatly decreases reaction time, experienced as a slow-motion effect. = Verkürzt die Reaktionszeit stark, spürbar als Zeitlupe.
+Regeneration = Regeneration
+Heals damage at a 1:1 energy to health ratio. = Heilt Schaden, 1 Energie für 1 Gesundheit.
+Enhanced Strength = Gesteigerte Kraft
+Allows picking up heavy objects, improves grip, throw strength and weapon handling. = Damit hebst du schwere Gegenstände auf, greifst fester zu, wirfst weiter und führst Waffen ruhiger.
+Enhanced mobility = Gesteigerte Beweglichkeit
+Increases all movement speed to 150%. Allows for higher jumps at a higher energy cost. = Du bewegst dich mit 150% Tempo. Höhere Sprünge kosten mehr Energie.
+Enhanced awareness = Gesteigerte Wahrnehmung
+Displays additional information about highlighted characters and items. = Zeigt mehr über Personen und Gegenstände an, die du ansiehst.
+Ballistic Reinforcement = Kugelschutz
+A fraction of incoming damage is turned into energy drain. = Ein Teil des Schadens kostet Energie statt Gesundheit.
+Mid-air boost = Schub in der Luft
+Always active, passive effect. Servos allow you to perform a single jump mid-fall, nullifying potential damage. = Immer aktiv. Servos erlauben dir einen Sprung mitten im Fallen, der den Sturzschaden verhindert.
+Silent step = Lautloser Schritt
+Nullifies all noise made while walking and running. = Beim Gehen und Rennen bist du nicht zu hören.
+Nightvision = Nachtsicht
+Gives ability to see even in pitch black darkness. = Damit siehst du selbst in völliger Dunkelheit.
+Environmental Protection = Umweltschutz
+Nullifies the adverse effects of chemical agents and fire. = Schützt vor Kampfstoffen und Feuer.
+Dual wield = Beidhändig
+Allows you to carry two guns at the same time. Limits left hand dexterity. = Du kannst zwei Waffen zugleich führen. Die linke Hand wird dabei ungeschickter.
+Map Drone = Kartendrohne
+Releases a remote-controlled drone for getting your bearings and scouting. Shooting possible during operation. = Startet eine ferngesteuerte Drohne zum Umsehen und Auskundschaften. Schießen kannst du dabei weiterhin.

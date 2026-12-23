@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <AssemblyName>LocalizationFramework</AssemblyName>
+    <RootNamespace>LocalizationFramework</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <!-- Game install folder (this project lives in <game>\PeripeteiaMods\LocalizationFramework) -->
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildProjectDirectory)\..\..</GameDir>
+    <BepInExDir>$(GameDir)\BepInEx</BepInExDir>
+    <PluginDir>$(BepInExDir)\plugins\LocalizationFramework</PluginDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(BepInExDir)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(BepInExDir)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(BepInExDir)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(BepInExDir)\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(BepInExDir)\core\0Harmony.dll" Private="false" />
+    <!-- All generated game/Unity wrappers (Assembly-CSharp, UnityEngine.*, Il2CppSystem, ...) -->
+    <Reference Include="$(BepInExDir)\interop\*.dll" Private="false" />
+    <LanguageFile Include="Languages\**\*.txt" />
+  </ItemGroup>
+
+  <!-- After building, copy the plugin straight into BepInEx\plugins -->
+  <Target Name="CopyToPlugins" AfterTargets="Build" Condition="'$(SkipDeploy)' != 'true'">
+    <MakeDir Directories="$(PluginDir)" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(PluginDir)" />
+  </Target>
+
+  <!-- The language files too, but only those that are newer here: a file edited in the plugin folder is kept -->
+  <Target Name="CopyLanguages" AfterTargets="CopyToPlugins" Condition="'$(SkipDeploy)' != 'true'"
+          Inputs="@(LanguageFile)" Outputs="@(LanguageFile->'$(PluginDir)\Languages\%(RecursiveDir)%(Filename)%(Extension)')">
+    <Copy SourceFiles="@(LanguageFile)" DestinationFiles="@(LanguageFile->'$(PluginDir)\Languages\%(RecursiveDir)%(Filename)%(Extension)')" />
+  </Target>
+
+</Project>

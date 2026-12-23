@@ -1,0 +1,92 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+
+namespace LocalizationFramework;
+
+/// <summary>The language in use, its files, and the list of texts that still need a translation.</summary>
+internal static class Language
+{
+    public const string English = "English";
+    private const string NewTexts = "_new texts.txt";
+    private const int MostNewTexts = 3000;
+
+    public static readonly string Root = Path.Combine(Path.GetDirectoryName(typeof(Language).Assembly.Location) ?? ".", "Languages");
+
+    /// <summary>Null while the game stays English.</summary>
+    public static Words Words { get; private set; }
+
+    private static string _folder;
+    private static readonly HashSet<string> Listed = new(StringComparer.OrdinalIgnoreCase);
+    private static readonly List<string> Fresh = new();
+    private static long _nextSave;
+
+    /// <summary>English, and every folder in "Languages".</summary>
+    public static string[] Available()
+    {
+        var folders = Directory.Exists(Root) ? Directory.GetDirectories(Root).Select(Path.GetFileName) : Enumerable.Empty<string>();
+        return new[] { English }.Concat(folders.Where(f => !f.Equals(English, StringComparison.OrdinalIgnoreCase)).OrderBy(f => f, StringComparer.OrdinalIgnoreCase)).ToArray();
+    }
+
+    public static void Load(string name)
+    {
+        SaveNewTexts();
+        Words = null;
+        Listed.Clear();
+        if (name.Equals(English, StringComparison.OrdinalIgnoreCase))
+        {
+            Plugin.L.LogInfo("Language: English (the game's own texts)");
+            return;
+        }
+        try
+        {
+            _folder = Path.Combine(Root, name);
+            var files = Directory.GetFiles(_folder, "*.txt").OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray();
+            var words = new Words { Missing = AddNewText };
+            foreach (var file in files) words.Read(Path.GetFileName(file), File.ReadAllLines(file));
+            Words = words;
+            Plugin.L.LogInfo($"Language: {name}, {words.Count} texts and {words.PatternCount} lines with gaps from {files.Length} files" +
+                (words.SpecialLetters.Count == 0 ? "" : ", special letters: " + string.Join(" ", words.SpecialLetters.OrderBy(c => c))));
+            foreach (var problem in words.Problems.Take(20)) Plugin.L.LogWarning(problem);
+            if (words.Problems.Count > 20) Plugin.L.LogWarning($"... and {words.Problems.Count - 20} more lines that can't be used");
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException)
+        {
+            Plugin.L.LogError($"The files of \"{name}\" can't be read, so the game stays English: {e.Message}");
+        }
+    }
+
+    private static void AddNewText(string text)
+    {
+        if (text.Contains(" = ") || text.StartsWith('#')) return; // couldn't be read back from the file
+        if (!Plugin.ListNewTexts.Value || Listed.Count >= MostNewTexts || !Listed.Add(Words.Numberless(text))) return;
+        Fresh.Add(Words.AsLine(text));
+    }
+
+    /// <summary>Now and then while playing: adds what is new to the list (what's in it already is never touched).</summary>
+    public static void Tick()
+    {
+        if (Fresh.Count == 0 || Environment.TickCount64 < _nextSave) return;
+        _nextSave = Environment.TickCount64 + 15000;
+        SaveNewTexts();
+    }
+
+    private static void SaveNewTexts()
+    {
+        if (Fresh.Count == 0 || _folder == null) return;
+        try
+        {
+            var file = Path.Combine(_folder, NewTexts);
+            if (!File.Exists(file))
+                Fresh.InsertRange(0, new[]
+                {
+                    "# Texts the game has shown that have no translation yet. The mod adds them while you play.",
+                    "# Write the translation behind the = and it is used from the next start on.", ""
+                });
+            File.AppendAllLines(file, Fresh);
+        }
+        catch (Exception e) { Util.Warn("new texts", e); }
+        Fresh.Clear();
+    }
+}
