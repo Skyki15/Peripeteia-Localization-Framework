@@ -6,7 +6,7 @@ BepInEx mod for the game Peripeteia. Shows the game's texts in another language.
 
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
-Comes with German, Polish, Ukrainian, Brazilian Portuguese, Russian, Japanese and Korean (menus, prompts, items, implants, diary, notes, and the conversations, remarks, people and things of all levels). The game stays English until you click the flag on the main menu and choose another language. How to make your own translation is in [README.txt](README.txt).
+Comes with German, French, Italian, Spanish, Polish, Ukrainian, Brazilian Portuguese, Russian, Japanese, Simplified Chinese and Korean (menus, prompts, items, implants, diary, notes, and the conversations, remarks, people and things of all levels). The game stays English until you click the flag on the main menu and choose another language. How to make your own translation is in [README.txt](README.txt).
 
 ## Credits
 

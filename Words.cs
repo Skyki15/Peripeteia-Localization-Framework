@@ -24,20 +24,29 @@ internal sealed class Words
     private static readonly Regex Gap = new(@"\{([A-Za-z][A-Za-z0-9_]*)\}", RegexOptions.CultureInvariant);
     private const int MaxDepth = 4, MaxCache = 5000, MostLinesTogether = 12, ShortestStart = 8;
     private const string CutOff = "[...]";
+    /// <summary>A space at which no line may end.</summary>
+    public const char FixedSpace = '\u00A0';
 
     private readonly Dictionary<string, string> _whole = new(StringComparer.OrdinalIgnoreCase);
     private readonly HashSet<string> _untranslated = new(StringComparer.OrdinalIgnoreCase);
     private readonly List<Pattern> _patterns = new();
     private readonly Dictionary<string, string> _cache = new();
-    private int _kana, _hangul;
+    private int _letters, _kana, _hangul, _signs, _spaced, _close;
 
     /// <summary>Lines that can't be used, in words for whoever wrote the file.</summary>
     public readonly List<string> Problems = new();
     /// <summary>All letters in the translations that aren't plain English ones.</summary>
     public readonly HashSet<char> SpecialLetters = new();
-    /// <summary>Whether this is Japanese: only that is written with kana. Chinese uses many of the other signs too.</summary>
-    public bool Japanese => _kana > _hangul;
-    public bool Korean => _hangul > _kana;
+    /// <summary>Japanese, Korean or Chinese: their signs fill a whole square and are in none of the game's fonts.</summary>
+    public bool Asian => 4 * (_kana + _hangul + _signs) > _letters;
+    /// <summary>Chinese and Japanese share many signs, but only Japanese is written with kana between them.</summary>
+    public bool Chinese => Asian && _signs > 10 * (_kana + _hangul);
+    public bool Japanese => Asian && !Chinese && _kana > _hangul;
+    public bool Korean => Asian && !Chinese && _hangul > _kana;
+    /// <summary>French: "Qui es-tu ?", with a space before ? ! and :.</summary>
+    public bool Spaced => _spaced > _close;
+    /// <summary>Spanish: "¿Quién eres?", with a mark in front of the question as well.</summary>
+    public bool Opening => SpecialLetters.Contains('¿');
     /// <summary>Called once for every text that has no translation yet.</summary>
     public Action<string> Missing;
 
@@ -70,9 +79,15 @@ internal sealed class Words
             foreach (var c in Gap.Replace(translation, ""))
             {
                 if (c > '~') SpecialLetters.Add(c);
+                if (char.IsLetter(c)) _letters++;
                 if (c is >= '\u3041' and <= '\u30FA') _kana++;
                 else if (IsHangul(c)) _hangul++;
+                else if (c is >= '\u4E00' and <= '\u9FFF') _signs++;
             }
+            for (int i = 1; i < translation.Length; i++)
+                if ("?!:".IndexOf(translation[i]) < 0) { }
+                else if (translation[i - 1] == FixedSpace) _spaced++;
+                else if (char.IsLetter(translation[i - 1])) _close++;
             if (Gap.IsMatch(english)) AddPattern(file, number, english, translation);
             else if (_whole.TryGetValue(english, out var other) && other != translation)
                 Problems.Add($"{file}, line {number}: \"{Short(english)}\" has a different translation further up, that one is used");
@@ -159,11 +174,11 @@ internal sealed class Words
             if (next != other) sure = Math.Min(sure, Alike(next, other));
         }
         if (other == null) return null;
-        int fits = 0; // Japanese and Korean signs are twice as wide as other letters
+        int fits = 0; // Japanese, Chinese and Korean signs are twice as wide as other letters
         for (int width = 0; fits < other.Length && (width += IsAsian(other[fits]) ? 2 : 1) <= start.Length; fits++) { }
         if (sure >= ShortestStart) fits = Math.Min(fits, sure);
         if (fits == other.Length) return Framed(text, other);
-        int end = other.LastIndexOf(' ', fits); // between two words, and not longer than the English one; Japanese has no spaces
+        int end = other.LastIndexOf(' ', fits); // between two words, and not longer than the English one; Japanese and Chinese have no spaces
         return Framed(text, other[..(end < fits / 2 || IsAsian(other[fits]) && !IsHangul(other[fits]) ? fits : end)] + " " + CutOff);
     }
 
@@ -239,13 +254,23 @@ internal sealed class Words
         if (word == null) return null;
         char mark = trimmed[^1];
         if (mark == '.' && word.Length > 0 && ".?!…。？！".IndexOf(word[^1]) >= 0) return word + text[trimmed.Length..]; // it has its end already
-        if (word.Length > 0 && IsAsian(word[^1]) && !IsHangul(word[^1])) mark = "。：！？"[".:!?".IndexOf(mark)];
-        return word + mark + text[trimmed.Length..];
+        if (word.Length > 0 && (IsAsian(word[^1]) && !IsHangul(word[^1]) || Chinese && word[^1] > '~')) mark = "。：！？"[".:!?".IndexOf(mark)];
+        if (Opening && mark is '?' or '!' && "¿¡".IndexOf(word.TrimStart().FirstOrDefault()) < 0)
+            word = word.Insert(word.Length - word.TrimStart().Length, mark == '?' ? "¿" : "¡");
+        return word + (Spaced && mark != '.' ? FixedSpace.ToString() : "") + mark + text[trimmed.Length..];
     }
 
     private static bool IsAsian(char c) => c >= '\u2E80';
     /// <summary>Korean letters. That language has spaces between its words and ends its sentences with . ! ? like English.</summary>
     private static bool IsHangul(char c) => c is >= '\uAC00' and <= '\uD7A3';
+
+    /// <summary>
+    /// For the font White Rabbit (dialogues, prompts, HUD), which draws « and » like ": straight marks stand close to the words in French too.
+    /// </summary>
+    public static string Straight(string text) =>
+        text.IndexOf(FixedSpace) < 0 ? text : text.Replace("«" + FixedSpace, "\"").Replace(FixedSpace + "»", "\"");
+    /// <summary>What the game calls the font White Rabbit; some menus have a second and a third version of it.</summary>
+    public const string WhiteRabbit = "whitrabt";
 
     /// <summary>One space instead of any line breaks and spaces in a row, none at the ends: how the texts are compared.</summary>
     public static string Plain(string text)

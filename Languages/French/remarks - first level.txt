@@ -1,0 +1,69 @@
+# French: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = Tu trouveras de meilleures armes au centre commercial. Filemon, il est radin. Il aime pas les flingues.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = Ah, moi, je suis son coursier. Je trimballe des trucs dans l'ascenseur, de haut en bas, et je balance tout dans la réserve.
+Boss does the talking, not me. = C'est le patron qui cause, pas moi.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = Mais t'as de belles augs. T'as jamais pensé à descendre en gamme ? Le patron te paierait bien.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Ça fait quelques années que je suis mercenaire. J'ai fait l'Allemagne de l'Est pendant l'escalade, enfin, l'armée s'est vite effondrée, après ça.
+Me? I was a tanker, why do you think I have no limbs? = Moi ? J'étais tankiste. Pourquoi tu crois que j'ai plus de bras ni de jambes ?
+I've been waiting for 20 minutes. = Ça fait vingt minutes que j'attends.
+
+# The party in the planetarium
+I didn't sign up for this shit... = J'ai pas signé pour cette merde...
+You should get out of here. Tonight's not a good night. = Tu devrais te tirer d'ici. Ce soir, c'est pas un bon soir.
+Bet those bastards didn't see it coming! = Je parie que ces salauds l'ont pas vu venir !
+NATO money for fly honies. = L'argent de l'OTAN pour des nanas canon.
+Fuckin' PSR are cracking down on our fun... = Cette putain de PSR veut nous gâcher la fête...
+Careful. The boss is... not all there tonight. = Fais gaffe. Le patron... il a pas toute sa tête, ce soir.
+You should go somewhere else. Boss lost his mind tonight. = Tu devrais aller voir ailleurs. Le patron a pété les plombs, ce soir.
+You're clearly not from around here. = Toi, t'es pas d'ici, ça se voit.
+I'm not going to do shit. = Je vais rien foutre du tout.
+What a fucking joke... = Quelle putain de blague...
+Pretty fuckin' schway, girly. = Putain, vachement schway, ma jolie.
+Why don't'cha stay a lil while, I'm from the UK. = Allez, reste un p'tit moment, je viens du Royaume-Uni.
+I need some fuckin' coke. = Il me faut de la coke, putain.
+Never seen you before, you one of us? = Je t'ai jamais vue, t'es des nôtres ?
+I wouldn't go in. Boss is... I can't say anymore. = À ta place, j'entrerais pas. Le patron est... je peux pas en dire plus.
+I'm telling you, leave. = Je te dis de partir.
+
+# Polish soldiers
+Mm? Anything wrong? = Mm ? Y a un problème ?
+Aaaah, my legs hurt. Been standing here all day. = Aaaah, j'ai mal aux jambes. Je suis debout ici depuis ce matin.
+You up to something? Why do you keep talking to me? = Tu mijotes quelque chose ? Pourquoi t'arrêtes pas de me parler ?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = T'es nouvelle ici ? Y a beaucoup de gens qui s'installent, ces temps-ci. Faut croire que ce quartier est plus sûr.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Il paraît que la Seconde Union a un contingent dans le quartier. Ces connards savent pas quand s'arrêter.
+I came off the train here about six months ago, I'm from Łódź. = Je suis descendu du train ici il y a à peu près six mois, je viens de Lodz.
+Something to report? = Quelque chose à signaler ?
+You autistic or something? Say something. = T'es autiste ou quoi ? Dis quelque chose.
+Weirdo. = Cinglée.
+Citizen? You need something? = Citoyenne ? T'as besoin de quelque chose ?
+You're not from around here, are you? = T'es pas d'ici, hein ?
+If you've got a crime to report talk to the lady at the back. = Si t'as un crime à signaler, vois ça avec la dame, au fond.
+I've been standing here all day, but it beats being on patrol in the chasm district. = Je suis planté là toute la journée, mais ça vaut mieux que de patrouiller dans le quartier du Gouffre.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Il paraît que les cocos ont hissé une tourelle de T72 sur un toit et qu'ils se sont mis à tirer sur la station, là-bas.
+Move along, I'm not on break. = Circule, je suis pas en pause.
+What do you want? You some kind of beggar? = Qu'est-ce que tu veux ? T'es une mendiante ou quoi ?
+Stop talking to me, I'm busy. = Arrête de me parler, je suis occupé.
+The hell do you want? = Tu veux quoi, bordel ?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Je sais pas trop ce que je fais là. Elles m'ont fait signe d'entrer, et elles ont parlé d'arbitrer un concours de cafards.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Je crois qu'elles veulent que je veille à ce que le... concours soit arbitré ? Ces filles arrêtent pas de se moquer de moi, je les comprends pas. Elles parlent pas polonais.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Coucou~ ! Ne sois pas choquée, on élève des rats et des coléoptères. Les Égyptiens le faisaient avec des scarabées, mais nous, on dispose de quelque chose de.... plus puissant.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = N'aie pas peur de les effrayer, tire juste à côté d'eux, on leur dira comment faire du skate.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = J'ai regardé au-delà des étoiles, j'ai contemplé chaque constellation, et en cet instant infini, je sais que tu vas te casser la figure.
+Welcome, I humbly invite you to play with rats. = Bienvenue, je t'invite humblement à jouer avec des rats.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Charmants, non ? Tu crois que des œufs de grenouille pourraient éclore dans tes poumons ?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, cet endroit ? Juste un charmant petit atrium. On n'y vient que pour les grandes occasions, c'est un peu trop américain pour moi.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Parle-moi encore et encore, redemande, et je te dirai le secret.
+If you're reading this, you've been in a coma for years now. = Si tu lis ceci, tu es dans le coma depuis des années.
+We're trying a new technique. = Nous essayons une nouvelle technique.
+We don't know where this message will end up in your dream, but we hope it works. = Nous ne savons pas où ce message apparaîtra dans ton rêve, mais nous espérons que ça marchera.
+Please wake up, we miss you. = S'il te plaît, réveille-toi, tu nous manques.
+Look at the picture! = Regarde l'image !
+Ah, sorry if I bumped into you, I'm blind. = Ah, pardon si je t'ai bousculée, je suis aveugle.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Je ne vois plus depuis l'enfance... mais la PSR est très gentille, elle me verse une allocation.
+Hello, gal. = Salut, ma belle.

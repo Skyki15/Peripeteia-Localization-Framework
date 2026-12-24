@@ -97,12 +97,13 @@ internal static class Patches
         long start = Stopwatch.GetTimestamp();
         try
         {
-            bool asian = words.Japanese || words.Korean;
-            if (asian) AsianText.Prefer(__instance.m_FontData?.m_Font, words.Korean);
+            bool asian = words.Asian;
+            if (asian) AsianText.Prefer(__instance.m_FontData?.m_Font, words);
             if (LeftAlone.TryGetValue(__instance.Pointer, out int id) && id == __instance.GetInstanceID()) return;
             var english = __instance.m_Text;
             var other = words.Of(english);
             if (other == null) return;
+            if (other.IndexOf(Words.FixedSpace) >= 0 && __instance.m_FontData?.m_Font?.name == Words.WhiteRabbit) other = Words.Straight(other);
             __instance.m_Text = other;
             Swapped[__instance.Pointer] = other;
             __state.English = english;
@@ -165,7 +166,7 @@ internal static class Patches
             var other = words.Of(english);
             if (other == null) return;
             if (words.Korean) AsianText.EndLinesAtSpaces();
-            __instance.m_text = Letters.Fit(__instance.m_fontAsset, other, words.SpecialLetters);
+            __instance.m_text = Letters.Fit(__instance.m_fontAsset, other, words);
             __state = english;
             Shown.Count("menu", english, other);
         }
@@ -186,7 +187,7 @@ internal static class Patches
         try
         {
             var other = words.Of(__0);
-            if (other != null) __0 = Letters.Fit(__instance.m_fontAsset, other, words.SpecialLetters);
+            if (other != null) __0 = Letters.Fit(__instance.m_fontAsset, other, words);
         }
         catch (Exception e) { Util.Warn("text size", e); }
     }
@@ -202,6 +203,7 @@ internal static class Patches
             // The random chatter of people in the street is put together from pieces, no two lines are the same: not for the list.
             var other = _chatter ? words.Exactly(__0) : words.Of(__0);
             if (other == null) return;
+            other = Words.Straight(other); // the box has the font White Rabbit
             Shown.Count("dialogue", __0, other);
             if (Given.Count > 5000) Given.Clear();
             Given.Add(other);

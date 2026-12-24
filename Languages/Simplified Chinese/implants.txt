@@ -1,0 +1,53 @@
+# Simplified Chinese: implants
+
+Thermoptic Camo = 热光学迷彩
+Makes you completely invisible to all enemies. = 使你对所有敌人完全隐形。
+Puppeteer = 傀儡师
+Grants control over characters without dialog options. = 可以操控没有对话选项的角色。
+Reflex enhancement = 反射强化
+Greatly decreases reaction time, experienced as a slow-motion effect. = 大幅缩短反应时间，感觉就像慢动作。
+Regeneration = 再生
+Heals damage at a 1:1 energy to health ratio. = 以1点能量换1点生命的比例治疗伤势。
+Enhanced Strength = 力量强化
+Allows picking up heavy objects, improves grip, throw strength and weapon handling. = 可以拿起重物，并提升握力、投掷力和武器操控。
+Enhanced mobility = 机动强化
+Increases all movement speed to 150%. Allows for higher jumps at a higher energy cost. = 所有移动速度提升至150%。多耗些能量还能跳得更高。
+Enhanced awareness = 感知强化
+Displays additional information about highlighted characters and items. = 显示所选角色和物品的更多信息。
+Ballistic Reinforcement = 防弹强化
+A fraction of incoming damage is turned into energy drain. = 受到的伤害有一部分转为能量消耗。
+Mid-air boost = 空中推进
+Always active, passive effect. Servos allow you to perform a single jump mid-fall, nullifying potential damage. = 始终生效的被动效果。伺服装置让你能在下落途中跳一次，抵消可能受到的伤害。
+Silent step = 无声步伐
+Nullifies all noise made while walking and running. = 消除行走和奔跑时发出的一切声响。
+Nightvision = 夜视
+Gives ability to see even in pitch black darkness. = 让你在一片漆黑中也能看见。
+Environmental Protection = 环境防护
+Nullifies the adverse effects of chemical agents and fire. = 消除化学制剂和火焰的有害影响。
+Dual wield = 双持
+Allows you to carry two guns at the same time. Limits left hand dexterity. = 让你能同时拿两把枪。左手的灵活度会受限。
+Map Drone = 地图无人机
+Releases a remote-controlled drone for getting your bearings and scouting. Shooting possible during operation. = 放出一架遥控无人机，用来辨明方位和侦察。操作期间可以射击。
+
+# The long descriptions
+Popularly dubbed the "cloak", thermoptic camouflage is an active stealth technology that uses fiberscopic threads woven under the user's epidermis to create the illusion of "bending" light around them. Easily tricks thermovisual devices and biological eyes. = 俗称“斗篷”的热光学迷彩是一种主动隐身技术：在使用者表皮下织入光纤，制造光线在其周围“弯折”的错觉。热成像设备和生物的眼睛都能轻松骗过。
+All organisms desperately want to live. Give HeLa cells a bit of fine-tuned growth medium, a chrysotile scaffolding and prod 'em with some electric current and they'll form new tissues in no time. Modify their genetics and they'll secrete advanced polymers, healing damaged cyborgs. = 所有生物都拼了命想活下去。给海拉细胞一点精心调配的培养基，一副温石棉支架，再通点电刺激一下，它们转眼就能长出新组织。改改基因，它们还会分泌高级聚合物，修复受损的赛博格。
+This one's completely off the books, the darkest secret among the spooks. Referred to as "Frankenstein controls", the constant threshold brainthought radio intercept implant will take over any weak-willed person's mind and make them do your bidding. = 这东西完全不入档案，是特工圈里最黑暗的秘密。这种恒定阈值脑波无线电截取植入体，人称“弗兰肯斯坦控制器”，能接管任何意志薄弱者的头脑，让他们听你使唤。
+Bionic implants are a great improvement upon a human's capabilities, giving even the lightweight models the ability to effortlessly control heavy weapon recoil and pick up any object with enhanced gyroscopic precision and superhuman strength. = 仿生植入体大大提升了人的能力，就连轻量型号也能毫不费力地压住重武器的后坐力，还能以陀螺仪般的精准和超人的力气拿起任何东西。
+System overvoltaging is a practice that is both extremely dangerous and widely used to give combatants that split-second edge in a fight. Its effect is experienced as a slowing down of time, accompanied by both sensory distortion and overstimulation. = 让系统超电压运行极其危险，却又用得很广，为的是在战斗中抢到那一瞬间的先机。使用者会觉得时间变慢，同时伴有感官扭曲和过度刺激。
+A colloidal solution of Polish-mined clinochrysotile fibers is a successful alternative to "decadent" Kevlar used in body armor and cyborg shells. This implant improves the bullet resistance of the material by flash-freezing it on impact. = 用波兰开采的斜纤蛇纹石纤维配成的胶体溶液，成功取代了防弹衣和赛博格外壳里“腐朽堕落”的凯夫拉。这种植入体会让材料在中弹瞬间急速冻结，从而提高防弹性能。
+Opponents of human augmentation like to call it an "unnatural" process. They should be shown this little gizmo, made to mimic the biomechanics of mammalian predators. Popular among covert operators, this implant makes the user's every step completely silent. = 反对人体改造的人喜欢说这个过程“不自然”。真该让他们看看这个小玩意，它模仿的就是哺乳类掠食动物的生物力学。这种植入体深受秘密特工喜爱，能让使用者的每一步都悄无声息。
+A ghastly mask that allegedly allows the wearer to see the hidden side of this world. = 一副阴森可怖的面具，据说戴上它就能看见这个世界隐藏的一面。
+Seemingly no effect on anything. = 似乎没有任何效果。
+Wonders of miniaturization, insectoidal automatons are a spook's best friend. Or were, before most insects they mimic went extinct, making a buzzing intruder quite suspicious. This advanced version has active noise cancelling and built-in camo, maintaining a low profile. = 微型化的奇迹，昆虫型自动机是特工最好的朋友。至少曾经是，后来它们模仿的昆虫大多灭绝了，再有东西嗡嗡地闯进来就相当可疑。这款先进型号带主动降噪和内置迷彩，不容易引人注意。
+Movies make it look easy but ambidexterity is a rare trait, attained by years of training or natural genius. But doubling your firepower is such an enticing prospect, soldiers are willing to mangle their off-hand by installing this implant. = 电影里看着轻松，其实双手一样灵活的人很少，要么苦练多年，要么天赋异禀。可火力翻倍实在太诱人，为了装上这种植入体，士兵们宁愿把自己的非惯用手弄残。
+Putting a filter in your throat isn't enough in modern CBRN warfare, as early cybernetic soldiers learned the hard way. This implant neutralizes chemical agents through surfactance, preventing blisters, paralysis and oxidation. Luckily, cyborgs have little living tissue to protect. = 在现代核生化战争里，光在喉咙里装个滤芯可不够，早期的赛博士兵吃尽苦头才明白这一点。这种植入体靠表面活性作用中和化学毒剂，防止起疱、麻痹和氧化。幸好赛博格身上需要保护的活组织没剩多少。
+Highlights usable items = 高亮显示可用物品。
+Cybernetic soldiers are capable of increasing their running speed and jump height at will, by overpressurizing lower limb actuators within safety limits, at the cost of battery life. Holding the jump button will increase jump height. = 赛博士兵能在安全限度内给下肢致动器增压，随意提升奔跑速度和跳跃高度，代价是更耗电。按住跳跃键可以跳得更高。
+The Soviet Luna nightvision System's optoelectronic tubes require an electrical current to enable light enhancing capabilities, while the photoreflective film mimicking the tapetum lucidum membrane of nocturnal animals gives its users' eyes a distinctive azure glow. = 苏联“月球”夜视系统的光电管需要通电才能增强光线，而模仿夜行动物眼底反光膜的光反射薄膜，则让使用者的眼睛泛出独特的蔚蓝光芒。
+"Knowing is half the battle", they say. And the more you know, the more effectively you can dispense violence. This implant expands the already available IFF information, allowing you to better react and plan fights, or choose to avoid them. = 常言道，“知己知彼，百战不殆”。知道得越多，施暴的效率就越高。这种植入体扩充了现有的敌我识别信息，让你能更好地应对和筹划战斗，或者干脆避开。
+The Soviet Luna Nightvision System implant marries the latest developments in optoelectronics and bionic engineering. The cutting edge miniaturized photomultiplier tubes require an electrical current to enable the excellent light enhancing capabilities, while the photoreflective film mimicking the tapetum lucidum membrane of nocturnal animals gives its users’ eyes a distinctive azure glow. = 苏联“月球”夜视系统植入体融合了光电子学和仿生工程的最新成果。尖端的微型光电倍增管需要通电才能发挥出色的增光能力，而模仿夜行动物眼底反光膜的光反射薄膜，则让使用者的眼睛泛出独特的蔚蓝光芒。
+Systems overvoltaging is a practice among cybernetic soldiers that is both extremely dangerous and widely used to give combatants that split second edge in a fight. Its effect is experienced by the user as a slowing down of time, accompanied by both sensory distortion and overstimulation. = 赛博士兵普遍会让系统超电压运行，这样做极其危险，为的是在战斗中抢到那一瞬间的先机。使用者会觉得时间变慢，同时伴有感官扭曲和过度刺激。
+Popularly called a “cloak”, thermoptic camouflage is an active stealth technology that uses subdermal fiberscopic threads and active optical amplifiers to create the illusion of “bending” light around its user. Unlike the visible spectrum, infrared is blocked by addidional piezoelectric generators partially powering the device – their actual amperage is miniscule but it effectively tricks thermovisual devices used by bots. = 俗称“斗篷”的热光学迷彩是一种主动隐身技术：利用皮下光纤和主动光学放大器，制造光线在使用者周围“弯折”的错觉。与可见光不同，红外线由额外的压电发生器阻挡，它们也为装置提供一部分电力。实际电流微乎其微，但足以骗过机器人使用的热成像设备。
+Most cybernetic supersoldiers are capable of increasing their running speed and jump height at will, by overpressurizing their lower limb actuators within safety limits, at the cost of extra battery life. Holding the jump button will increase jump height. = 大多数赛博超级士兵都能在安全限度内给下肢致动器增压，随意提升奔跑速度和跳跃高度，代价是额外耗电。按住跳跃键可以跳得更高。
+Modern bionic implants are a great improvement upon a human’s biological capabilities, giving more lightweight models, like Marie’s, the ability to effortlessly hold onto any ledge and shimmy across it. When active enhancements are activated, this implant allows the user to decrease weapon recoil and pick up any object with enhanced gyroscopic precision and throw it with extra strength. = 现代仿生植入体大大提升了人的生理能力，让玛丽这样较轻的型号也能毫不费力地扒住任何边沿，横向挪动。开启主动强化后，这种植入体能减小武器后坐力，让使用者以陀螺仪般的精准拿起任何东西，再用更大的力气扔出去。

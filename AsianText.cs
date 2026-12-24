@@ -9,10 +9,10 @@ using UnityEngine.UI;
 namespace LocalizationFramework;
 
 /// <summary>
-/// Japanese and Korean in the game's old text parts (prompts, dialogues, notes), which take the signs their font doesn't have from
-/// Windows. The engine asks its own list of fonts for them, and the first one there that knows Japanese is a Chinese font: it writes
-/// many signs in another way. So the game's fonts get Japanese ones to ask first, or Korean ones. And the signs are higher than the
-/// lines of the game's text font are apart, so those move apart.
+/// Japanese, Chinese and Korean in the game's old text parts (prompts, dialogues, notes), which take the signs their font doesn't have
+/// from Windows. The engine asks its own list of fonts for them, and the same sign is written in another way in Japan and in China. So
+/// the game's fonts get fonts of the right country to ask first. And the signs are higher than the lines of the game's text font are
+/// apart, so those move apart.
 /// </summary>
 internal static class AsianText
 {
@@ -23,6 +23,8 @@ internal static class AsianText
     private static readonly string[] ForJapanese = { "Yu Gothic UI", "Yu Gothic", "Meiryo", "MS Gothic" };
     /// <summary>The first is part of every Windows since 7, the next two are common elsewhere.</summary>
     private static readonly string[] ForKorean = { "Malgun Gothic", "Noto Sans CJK KR", "Noto Sans KR", "NanumGothic", "Gulim" };
+    /// <summary>The first two are part of every Windows since 8, like the last one, a thin book font.</summary>
+    private static readonly string[] ForChinese = { "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", "Source Han Sans SC", "WenQuanYi Micro Hei", "SimHei", "SimSun" };
     private const float Apart = 1.1f; // from line to line, as a multiple of the letters' size
 
     /// <summary>The fonts that have been changed (address and number, because an address is used again later), with their own names.</summary>
@@ -30,15 +32,14 @@ internal static class AsianText
     private static bool _failed, _reported, _atSpaces;
 
     /// <summary>The signs this font doesn't have come from a font made for the language from now on.</summary>
-    public static void Prefer(Font font, bool korean)
+    public static void Prefer(Font font, Words words)
     {
         if (_failed || font is null) return;
         int id = font.GetInstanceID();
         if (Changed.TryGetValue(font.Pointer, out var known) && known.Id == id) return;
-        string signs = korean ? "Korean letters" : "Japanese signs";
+        var (signs, better) = words.Korean ? ("Korean letters", ForKorean) : words.Chinese ? ("Chinese signs", ForChinese) : ("Japanese signs", ForJapanese);
         try
         {
-            var better = korean ? ForKorean : ForJapanese;
             string[] own = font.fontNames;
             Changed[font.Pointer] = (id, font, own); // first, because Rename may draw texts in this font, which come here again
             if (!font.dynamic) return;

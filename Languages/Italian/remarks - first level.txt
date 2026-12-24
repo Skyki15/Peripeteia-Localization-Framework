@@ -1,0 +1,69 @@
+# Italian: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = Al centro commerciale trovi armi migliori. Filemon è tirchio. Le armi non gli piacciono.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = Ah, io gli faccio da galoppino. Porto roba su e giù con l'ascensore e la scarico in magazzino.
+Boss does the talking, not me. = È il capo che parla, non io.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = Però, che bei potenziamenti. Mai pensato di toglierne qualcuno? Il capo ti pagherebbe bene.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Faccio il mercenario ormai da qualche anno. Ho combattuto nella Germania Est durante l'escalation. Be', dopo, l'esercito è crollato piuttosto in fretta.
+Me? I was a tanker, why do you think I have no limbs? = Io? Ero un carrista, perché credi che non abbia più gli arti?
+I've been waiting for 20 minutes. = Sto aspettando da 20 minuti.
+
+# The party in the planetarium
+I didn't sign up for this shit... = Non mi sono unito a loro per questa merda...
+You should get out of here. Tonight's not a good night. = Dovresti andartene. Stasera non è serata.
+Bet those bastards didn't see it coming! = Scommetto che quei bastardi non se l'aspettavano!
+NATO money for fly honies. = Soldi della NATO per pupe da sballo.
+Fuckin' PSR are cracking down on our fun... = Quegli stronzi della PSR ci rovinano la festa...
+Careful. The boss is... not all there tonight. = Attenta. Il capo stasera... non ci sta tanto con la testa.
+You should go somewhere else. Boss lost his mind tonight. = Dovresti andare da un'altra parte. Stasera il capo è andato fuori di testa.
+You're clearly not from around here. = Si vede che non sei di queste parti.
+I'm not going to do shit. = Io non faccio un cazzo.
+What a fucking joke... = Che cazzo di barzelletta...
+Pretty fuckin' schway, girly. = Cazzo se sei schway, bella.
+Why don't'cha stay a lil while, I'm from the UK. = Perché non resti un po' qui? Vengo dal Regno Unito.
+I need some fuckin' coke. = Mi serve un po' di coca, cazzo.
+Never seen you before, you one of us? = Mai vista prima, sei una di noi?
+I wouldn't go in. Boss is... I can't say anymore. = Io non entrerei. Il capo è... non posso dire altro.
+I'm telling you, leave. = Dammi retta, vattene.
+
+# Polish soldiers
+Mm? Anything wrong? = Mmm? Qualcosa non va?
+Aaaah, my legs hurt. Been standing here all day. = Aaaah, mi fanno male le gambe. È tutto il giorno che sto qui in piedi.
+You up to something? Why do you keep talking to me? = Stai tramando qualcosa? Perché continui a parlarmi?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = Sei nuova di qui? Ultimamente si sta trasferendo un sacco di gente. Pare che questo distretto sia più sicuro.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Ho sentito che la Seconda Unione ha un contingente nel distretto. Quelle teste di cazzo non sanno quando è ora di smettere.
+I came off the train here about six months ago, I'm from Łódź. = Sono sceso dal treno più o meno sei mesi fa, vengo da Lodz.
+Something to report? = Qualcosa da segnalare?
+You autistic or something? Say something. = Sei autistica o cosa? Di' qualcosa.
+Weirdo. = Svitata.
+Citizen? You need something? = Cittadina? Ti serve qualcosa?
+You're not from around here, are you? = Tu non sei di queste parti, vero?
+If you've got a crime to report talk to the lady at the back. = Se devi denunciare un reato, parla con la signora là in fondo.
+I've been standing here all day, but it beats being on patrol in the chasm district. = È tutto il giorno che sto qui in piedi, ma è sempre meglio che stare di pattuglia nel distretto dell'Abisso.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Ho sentito che lì i rossi hanno trascinato la torretta di un T72 su un tetto e si sono messi a sparare alla stazione.
+Move along, I'm not on break. = Circolare, non sono in pausa.
+What do you want? You some kind of beggar? = Che vuoi? Sei una specie di mendicante?
+Stop talking to me, I'm busy. = Smettila di parlarmi, ho da fare.
+The hell do you want? = Che diavolo vuoi?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Non so bene perché sono qui. Mi hanno fatto cenno di entrare e hanno detto qualcosa su una gara di scarafaggi da arbitrare.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Immagino vogliano che controlli che la... gara sia regolare? Quelle ragazze continuano a ridere di me, non le capisco. Non parlano polacco.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Ciao~! Non ti spaventare, abbiamo allevato ratti e scarafaggi. Gli egizi lo facevano con gli scarabei, ma noi abbiamo accesso a qualcosa di.... più forte.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = Non farti tanti problemi a spaventarli, sparagli pure vicino: ci pensiamo noi a dirgli come pattinare.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = Ho guardato oltre le stelle e scrutato ogni costellazione, e in questo istante infinito so che stai per cadere di faccia.
+Welcome, I humbly invite you to play with rats. = Benvenuta, ti invito umilmente a giocare coi ratti.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Adorabili, vero? Secondo te le uova di rana potrebbero schiudersi nei tuoi polmoni?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, questo posto? Solo un piccolo, delizioso atrio. Ci veniamo soltanto nelle occasioni speciali, è un po' troppo americano per i miei gusti.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Parlami più volte, chiedimelo ancora, e ti dirò il segreto.
+If you're reading this, you've been in a coma for years now. = Se stai leggendo questo, sei in coma ormai da anni.
+We're trying a new technique. = Stiamo provando una nuova tecnica.
+We don't know where this message will end up in your dream, but we hope it works. = Non sappiamo in quale punto del tuo sogno finirà questo messaggio, ma speriamo che funzioni.
+Please wake up, we miss you. = Ti prego, svegliati, ci manchi.
+Look at the picture! = Guarda l'immagine!
+Ah, sorry if I bumped into you, I'm blind. = Ah, scusa se ti ho urtata, sono cieca.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Non ci vedo da quando ero bambina... la PSR però è molto gentile, mi dà un sussidio.
+Hello, gal. = Ciao, pupa.

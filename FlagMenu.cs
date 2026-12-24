@@ -18,8 +18,8 @@ internal static class FlagMenu
     // Sizes in the start screen's own units: it is always 720 of them high.
     private const float Width = 66, Height = 44, Frame = 2, FromRight = 31, FromTop = 47, ToNext = 14, ToName = 12;
     private const int NameSize = 16;
-    /// <summary>Flags below each other before the next column starts: further down is the game's link to X.</summary>
-    private const int Rows = 8;
+    /// <summary>No more flags than this below each other: further down is the game's link to X. The rest stands in columns beside them.</summary>
+    private const int MostRows = 8;
 
     private static readonly Dictionary<string, Texture2D> Pictures = new();
     /// <summary>What the clicks do. Kept here because Unity only holds the IL2CPP side of it.</summary>
@@ -83,7 +83,7 @@ internal static class FlagMenu
             flags.Add(Flag(language, _others.transform, like, () => Plugin.Chosen.Value = language, out float name));
             widest = Math.Max(widest, name);
         }
-        for (int i = 0; i < flags.Count; i++) flags[i].anchoredPosition = Place(i, widest);
+        for (int i = 0; i < flags.Count; i++) flags[i].anchoredPosition = Place(i, flags.Count, widest);
         Open(false);
 
         Flag(current, _all.transform, like, () => Open(!_open), out _).anchoredPosition = new Vector2(-FromRight, -FromTop);
@@ -94,9 +94,13 @@ internal static class FlagMenu
     }
 
     /// <summary>Where the flag with this number in the list stands, from the top right corner of the screen.</summary>
-    internal static Vector2 Place(int number, float widestName) => new(
-        -FromRight - number / Rows * (Width + ToName + widestName + 2 * ToNext),
-        -FromTop - (number % Rows + 1) * (Height + ToNext));
+    internal static Vector2 Place(int number, int count, float widestName)
+    {
+        int columns = (count + MostRows - 1) / MostRows, rows = (count + columns - 1) / columns; // all columns of about the same length
+        return new Vector2(
+            -FromRight - number / rows * (Width + ToName + widestName + 2 * ToNext),
+            -FromTop - (number % rows + 1) * (Height + ToNext));
+    }
 
     private static void Open(bool open)
     {

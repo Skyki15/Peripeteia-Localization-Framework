@@ -14,8 +14,8 @@ namespace LocalizationFramework;
 internal static class NoteFont
 {
     private const string Typewriter = "DraconianTypewritter001";
-    /// <summary>Letters it shows without their accent, so that words are spelled wrong.</summary>
-    private const string Wrong = "àâãçèêòôõùûšÀÂÃÇÈÊÌÎÒÔÕÙÛ";
+    /// <summary>Letters it shows without their accent, so that words are spelled wrong, and « », which it draws as empty space.</summary>
+    private const string Wrong = "àâãçèêòôõùûšÀÂÃÇÈÊÌÎÒÔÕÙÛ«»";
     /// <summary>Letters it shows as they should be.</summary>
     private const string Right = "áäåæéëíïñóöøœúüýÿÁÄÅÆÉËÍÏÑÓÖØÚÜÝŸ¿¡";
     private const float Larger = 1.2f; // Courier's letters are that much lower at the same size

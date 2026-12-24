@@ -13,7 +13,7 @@ internal sealed class Drawing
 }
 
 /// <summary>
-/// A font for letters the menu fonts don't have (Russian, Japanese, Polish...). Reads the outlines out of the TrueType file and
+/// A font for letters the menu fonts don't have (Russian, Japanese, Chinese...). Reads the outlines out of the TrueType file and
 /// draws them the way the game's letter sheets hold them. Needs neither the game nor Windows, so it can be tested on its own
 /// and works the same everywhere.
 /// </summary>
@@ -34,8 +34,10 @@ internal sealed class SpareFont
     public SpareFont(byte[] file)
     {
         _file = file;
-        for (int i = 0, n = U16(4); i < n; i++)
-            _tables[System.Text.Encoding.ASCII.GetString(file, 12 + 16 * i, 4)] = (int)U32(12 + 16 * i + 8);
+        // A .ttc holds several fonts, as the Chinese ones of Windows do: this takes the first.
+        int start = System.Text.Encoding.ASCII.GetString(file, 0, 4) == "ttcf" ? (int)U32(12) : 0;
+        for (int i = 0, n = U16(start + 4), at = start + 12; i < n; i++, at += 16)
+            _tables[System.Text.Encoding.ASCII.GetString(file, at, 4)] = (int)U32(at + 8);
         if (!_tables.ContainsKey("glyf")) throw new FormatException("this isn't a TrueType font");
         UnitsPerEm = U16(_tables["head"] + 18);
         _longLoca = U16(_tables["head"] + 50) != 0;
@@ -281,16 +283,14 @@ internal sealed class Fitting
         _onlyCapitals = small > capital * 0.93f;
     }
 
-    public static bool IsAsian(char c) => c >= '\u2E80';
-
     public bool Has(char c) => _font.Has(Shown(c));
 
-    public Drawing Draw(char c)
+    /// <param name="square">A sign that is made to fill a square, like the Japanese and Chinese ones.</param>
+    public Drawing Draw(char c, bool square)
     {
-        bool asian = IsAsian(c);
-        // Japanese signs fill their whole square, so they are a little higher than a capital letter.
-        float em = asian ? _capital * 1.13f : _capital * _font.UnitsPerEm / _font.Capital;
-        float bolder = _onlyCapitals && !asian ? _capital * 0.035f : 0; // that font is a heavy one
+        // Such signs fill their whole square, so they are a little higher than a capital letter.
+        float em = square ? _capital * 1.13f : _capital * _font.UnitsPerEm / _font.Capital;
+        float bolder = _onlyCapitals && !square ? _capital * 0.035f : 0; // that font is a heavy one
         if (bolder > 0) em *= (_capital - 2 * bolder) / _capital;
         return _font.Draw(Shown(c), em, _border, _soft, bolder);
     }
