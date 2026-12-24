@@ -1,0 +1,208 @@
+# Korean: conversations in the Memorial Tower, its mall and its station
+
+# Commissar Vasilyov of the Red Underground
+Welcome, girl, I've been told you're looking for things that eyes oft not see. The red underground has eyes that may yet help. = 어서 오게, 아가씨. 남들 눈에는 잘 안 보이는 걸 찾는다고 들었네. 붉은 지하조직에도 눈이 있으니, 도움이 될지도 모르지.
+I am, but it's not going to be free is it? = 맞아. 근데 공짜는 아니겠지?
+Yes, you are astute. = 그래, 눈치가 빠르군.
+I'm looking for a bunker. = 벙커를 찾고 있어.
+Tell me about it. This city is a tomb of hellfire-resistant catacombs, I'll need... specifics. = 어떤 벙커인지 말해 보게. 이 도시는 지옥불에도 끄떡없는 지하 묘지로 가득한 무덤이라네. 좀 더... 구체적으로 말해 줘야겠어.
+It's advanced, and well hidden. If someone found it, they'd talk about it. It would be bragged of, or spoken in hushed tongues. = 첨단 시설이고, 잘 숨겨져 있어. 누가 찾았다면 말이 나왔겠지. 자랑을 하든, 쉬쉬하든.
+Come to think about it, I've heard murmurs of... something like that, from some... associates. But, the information will cost you more than the lives of a few of my men. This is... the sort of thing that was for "my eyes only". = 그러고 보니... 그 비슷한 얘기를 들은 적이 있네. 몇몇... 동료들한테서 말일세. 하지만 그 정보는 내 부하 몇 놈 목숨값으로도 모자라네. 그건... "본인 외 열람 금지" 딱지가 붙은 물건이었거든.
+Name your price. = 값을 불러.
+You're to the point, I like that. I like you, truly. Charming thing you are, if only you weren't built for murder I might call you cute. The job is simple, we need you to convince Jakub Francizsek, the leader of the local ethnic gang of Byelorussians, of our cause! Ah-haha. = 시원시원해서 좋구먼. 자네가 마음에 드네, 진심일세. 참 매력적이야. 살인용으로 만들어지지만 않았어도 귀엽다고 했을 텐데. 일은 간단하네. 이 동네 벨라루스계 조직의 두목 야쿠프 프란치셰크를 우리 대의에 동참하도록 설득해 주게! 아하하.
+And how should that be done? = 그건 어떻게 하면 되지?
+Without bloodshed. We need him alive, and for his men to accept us. He protects the local population, used to be a mob man, but they've not made their choice yet between the fascists and us. We want you to help them choose. Not to scrape his blood off the wall. = 피를 보지 않고 하게. 그자는 살아 있어야 하고, 부하들은 우리를 받아들여야 하네. 예전엔 마피아였지만 지금은 이 동네 사람들을 지키고 있지. 다만 파시스트와 우리 사이에서 아직 마음을 정하지 못했어. 자네가 그 선택을 거들어 주게. 벽에 묻은 그자의 피를 긁어낼 일은 없게 말이야.
+I see. = 그렇군.
+A good place to start would be the barman at the local pisshole. I hear he's had dealings with the guy. = 우선 이 동네 지린내 나는 술집의 바텐더부터 만나 보게. 그자와 거래한 적이 있다더군.
+So, is your work done? = 그래, 일은 끝났나?
+Yeah = 그래
+Good job, we will work together again. = 수고했네. 또 같이 일하세.
+And the bunker? = 벙커는?
+Get on the next train, it's going to another district. You'll be looking for a commissar Dyatlov. He is head of information there; if there is something to know he knows it. I'll put in a good word for you. = 다음 열차를 타게. 다른 구역으로 가는 열차일세. 거기서 댜틀로프 정치위원을 찾게. 그곳의 정보 책임자지. 알아 둘 만한 게 있다면 그 사람이 알고 있네. 자네 얘기는 내가 잘 말해 두지.
+Welcome, girl. I take it you're the blue eyed lass that shot four soldiers to defend my men? = 어서 오게, 아가씨. 내 부하들을 지키려고 병사 넷을 쏜 푸른 눈의 아가씨가 자네인가 보군?
+Yeah, why? = 그래, 왜?
+Well, we take care of our own here. You've done us a great service. We've been trying to push the Poles out for weeks. What can I do for you? Or, rather, what do you want from us? No one works for free. = 우리는 우리 사람을 챙긴다네. 자네는 우리한테 큰 도움을 줬어. 몇 주째 폴란드 놈들을 몰아내려고 애쓰고 있었거든. 뭘 해 주면 되겠나? 아니, 우리한테 바라는 게 뭔가? 공짜로 일하는 사람은 없으니 말일세.
+Jakub is dead = 야쿠프는 죽었어.
+... why? = ...어째서?
+I killed him. = 내가 죽였어.
+Then you have failed us, in every way. Leave. = 그렇다면 자네는 우리 기대를 완전히 저버린 걸세. 나가게.
+(Listen to him and leave...) = (그 말대로 떠난다...)
+Not yet. = 아직.
+
+# A partisan at the entrance
+Halt, girl, what business have you here? = 멈춰, 아가씨. 여긴 무슨 볼일이지?
+I'm looking for work = 일거리를 찾고 있어.
+I'm looking for a way into the tower = 탑으로 들어갈 길을 찾고 있어.
+Well then you've come to the right place, come in and talk to the commander. He wears a beret. = 그럼 제대로 찾아왔군. 들어가서 지휘관하고 얘기해 봐. 베레모 쓴 양반이야.
+Why would you want that? Are you some sort of weirdo? = 거길 왜 들어가려고? 뭐 하는 괴짜야?
+I have business there. = 거기 볼일이 있어.
+
+# Partisans after the fight
+Why did you join us, you're no local. I've never seen you before. = 왜 우리 편을 들었지? 이 동네 사람도 아니잖아. 처음 보는 얼굴인데.
+Do you know where the bunker is? = 벙커가 어디 있는지 알아?
+Searching for info, huh? That's your game? Tell you what, you did us a favor. There's a network underground, in the filth, in the sewer. The dim land. We have men down there, find them. Tell them you need particular info, they might lead you in the right direction. = 정보를 찾는다, 그게 목적이었어? 좋아, 신세를 졌으니 말해 주지. 지하에 조직이 있어. 오물 속, 하수도에. 어스름한 땅이지. 거기 우리 사람들이 있으니 찾아가 봐. 특별한 정보가 필요하다고 하면 맞는 길을 알려 줄지도 몰라.
+
+# Polish soldiers after the fight
+Nothing but corpses left. = 남은 건 시체뿐이군.
+Who were those people? = 저 사람들은 누구였지?
+Why did they attack you? = 왜 당신들을 공격한 거지?
+Philosophers with ordnance, who think they have the will of their non-existent people behind them. = 폭탄 든 철학자들이지. 있지도 않은 인민의 뜻을 등에 업은 줄 아는 놈들.
+We're getting hit left and right. Dumbasses just send in lowlifes with whatever rusted crap they can find feels like, we're never safe. Tonight's been especially rough. = 사방에서 얻어맞고 있어. 저 멍청이들은 밑바닥 놈들한테 어디서 주운 녹슨 고물을 쥐여 주고는 줄줄이 들여보내는 모양이야. 마음 놓을 틈이 없지. 오늘 밤은 유난히 지독했고.
+Why are you defending this place? = 여긴 왜 지키는 거지?
+Because we have to. PSR orders, they want us to defend the locals, until we get them to agree to cooperate. = 지켜야 하니까. PSR 명령이야. 협력하겠다고 할 때까지 여기 주민들을 지키라더군.
+Cooperate with what? = 뭘 협력하는데?
+I dunno, man. Government I suppose. You think I'm paid enough to know? Talk with our commander, he should be at the bar getting pissed. = 내가 어떻게 알아. 정부 일이겠지. 그런 걸 알 만큼 봉급을 받는 줄 알아? 우리 지휘관하고 얘기해 봐. 바에서 퍼마시고 있을 거야.
+City is full of bunkers, lady. It's built like a damn hive, hundreds of pock marked little maggot holes dotting the rusty steel thorax of a wound in the Earth. Again, talk to our commander if you need info. = 이 도시엔 벙커가 널렸어, 아가씨. 빌어먹을 벌집처럼 생겨 먹었지. 땅에 난 상처의 녹슨 강철 몸통에 구더기 구멍 수백 개가 숭숭 뚫려 있는 꼴이야. 아무튼 정보가 필요하면 우리 지휘관하고 얘기해.
+
+# The Polish commander at the bar
+Smoky bars and white haired girls don't mix, stick too long around here and you may find yourself dirtied. = 담배 연기 자욱한 바랑 백발 아가씨는 안 어울려. 여기 오래 있다간 때가 묻을지도 모르지.
+I'm looking for information. = 정보를 찾고 있어.
+On what? = 무슨 정보?
+A bunker. = 벙커.
+A bunker? Yeah, I might know about one of those. We've been poking around the city for a while, but... that kind of info... it's classified you know. = 벙커? 그래, 하나쯤 알지도 모르지. 우리도 한동안 이 도시를 들쑤시고 다녔거든. 하지만... 그런 정보는... 기밀이라서 말이야.
+Tell me. = 말해.
+How rude. Well, maybe we can cut a deal. Let's not beat around the bush, you're not normal, you can do damage. We need to see someone... lose their position, so to speak. Someone prominent. = 예의가 없군. 뭐, 거래는 할 수 있겠지. 돌려 말하지 말자고. 아가씨는 보통 사람이 아니고, 한바탕 휘저을 줄 알아. 우린 누군가가... 말하자면 자리에서 물러났으면 해. 꽤 거물이지.
+Who? = 누구?
+Jakub Francizek. He's a former mobster turned ethnic messiah, cursing our efforts to civilize this shithole with protectionist centrist rhetoric. He needs to go. Blackmail him, kill him, we don't care. But if you do kill him, make it bloody. It can't look like our work. = 야쿠프 프란치셰크. 마피아 출신인데 이젠 민족의 구세주 행세를 하지. 보호주의니 중도니 떠들어 대면서, 이 똥통을 문명화하려는 우리 노력을 욕하고 다녀. 그놈은 사라져야 해. 협박하든 죽이든 상관없어. 다만 죽일 거면 피바다로 만들어. 우리 짓처럼 보이면 안 되니까.
+Understood. = 알겠어.
+What's he done against the PSR? = PSR에 무슨 짓을 했는데?
+It's more what he's done against his own people. He's taken advantage of the situation, and used his criminal connections to pretend at politics. Claims one moment he'll protect his people, bashes in some grandpas knee caps for "militia funds" the next. He's nothing but a bandit. = PSR보다는 제 동족한테 한 짓이 문제지. 혼란을 틈타서 범죄 인맥으로 정치 흉내를 내고 있어. 동족을 지키겠다고 해 놓고, 돌아서면 "민병대 자금"을 내놓으라며 노인네 무릎을 박살 내. 그냥 도적놈이야.
+Welcome back, girl. = 또 왔군, 아가씨.
+I've found blackmail on Jakub. = 야쿠프를 협박할 자료를 찾았어.
+Well, give it here. = 그럼 이리 줘 봐.
+What the... what the fuck is this? I'm going to be sick, sick in my mask... = 이게... 씨발, 이게 뭐야? 토할 것 같아. 마스크 안에 토할 것 같다고...
+The man in the picture is Jakubk, correct? = 사진 속 남자, 야쿠프 맞지?
+I knew he was a sick bastard but... christ. We can use this for certain, girl. Okay, I'll tell you what you wanted to know. = 미친 개자식인 줄은 알았지만... 맙소사. 이건 확실히 써먹을 수 있겠어, 아가씨. 좋아, 알고 싶다던 걸 말해 주지.
+We've found... something, at a nuclear district a few miles away. There's been odd signals coming from there, stuff we can't explain. There's a guy above my rank up there, part of the scavenger corps. He can answer some more questions for you. = 몇 킬로 떨어진 원자로 구역에서... 뭔가를 찾아냈어. 거기서 이상한 신호가 잡히는데, 우리도 설명을 못 해. 거기 나보다 계급 높은 사람이 있어. 회수 부대 소속이지. 궁금한 건 그 사람이 더 답해 줄 거야.
+Thanks. = 고마워.
+Come back when you get it, or deal with him some other way. = 구하면 다시 와. 아니면 다른 방법으로 처리하든가.
+I've killed Jakub. = 야쿠프를 죽였어.
+Good work. I'll tell you what you wanted to know. = 잘했어. 알고 싶다던 걸 말해 주지.
+
+# The transmitter on top of the tower
+SIGNAL UPLOADED SUCCESSFULLY = 신호 업로드 완료
+I've killed Jakub, this is useless now. = 야쿠프를 죽였으니 이젠 쓸모없군.
+
+# Metroface
+Metroface, at your service. = 메트로페이스야. 뭐든 말만 해.
+Selling anything? = 파는 거 있어?
+Do you know of a bunker? = 벙커에 대해 아는 거 있어?
+Why are you called Metroface? = 왜 메트로페이스라고 불리지?
+You know, I could lie to you, charge you for info, and tell you bullshit. But you know what? I won't. I'm moral, I'll tell you, Metroface doesn't lie. So no, I don't know of any bunkers. = 있잖아, 거짓말로 정보료를 받아 챙기고 개소리나 늘어놓을 수도 있어. 근데 그거 알아? 안 그럴 거야. 난 도덕적인 사람이거든. 장담하는데, 메트로페이스는 거짓말 안 해. 그러니까 답은, 벙커 같은 건 몰라.
+Cause I live in this dingy metro, and no one sees my face. I've been in here for ages, selling this and that, repairing tech, and eventually they just made me the ticket master by default. Pretty sweet if you ask me. = 이 우중충한 메트로에 사는데 아무도 내 얼굴을 못 보거든. 여기서 한참을 이것저것 팔고 기계도 고치고 하다 보니, 어느새 매표원 자리까지 굴러들어 왔지 뭐야. 내가 보기엔 꽤 괜찮은 팔자야.
+But you wear a gasmask. = 방독면을 쓰고 있잖아.
+Yeah, I don't like to smell the bums walking off the trains, that includes you. = 그래, 열차에서 내리는 거지들 냄새가 싫거든. 아가씨도 포함해서.
+What do you want? = 뭐가 필요해?
+I'm looking for blackmail, well, I think. Bartender won't give me what I want. = 협박할 거리를 찾고 있어. 아마도. 바텐더가 내가 원하는 걸 안 주거든.
+You need blackmail on the bartender? Eh? Well, I know he's into- = 바텐더를 협박할 거리가 필요하다고? 엥? 내가 알기로 그 녀석 취향이-
+No, not on the tender, I need dirt on Jakub Francizek, and I've been told to talk to you. = 바텐더 말고. 야쿠프 프란치셰크의 약점이 필요해. 당신한테 물어보라던데.
+Girl, do you have a deathwish? = 아가씨, 죽고 싶어?
+Well, what you're asking for is pretty dangerous. What do you need that for? = 지금 찾는 거, 꽤 위험한 물건이야. 그게 왜 필요한데?
+A job. He needs to tow the line. = 일이야. 그놈이 말을 듣게 만들어야 해.
+Well I can tell you this, he's barely a person. CIA controls him, they're behind his eyes. It was the price to have him keep a bit of his power, and for... other things... = 뭐, 이건 말해 줄 수 있어. 그 양반, 사람이라고 하기도 뭐해. CIA가 조종하거든. 놈들이 눈 뒤에 들어앉아 있지. 권력을 조금이라도 지키는 대가였어. 그리고... 다른 것들의 대가이기도 하고...
+Other things? = 다른 것들?
+I won't get into that, I don't want to die. But rather than blackmail, have you considered controlling him directly? = 그 얘긴 안 할래. 죽기 싫거든. 근데 협박 말고, 아예 직접 조종해 볼 생각은 없어?
+Directly? = 직접?
+Like I said, he's a puppet of foreigners. Blackmail is pussy shit, all you really need is to trick him. = 말했잖아, 외국 놈들 꼭두각시라고. 협박은 쫄보 새끼들이나 하는 짓이야. 그냥 속여 넘기기만 하면 돼.
+Any ideas? = 좋은 생각 있어?
+Well it's simple, write up a nice message, say it's from the spooks, and broadcast it from a suitably high building. Spoof their signal, and he'll think he's getting instructions from his masters. And you can TRUST me that THEY have dirt on him. = 간단해. 그럴듯한 메시지를 써서 스파이들이 보낸 거라고 하고, 적당히 높은 건물에서 방송하는 거야. 놈들 신호를 흉내 내면 주인님이 지시를 내린 줄 알겠지. 그리고 이건 날 '믿어도' 돼. 그 양반 약점은 '그놈들'이 꽉 쥐고 있거든.
+How? = 어떻게?
+Well, I can make you up a tape, and spoof the glows' signal. I'll do that for 250$. Their old codebooks have been out there for ages. But you'll have to jack their signal tower. Just get up there, plant the data in their tower, and watch the fireworks. = 내가 테이프를 하나 만들어서 야광이들 신호를 위조해 줄게. 250달러면 돼. 그놈들 옛날 암호책은 진작부터 나돌고 있거든. 대신 송신탑은 직접 해킹해야 해. 올라가서 놈들 탑에 데이터를 심고, 불꽃놀이나 구경하라고.
+I have the money. = 돈은 있어.
+That's not enough. Come back when you have the cash. = 그걸론 모자라. 현금 챙겨서 다시 와.
+Welcome back, client. = 어서 와, 고객님.
+Great, just give me a list of what you want transmitted. = 좋아, 송신하고 싶은 내용만 쭉 적어 줘.
+He's going to be working for new masters... = 이제 새 주인을 모시게 되겠군...
+
+# Jakub Franciszek
+Who the hell are you? = 자네는 대체 누군가?
+Get out of here! = 당장 나가게!
+No one. But I know who you are. (Show blackmail photo) = 알 거 없어. 하지만 난 당신이 누군지 알지. (협박 사진을 보여 준다)
+I see the bartender has been talking. So, what's your cost, dear? Money? Drugs? = 바텐더가 입을 놀린 모양이군. 그래, 원하는 게 뭔가, 아가씨? 돈? 약?
+The Commissar of the Red Underground wishes for your cooperation. = 붉은 지하조직의 정치위원이 당신의 협력을 원해.
+Ahahahah, so he'll ruin my reputation if I don't send my men in to fight off the evil PSR? Such petty reasons. Do you know why that photo exists, doll? = 아하하하, 그러니까 내 부하들을 보내 사악한 PSR과 싸우지 않으면 내 평판을 망치겠다? 참 쪼잔한 이유구먼. 그 사진이 애초에 왜 있는지 아는가, 예쁜이?
+Because you're a sick bastard? = 당신이 미친 개자식이라서?
+Why would I know what goes on in your head? = 당신 머릿속을 내가 어떻게 알아?
+Insurance. = 보험이지.
+Because I cut a deal with powers that aren't so weak and pissant as the PSR and its contemporaries. I made the mistake of thinking they'd help protect "local interests" for free. = PSR이나 그 비슷한 떨거지들처럼 약해 빠지지 않은 세력과 거래를 했거든. "지역의 이익"을 공짜로 지켜 줄 줄 안 게 내 실수였지.
+You killed a young girl because politicians from America told you to? = 미국 정치인들이 시켜서 어린 여자애를 죽였다고?
+They start off with a glass or two of the finest alcohol you've ever had, so fine you miss the strange taste of its additives. You enter a trance like state, where every word off their tongues is as honey. And before you know it? You're doing awful things to good people. Reprehensible things. They give you your freedom afterwards, but with the knowledge that when they come calling, you are their slave. = 시작은 난생처음 맛보는 최고급 술 한두 잔일세. 어찌나 훌륭한지, 거기 섞인 약의 묘한 맛은 알아채지도 못하지. 그러다 몽롱해지면 그자들 혀에서 떨어지는 말이 모두 꿀처럼 달콤해져. 그리고 정신을 차려 보면? 착한 사람들에게 끔찍한 짓을 하고 있네. 용서받지 못할 짓을. 그 뒤엔 자유를 돌려주지. 하지만 그땐 이미 알고 있네. 놈들이 부르면, 나는 놈들의 노예라는 걸.
+Why would they do that? = 왜 그런 짓을 하는데?
+Control. Why threaten to kill me when they can make my own people do it instead? If my ethnic brothers who I claim to protect knew what I did under the influence, they'd kill me in an instant. Think, why does the world around us seem to always take heel towards foreign powers? = 통제하려고. 내 동족의 손으로 날 죽이게 할 수 있는데, 뭐 하러 직접 죽이겠다고 협박하겠나? 내가 약에 취해 무슨 짓을 했는지, 내가 지켜 준다고 떠드는 동포들이 알면 그 자리에서 날 죽일 걸세. 생각해 보게. 어째서 세상은 늘 외세의 발밑에 엎드리는 것 같은가?
+Every intelligence agency, every corporation involved in information, every camera, every arm of every government organ, is held in strict confidence by blackmail. And so, somehow, your bartender friend got mine. So, say I help your communist lord, what's to say I won't feel a dagger in the back anyway? = 모든 정보기관, 정보를 다루는 모든 기업, 모든 카메라, 온갖 정부 기관의 말단까지, 하나같이 협박에 묶여 입을 다물고 있네. 그리고 어쩌다 보니 내 협박 자료가 자네 친구 바텐더 손에 들어갔고. 자, 내가 자네의 공산당 나리를 돕는다 치세. 그런다고 등에 칼을 맞지 않으리란 보장이 어디 있나?
+And what proof do you have outside of this one photo? = 이 사진 한 장 말고 다른 증거는 있어?
+Look around you, there are cameras even behind your own eyes. In Las Vegas, every hotel is equipped. Politicians even from their own countries are taken to these places to have sex with hookers or to perform strange acts, solely to be blackmailed after being drugged. = 주위를 둘러보게. 자네 눈 뒤에도 카메라가 있지 않나. 라스베이거스에선 호텔마다 그런 걸 달아 놨네. 제 나라 정치인들까지 그런 데로 데려가 약을 먹인 다음, 창녀와 뒹굴게 하거나 해괴한 짓을 시키지. 오로지 협박거리를 만들려고 말일세.
+Entire fraternal orders, like the masons, deliberately obfuscate party lines and partisanship to force members of all compasses into one blackmail ring. One nation, under God? Only if that God has a lens. = 프리메이슨 같은 결사들은 조직 전체가 일부러 당적과 당파를 흐려 놓네. 온갖 성향의 회원을 하나의 협박 고리에 묶어 두려고 말이야. 하느님 아래 하나의 나라? 그 하느님한테 렌즈가 달렸다면야 그렇지.
+Wouldn't people notice the murders and disappearances? Wouldn't the prostitutes say something? = 사람이 죽고 사라지면 다들 눈치채지 않겠어? 창녀들이 입을 열 수도 있고.
+Why would they say anything? They are raised into it, and manipulated through both material possessions and mental control. Often, the older ones do the recruiting themselves! The girl in my photo was brought to my handlers by her own aunt. Sold into it not for money, but for the respect of her pimps alone. = 왜 입을 열겠나? 그렇게 길러졌고, 재물과 세뇌로 조종당하는데. 나이 든 쪽이 직접 새 아이를 데려오는 일도 흔하네! 사진 속 여자애를 내 조종자들에게 데려온 것도 제 이모였지. 돈 때문도 아니고, 오로지 포주들에게 인정받으려고 팔아넘긴 걸세.
+As for the corpses, they clean them up. An acid bath here, or they can leave them in the woods somewhere there. They mark it an "unsolved disappearance" and quietly drop it out of the news cycle. And why would the news keep on it, they have blackmail on the reporters too! = 시체는 놈들이 치우지. 산성 용액에 담그기도 하고, 어디 숲속에 버려두기도 하고. "미해결 실종"으로 처리한 다음 뉴스에서 슬그머니 빼 버리네. 기자들 약점까지 쥐고 있는데, 언론이 왜 물고 늘어지겠나!
+And if they need harder targets, younger targets, they have their ways too. During major catastrophes in 3rd world countries, countless children go missing each time. Sometimes in the tens of thousands. Where do they go? Every year thousands go missing from public parks in the degenerate United States, no one reports on it. The bodies are never found. = 더 까다로운 표적, 더 어린 표적이 필요할 때도 방법은 있네. 제3세계에 큰 재난이 나면 그때마다 셀 수 없이 많은 아이가 사라지지. 때로는 수만 명씩. 다들 어디로 가겠나? 타락한 미국에선 해마다 수천 명이 공원에서 사라지는데 아무도 보도하지 않네. 시체는 끝내 발견되지 않고.
+Why don't your handlers want you to fight the PSR? = 조종자들은 왜 당신이 PSR이랑 싸우는 걸 싫어하지?
+God knows, perhaps they just want an easier enemy here. Perhaps they just want to lessen Second Unionist influence. But me and my people are pawns now, just waiting until fighting kills us off. = 누가 알겠나. 여기엔 좀 더 만만한 적을 두고 싶은 건지도 모르지. 제2연방의 영향력을 줄이고 싶을 뿐인지도 모르고. 하지만 나와 내 사람들은 이제 장기판의 졸일세. 싸우다 다 죽을 날만 기다리는.
+No, actually, that's a lie. The reason is simple now that I think about it. The PSR is militaristic and stable, it brings order to the area. Do you know how many girls, of all ages, came out of Eastern Europe when the Soviet Union was forced back halfway to Siberia, and the Iron Curtain fell? = 아니, 실은 거짓말일세. 생각해 보니 이유는 간단하군. PSR은 군국주의적이고 안정돼 있어서, 이 지역에 질서를 가져오거든. 소련이 시베리아까지 반은 밀려나고 철의 장막이 무너졌을 때, 동유럽에서 얼마나 많은 여자애들이 나이를 가리지 않고 쏟아져 나왔는지 아는가?
+Oh it was simple. Tell them they got a nice job in some other nation, give them a dream of escaping poverty. Have another woman do it even! Then bring them to a place they don't speak the language, have no citizenship, no friends, nothing. They feed them drugs, you know, get them addicted, use them. Do you know how many thousands of porn scenes and hookers came from this phenomenon? I think it would make a lot of men sick. They don't want this to change. It's an eternal catastrophe to exploit, poor people make easy slaves. = 아, 간단했지. 다른 나라에 좋은 일자리가 났다고 하고, 가난에서 벗어나는 꿈을 심어 주는 걸세. 그것도 같은 여자를 시켜서! 그러고는 말도 안 통하고, 시민권도 친구도 아무것도 없는 곳으로 데려가지. 약을 먹여 중독시키고, 써먹는 거야. 거기서 나온 포르노와 창녀가 몇천인지 아는가? 알면 속이 뒤집힐 사내가 많을 걸세. 놈들은 이게 바뀌길 원치 않네. 두고두고 우려먹을 영원한 재앙이거든. 가난한 사람은 노예로 삼기 쉬우니까.
+It's funny that they're even at war with the Second Union, the West that is. The communists do the same thing you know. Their idol, their "chairman", that Beria, killed tens of young women. He'd ride up to them in a car, have his NKVD dogs grab them, and do what he would. Some say Stalin used it as a way to keep him loyal. = 서방이 제2연방과 전쟁까지 벌인다는 것도 우습지. 공산주의자들도 똑같은 짓을 하는데 말이야. 그놈들의 우상, 그 "의장"이라는 베리야는 젊은 여자를 수십 명이나 죽였네. 차를 타고 다가가 NKVD 개들을 시켜 붙잡고는 제멋대로 했지. 스탈린이 그걸 빌미 삼아 놈의 충성을 묶어 뒀다는 말도 있네.
+So you know what? Sure I'll send my forces in, but only because I know the retribution on my own people will be worse. = 그러니 이렇게 하세. 좋아, 병력을 보내지. 다만 안 그러면 내 동족이 더 끔찍한 보복을 당할 걸 알아서일 뿐일세.
+Pfft, tell me something I don't know. You think a man like me looks in the glowing eyes of an abomination like you and can't tell his own fate? = 흥, 내가 모르는 얘기를 해 보게. 나 같은 사내가 자네 같은 흉물의 번쩍이는 눈을 들여다보고도 제 운명을 모를 것 같나?
+You don't seem to care much. = 별로 신경 안 쓰는 것 같네.
+Of course I don't, I know I'm a dead man. I've done bad things, girl. Had to. had to make deals, to protect my people. Lots of people hate that, hate me, so let's get this over with. = 당연하지. 난 이미 죽은 목숨이니까. 나쁜 짓을 많이 했네, 아가씨. 어쩔 수 없었어. 내 사람들을 지키려면 거래를 해야 했네. 그걸 미워하는 사람이, 나를 미워하는 사람이 많지. 그러니 어서 끝내세.
+
+# The guard at the station
+"Eh? You need something?" = "엉? 뭐 필요해?"
+Can you tell me where a bunker is, sir? = 벙커가 어디 있는지 알려 줄 수 있나, 선생?
+The fuck does that mean? = 씨발, 그게 무슨 소리야?
+I don't know. I need to find it. = 나도 몰라. 그래도 찾아야 해.
+You're on some weird shit aren't you? Bother the bartenders, not me. = 너 뭐 이상한 거라도 빨았지? 나 말고 바텐더들이나 귀찮게 해.
+Bartender? = 바텐더?
+Bothering? = 귀찮게 한다고?
+Vasily, out of the station, at the mall over there. He sells dog piss to Poles like you, go bother him. = 바실리라고, 역에서 나가면 저기 쇼핑몰에 있어. 너 같은 폴란드인한테 개 오줌을 파는 놈이지. 가서 그놈이나 귀찮게 해.
+You're not a Pole? = 당신은 폴란드인이 아니야?
+Why the hostility? = 왜 그렇게 적대적이지?
+Why does the bartender serve Poles? = 바텐더는 왜 폴란드인한테 술을 팔지?
+I'm Byelorussian. So is the guy who runs this joint. You PSR sorts might have leeway elsewhere, but we've cut our deals. = 난 벨라루스인이야. 이 바닥을 굴리는 양반도 그렇고. 너희 PSR 족속이 딴 데선 활개 칠지 몰라도, 우린 우리대로 거래를 해 뒀어.
+Because you sorts are always trying to get up in our teeth, not all of us take it. You aren't from here, you don't know the people, the area. You're an outsider. Get lost. = 너희 같은 족속은 늘 우리한테 들이대거든. 다들 참아 주는 건 아니야. 넌 여기 출신도 아니고, 사람들도 동네도 모르잖아. 외지인이라고. 꺼져.
+Because the Zloty is actually worth a bit right now. The ruble ain't shit, and we have families to feed. = 지금은 그나마 즈워티가 값을 하거든. 루블은 똥값이고, 우린 먹여 살릴 식구가 있어.
+So he doesn't much appreciate our presence either? = 그럼 그 사람도 우리가 달갑진 않겠네?
+Why would he? If it were up to Jakub, the local big-shit, we'd have the PSR out of here. = 달가울 리가 있나? 이 동네 대빵 야쿠프 뜻대로라면 PSR은 진작 여기서 쫓겨났어.
+Eh? I mean, yeah, you're schizing me out. You've got weird fucking eyes, and you're talking bullshit. = 엉? 뭐, 그래. 너 때문에 돌아 버리겠어. 눈깔은 씨발 이상하게 생겨 가지고 개소리나 하고 있잖아.
+... no? = ...아니라고?
+No what? = 뭐가 아닌데?
+"What sort of 'interesting'? If you're looking for a drink and shady dealings the bar in that glowy building with the lenin face is your friend. Tender's a bastard though." = "'재미있는 거'라니 어떤 거? 술이랑 구린 거래를 찾는다면 레닌 얼굴이 붙은 저 번쩍거리는 건물의 바가 딱이지. 바텐더는 개자식이지만."
+"A bastard? What did he do?" = "개자식? 무슨 짓을 했길래?"
+"Sounds like you probably racked up a tab. Typical drunk." = "외상값이 잔뜩 밀렸나 보네. 전형적인 주정뱅이군."
+"He chases you down like a wolf if you don't pay! He had some hick from the mob dent my shin over five rubles. Fucking cunt, that Vasily." = "돈 안 내면 늑대처럼 쫓아온다니까! 고작 5루블 때문에 마피아 촌놈을 시켜서 내 정강이를 찌그러뜨려 놨어. 좆같은 새끼야, 바실리 그놈은."
+"Vasily, is that his name?" = "바실리, 그게 그 사람 이름이야?"
+"Mob?" = "마피아?"
+"Yeah it is, don't go spreading it though. Guy likes to keep his name under wraps, only for those 'in the know'." = "그래, 근데 떠벌리고 다니진 마. 이름 알려지는 걸 싫어하거든. '아는 사람'들끼리만 아는 거야."
+Buncha sick bastards wandering around the place. Some of them hang by the old metro they dug up, others are waiting in the dark of the walkways to bash your knees in.\nBe careful in the underground, they'll mess up that angel face of yours. Well... it's not like it matters, your face doesn't look real anyway. = 이 근처를 어슬렁거리는 미친 새끼들이지. 놈들이 파낸 옛 지하철역 근처에 죽치는 패거리도 있고, 어두운 보행교에 숨어서 무릎을 박살 내려고 기다리는 놈들도 있어.\n지하에선 조심해. 그 천사 같은 얼굴이 엉망이 될 테니까. 뭐... 어차피 상관없겠지. 그 얼굴, 진짜 같지도 않으니.
+"Piss off." = "꺼져."
+Yeah but it'll cost you. = 그래, 근데 공짜는 아니야.
+
+# The dead girl
+She's dead. = 죽어 있다.
+(Received Suicide Note) = (유서를 얻었다)
+
+# Vasily, the bartender at the mall
+I can tell by your eyes, anything I serve you will only produce a fake effect. You've no true stomach. What do you want here? = 눈을 보면 알아. 뭘 내줘 봤자 너한텐 가짜 취기만 돌겠지. 진짜 위장이 없으니까. 여긴 왜 왔어?
+What do you know about Jakub Francizek? = 야쿠프 프란치셰크에 대해 아는 거 있어?
+I need a beer, honestly. = 솔직히 맥주가 필요해.
+Nothing. Don't ask me about that. = 없어. 그 얘긴 묻지 마.
+Yeah, a "beer", sure. = 그래, "맥주" 말이지. 어련하시겠어.
+I know you have info on Jakub. = 야쿠프에 대한 정보가 있다는 거 알아.
+Oh, I know what you're after now. Let me tell you something. The price of a life, how much is it to you? My life is worth a lot to me. I know what I saw that day, but there is no way in hell I'm telling. Tell Commissar Vasilyov he and his mercenaries can fuck off! = 아, 이제 뭘 노리는지 알겠군. 하나만 말하지. 목숨값이 얼마라고 생각해? 나한텐 내 목숨이 꽤 비싸거든. 그날 뭘 봤는지는 나도 알아. 하지만 죽어도 말 못 해. 바실리예프 정치위원한테 전해. 용병들이랑 같이 좆이나 까라고!
+What did you see that day? = 그날 뭘 봤는데?
+Calm down, I'm just doing... independent research. = 진정해. 그냥... 개인적인 조사야.
+More than I need to recount, and more than you and your red lot need to know. Stop extorting me. Vasilyov already knows my price. = 다시 떠올리기 싫을 만큼 봤지. 너랑 그 빨갱이 패거리가 알 필요도 없을 만큼. 그만 좀 뜯어내. 내 값은 바실리예프도 이미 알아.
+How much? = 얼만데?
+Enough to get the hell out of here. No less than 1000 zloty, and only if you bastards leave me alone too. I'll give you all the info you want, the pictures too. = 이 지긋지긋한 데를 뜰 만큼. 최소한 1000즈워티. 너희 새끼들이 날 내버려 두는 것도 조건이야. 그럼 원하는 정보는 다 줄게. 사진까지.
+I have your 1000 zloty. = 1000즈워티 가져왔어.
+I need to buy something else = 다른 걸 사고 싶은데.
+(Insufficient funds) = (돈이 모자란다)
+What'll it be? = 뭘로 줄까?
+Then talk to Metroface, you extorting bastard. Maybe he'll help you! = 그럼 메트로페이스한테나 가 봐, 이 갈취범 새끼야. 그놈이라면 도와줄지도 모르지!
+Back to extort me more? = 또 뜯어내러 왔어?
+Then hand it, quickly. This is enough... alright. Take your filth, and never look for me. = 그럼 빨리 내놔. 이 정도면... 됐어. 그 더러운 거 가지고 가. 다시는 날 찾지 마.
+(Bartenders Knowledge placed in inventory) = (바텐더의 정보가 인벤토리에 들어왔다)
+
+# Short answers in the conversations; the menus have these words in another form
+No? = 아니야?

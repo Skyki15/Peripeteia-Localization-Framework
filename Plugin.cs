@@ -35,7 +35,7 @@ public class Plugin : BasePlugin
         {
             Language.Load(Chosen.Value);
             Letters.Reset();
-            Japanese.Forget();
+            AsianText.Forget();
             Patches.Redraw();
             FlagMenu.Reset();
         };

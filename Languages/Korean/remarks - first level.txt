@@ -1,0 +1,69 @@
+# Korean: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = 쇼핑몰에 가면 더 좋은 무기를 구할 수 있어. 필레몬은 짜거든. 총을 안 좋아해.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = 아, 난 그 양반 심부름꾼이야. 물건을 승강기로 실어 날라서 창고에 부려 놓지.
+Boss does the talking, not me. = 말은 보스가 해. 내가 아니라.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = 그나저나 증강체 좋은 거 달았네. 급 낮은 걸로 바꿀 생각 없어? 보스가 값은 잘 쳐줄 텐데.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = 용병 일 한 지도 이제 몇 년 됐어. 확전 때는 동독에서 싸웠는데, 뭐, 그러고 나서 군대가 금방 무너졌지.
+Me? I was a tanker, why do you think I have no limbs? = 나? 전차병이었어. 내 팔다리가 왜 없겠어?
+I've been waiting for 20 minutes. = 20분째 기다리고 있어.
+
+# The party in the planetarium
+I didn't sign up for this shit... = 이딴 짓 하려고 들어온 게 아닌데...
+You should get out of here. Tonight's not a good night. = 여기서 나가는 게 좋아. 오늘 밤은 날이 아니야.
+Bet those bastards didn't see it coming! = 그 새끼들, 꿈에도 몰랐을걸!
+NATO money for fly honies. = NATO 돈으로 쌔끈한 언니들이랑 노는 거지.
+Fuckin' PSR are cracking down on our fun... = 좆같은 PSR 놈들이 우리 노는 걸 단속하고 있어...
+Careful. The boss is... not all there tonight. = 조심해. 보스가... 오늘 밤은 제정신이 아니야.
+You should go somewhere else. Boss lost his mind tonight. = 다른 데로 가 봐. 보스가 오늘 밤 맛이 갔어.
+You're clearly not from around here. = 딱 봐도 이 동네 사람은 아니네.
+I'm not going to do shit. = 난 좆도 안 할 거야.
+What a fucking joke... = 씨발, 웃기지도 않네...
+Pretty fuckin' schway, girly. = 존나 쌈박한데, 아가씨.
+Why don't'cha stay a lil while, I'm from the UK. = 좀 놀다 가지그래, 나 영국에서 왔거든.
+I need some fuckin' coke. = 씨발, 코카인 좀 해야겠어.
+Never seen you before, you one of us? = 처음 보는 얼굴인데, 너도 우리 쪽이야?
+I wouldn't go in. Boss is... I can't say anymore. = 나라면 안 들어가. 보스가... 더는 말 못 해.
+I'm telling you, leave. = 진짜로 하는 말이야, 가.
+
+# Polish soldiers
+Mm? Anything wrong? = 음? 무슨 문제 있나?
+Aaaah, my legs hurt. Been standing here all day. = 아아, 다리 아파. 하루 종일 여기 서 있었다고.
+You up to something? Why do you keep talking to me? = 무슨 꿍꿍이야? 왜 자꾸 말을 걸어?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = 여기 새로 왔나? 요즘 이사 오는 사람이 많아. 이 구역이 더 안전한 모양이야.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = 이 구역에 제2연방 부대가 있다더군. 멍청한 새끼들이 그만둘 때를 몰라.
+I came off the train here about six months ago, I'm from Łódź. = 여섯 달쯤 전에 열차 타고 여기 왔어. 난 우치 출신이야.
+Something to report? = 신고할 거라도 있나?
+You autistic or something? Say something. = 자폐증이라도 있어? 뭐라고 말 좀 해.
+Weirdo. = 이상한 녀석.
+Citizen? You need something? = 시민? 뭐 필요한 거라도?
+You're not from around here, are you? = 이 동네 사람 아니지?
+If you've got a crime to report talk to the lady at the back. = 범죄 신고라면 안쪽에 있는 아가씨한테 말해.
+I've been standing here all day, but it beats being on patrol in the chasm district. = 하루 종일 여기 서 있었지만, 협곡 구역 순찰보다는 낫지.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = 빨갱이들이 T72 포탑을 지붕 위로 끌어 올려서 거기 역에다 쏴 대기 시작했다던데.
+Move along, I'm not on break. = 가던 길 가. 난 근무 중이야.
+What do you want? You some kind of beggar? = 뭘 바라는 거야? 거지라도 되나?
+Stop talking to me, I'm busy. = 말 걸지 마, 바빠.
+The hell do you want? = 제기랄, 뭐야?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = 내가 왜 여기 있는지 나도 잘 모르겠어. 손짓으로 부르더니 바퀴벌레 대회 심판이 어쩌고 하더라고.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = 그러니까 저... 대회가 제대로 치러지는지 봐 달라는 거겠지? 저 여자애들은 자꾸 날 보고 웃는데, 무슨 말을 하는지 모르겠어. 폴란드어를 못 하거든.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = 안녀엉! 놀라지 마, 우리가 쥐랑 딱정벌레를 키우고 있거든. 이집트 사람들은 스카라베를 키웠지만, 우리한텐... 더 센 게 있어.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = 너무 놀라게 할까 봐 걱정하진 마, 그냥 근처에 쏘면 돼. 스케이트보드 타는 법은 우리가 걔들한테 알려 줄게.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = 별들 너머를 보고, 별자리를 하나하나 들여다봤어. 이 무한한 순간에 난 알아, 넌 얼굴부터 꽈당 넘어질 거야.
+Welcome, I humbly invite you to play with rats. = 어서 와, 쥐들이랑 노는 자리에 삼가 초대할게.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = 귀엽지 않아? 있지, 개구리알이 네 폐 속에서도 부화할까?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = 아, 여기? 그냥 작고 예쁜 아트리움이야. 특별한 날에만 와. 나한텐 좀 너무 미국스럽거든.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = 내게 거듭 말을 걸어라. 다시 물어라. 그러면 비밀을 말해 주마.
+If you're reading this, you've been in a coma for years now. = 이 글을 읽고 있다면, 당신은 벌써 몇 년째 혼수상태입니다.
+We're trying a new technique. = 저희는 새로운 방법을 시도하고 있습니다.
+We don't know where this message will end up in your dream, but we hope it works. = 이 메시지가 당신의 꿈속 어디에 닿을지는 모르지만, 효과가 있기를 바랍니다.
+Please wake up, we miss you. = 제발 깨어나 주십시오. 보고 싶습니다.
+Look at the picture! = 그림을 봐라!
+Ah, sorry if I bumped into you, I'm blind. = 아, 부딪쳤다면 죄송해요. 제가 앞을 못 봐서요.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = 어릴 때부터 앞을 못 봤어요... 그래도 PSR이 참 친절해서 보조금을 줘요.
+Hello, gal. = 안녕, 아가씨.

@@ -13,9 +13,9 @@ internal sealed class Drawing
 }
 
 /// <summary>
-/// The font that comes with the mod, for letters the menu fonts don't have (Russian, Japanese, Polish...). Reads the outlines
-/// out of the TrueType file and draws them the way the game's letter sheets hold them. Needs neither the game nor Windows,
-/// so it can be tested on its own and works the same everywhere.
+/// A font for letters the menu fonts don't have (Russian, Japanese, Polish...). Reads the outlines out of the TrueType file and
+/// draws them the way the game's letter sheets hold them. Needs neither the game nor Windows, so it can be tested on its own
+/// and works the same everywhere.
 /// </summary>
 internal sealed class SpareFont
 {
@@ -25,7 +25,7 @@ internal sealed class SpareFont
     private readonly byte[] _file;
     private readonly Dictionary<string, int> _tables = new();
     private readonly int _loca, _glyf, _hmtx, _letters, _widths, _map;
-    private readonly bool _longLoca;
+    private readonly bool _longLoca, _shortMap;
 
     public readonly int UnitsPerEm;
     /// <summary>How high a capital letter is, in units.</summary>
@@ -47,11 +47,14 @@ internal sealed class SpareFont
         int cmap = _tables["cmap"];
         for (int i = 0, n = U16(cmap + 2); i < n; i++)
         {
-            int at = cmap + (int)U32(cmap + 4 + 8 * i + 4);
-            if (U16(at) == 12) _map = at;
+            // The long kind of list (12) if there is one, or else the kind that ends at U+FFFF (4), which many fonts of Windows have.
+            int entry = cmap + 4 + 8 * i, system = U16(entry), at = cmap + (int)U32(entry + 4), kind = U16(at);
+            bool unicode = system == 0 || system == 3 && U16(entry + 2) is 1 or 10;
+            if (kind == 12 || kind == 4 && unicode && _map == 0) _map = at;
         }
         if (_map == 0) throw new FormatException("the font has no list of letters that can be read");
-        Capital = Outline(Index('H'), 0).SelectMany(c => c).Max(p => p.Y);
+        _shortMap = U16(_map) == 4;
+        Capital = Outline(Index('H'), 0).SelectMany(c => c).Select(p => p.Y).DefaultIfEmpty(UnitsPerEm * 0.72f).Max();
     }
 
     public bool Has(char c) => Index(c) != 0;
@@ -125,6 +128,7 @@ internal sealed class SpareFont
 
     private int Index(char c)
     {
+        if (_shortMap) return ShortIndex(c);
         int low = 0, high = (int)U32(_map + 12) - 1;
         while (low <= high)
         {
@@ -134,6 +138,23 @@ internal sealed class SpareFont
             else return (int)(U32(at + 8) + c - U32(at));
         }
         return 0;
+    }
+
+    /// <summary>The kind of list that ends at U+FFFF: four rows of numbers (last letter, first letter, what to add, where to look).</summary>
+    private int ShortIndex(char c)
+    {
+        int row = U16(_map + 6), last = _map + 14, low = 0, high = row / 2 - 1; // row = its length in bytes
+        while (low < high)
+        {
+            int middle = (low + high) / 2;
+            if (U16(last + 2 * middle) < c) low = middle + 1;
+            else high = middle;
+        }
+        int first = last + row + 2 + 2 * low, from = U16(first), add = U16(first + row), look = first + 2 * row;
+        if (c < from || c > U16(last + 2 * low)) return 0;
+        if (U16(look) == 0) return c + add & 0xFFFF;
+        int index = U16(look + U16(look) + 2 * (c - from));
+        return index == 0 ? 0 : index + add & 0xFFFF;
     }
 
     private List<Point[]> Outline(int index, int depth)

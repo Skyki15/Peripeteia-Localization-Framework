@@ -14,7 +14,8 @@ namespace LocalizationFramework;
 /// <summary>
 /// The menu fonts are letter sheets that only hold the letters the game needs itself. This adds the ones a translation needs
 /// (ä, ö, ü...), made of the font's own letters and dots, on a second sheet. Everything else that is missing (Russian, Japanese,
-/// é, ł...) is drawn from the font that comes with the mod, on more sheets, when it is needed. Only in memory: no game file is changed.
+/// é, ł...) is drawn from the font that comes with the mod, on more sheets, when it is needed, and Korean from the font every Windows
+/// has for it. Only in memory: no game file is changed.
 /// Unity's other text parts take missing letters from the fonts of Windows by themselves.
 /// </summary>
 internal static class Letters
@@ -27,7 +28,7 @@ internal static class Letters
         public Dictionary<char, string> Instead = new();
     }
 
-    /// <summary>The last sheet with letters of the spare font, for one menu font: more letters go there until it is full.</summary>
+    /// <summary>The last sheet with letters of the spare fonts, for one menu font: more letters go there until it is full.</summary>
     private sealed class Sheet
     {
         public Texture2D Texture;
@@ -42,8 +43,8 @@ internal static class Letters
     private static readonly Dictionary<IntPtr, Sheet> Sheets = new();
     private static readonly HashSet<string> Reported = new();
     private static readonly HashSet<string> Failed = new(), FailedSpare = new();
-    private static SpareFont _spare;
-    private static bool _spareLooked;
+    private static readonly List<SpareFont> Spares = new();
+    private static Queue<string> _fontFiles; // those not looked at yet
     private static int _drawn, _drawnReported;
     private static double _drawnMs;
 
@@ -87,7 +88,7 @@ internal static class Letters
                 if (has.ContainsKey(c)) continue;
                 char letter = Dots.Base(c);
                 if (letter != '\0' && has.ContainsKey(letter) && has.ContainsKey('.') && !Failed.Contains(font.name)) build.Add(c);
-                else if (Fixed(c) is { } other) instead[c] = other; // everything else comes from the spare font
+                else if (Fixed(c) is { } other) instead[c] = other; // everything else comes from the spare fonts
             }
 
             string failed = null;
@@ -118,22 +119,42 @@ internal static class Letters
         return instead;
     }
 
-    // ------------------------------------------------------------------ the spare font
+    // ------------------------------------------------------------------ the spare fonts
 
-    private static SpareFont Spare()
+    /// <summary>
+    /// The mod's own font, then any other .ttf somebody has put next to it, and then the Korean one of Windows, which is too large to
+    /// come with the mod.
+    /// </summary>
+    private static IEnumerable<string> FontFiles()
     {
-        if (_spareLooked) return _spare;
-        _spareLooked = true;
-        try
+        var folder = Path.Combine(Path.GetDirectoryName(typeof(Letters).Assembly.Location) ?? ".", "Fonts");
+        var own = Path.Combine(folder, "MPLUS1p-Medium.ttf");
+        yield return own;
+        if (Directory.Exists(folder))
+            foreach (var other in Directory.GetFiles(folder, "*.ttf").OrderBy(f => f, StringComparer.OrdinalIgnoreCase))
+                if (!other.Equals(own, StringComparison.OrdinalIgnoreCase)) yield return other;
+        foreach (var korean in new[] { "malgunbd.ttf", "malgun.ttf" }) // the bold one goes better with the menus' strong letters
+            yield return Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Fonts), korean);
+    }
+
+    /// <summary>The spare font with this number, or null when there are no more. A file is only read when somebody asks for it.</summary>
+    private static SpareFont Spare(int number)
+    {
+        while (Spares.Count <= number)
         {
-            var file = Path.Combine(Path.GetDirectoryName(typeof(Letters).Assembly.Location) ?? ".", "Fonts", "MPLUS1p-Medium.ttf");
-            _spare = new SpareFont(File.ReadAllBytes(file));
+            _fontFiles ??= new Queue<string>(FontFiles());
+            if (!_fontFiles.TryDequeue(out var file)) return null;
+            try
+            {
+                Spares.Add(new SpareFont(File.ReadAllBytes(file)));
+                Plugin.L.LogInfo($"Letters the menu fonts don't have come from {Path.GetFileName(file)}{(number == 0 ? "" : " too")}");
+            }
+            catch (Exception e)
+            {
+                Plugin.L.LogWarning($"{Path.GetFileName(file)} can't be used for letters the menu fonts don't have: {e.Message}");
+            }
         }
-        catch (Exception e)
-        {
-            Plugin.L.LogWarning($"The font for more letters can't be used, so letters the menu fonts don't have are written with plain ones: {e.Message}");
-        }
-        return _spare;
+        return Spares[number];
     }
 
     /// <summary>Draws the letters of a text that the menu font doesn't have yet.</summary>
@@ -152,20 +173,21 @@ internal static class Letters
         var letters = missing.Distinct().OrderBy(c => c).ToList();
         try
         {
-            var spare = FailedSpare.Contains(font.name) ? null : Spare();
-            if (spare != null) AddDrawn(font, letters, spare, known);
+            if (!FailedSpare.Contains(font.name)) AddDrawn(font, letters, known);
         }
         catch (Exception e)
         {
             FailedSpare.Add(font.name);
             Plugin.L.LogWarning($"Font \"{font.name}\": could not draw more letters ({e.GetType().Name}: {e.Message})");
         }
-        foreach (var c in letters) // not in the spare font either
+        foreach (var c in letters) // not in the spare fonts either
             if (!known.Has.Contains(c)) known.Instead[c] = Similar(c);
+        if (letters.Any(c => c is >= '\uAC00' and <= '\uD7A3' && !known.Has.Contains(c)) && Reported.Add("Korean"))
+            Plugin.L.LogWarning("The menus can't show Korean letters: this computer lacks the font Malgun Gothic (malgun.ttf). Any other .ttf font with Korean letters works too, in the mod's folder \"Fonts\"");
         _drawnMs += (Stopwatch.GetTimestamp() - start) * 1000.0 / Stopwatch.Frequency;
     }
 
-    private static void AddDrawn(TMP_FontAsset font, List<char> letters, SpareFont spare, Known known)
+    private static void AddDrawn(TMP_FontAsset font, List<char> letters, Known known)
     {
         float capital = 0, small = 0;
         uint indexH = 0, indexX = 0, index = 50000;
@@ -186,13 +208,25 @@ internal static class Letters
 
         int width = font.m_AtlasWidth, height = font.m_AtlasHeight, mode = (int)font.m_AtlasRenderMode;
         bool fades = (mode & 0x60) != 0; // SDF or SDFAA; the others are plain pictures of letters
-        var match = new Fitting(spare, capital, small, font.m_AtlasPadding, fades);
+        var fittings = new List<Fitting>();
+        Fitting With(char c) // the first of the spare fonts that has it
+        {
+            for (int i = 0; ; i++)
+            {
+                if (i == fittings.Count)
+                {
+                    if (Spare(i) is not { } spare) return null;
+                    fittings.Add(new Fitting(spare, capital, small, font.m_AtlasPadding, fades));
+                }
+                if (fittings[i].Has(c)) return fittings[i];
+            }
+        }
         if (!Sheets.TryGetValue(font.Pointer, out var sheet) || sheet.Number >= font.m_AtlasTextures.Length || font.m_AtlasTextures[sheet.Number]?.Pointer != sheet.Texture.Pointer) sheet = null;
 
         var done = new List<char>();
         foreach (var c in letters)
         {
-            if (!match.Has(c)) continue;
+            if (With(c) is not { } match) continue;
             var d = match.Draw(c);
             int w = d.W + 2 * d.Border, h = d.H + 2 * d.Border, x = 0, y = 0;
             if (sheet == null || !sheet.Rows.Place(w, h, out x, out y))
@@ -218,7 +252,7 @@ internal static class Letters
         font.ReadFontAssetDefinition(); // makes its lookup tables again
         _drawn += done.Count;
         if (Reported.Add(font.name + " drawn"))
-            Plugin.L.LogInfo($"Font \"{font.name}\" (H {capital:0.#}, x {small:0.#}, border {font.m_AtlasPadding}, mode {mode}): {done.Count} letters drawn from the spare font, sheet {sheet.Number}: {string.Concat(done.Take(40))}");
+            Plugin.L.LogInfo($"Font \"{font.name}\" (H {capital:0.#}, x {small:0.#}, border {font.m_AtlasPadding}, mode {mode}): {done.Count} letters drawn from the spare fonts, sheet {sheet.Number}: {string.Concat(done.Take(40))}");
     }
 
     private static Sheet NewSheet(TMP_FontAsset font, int width, int height)

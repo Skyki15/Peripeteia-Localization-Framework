@@ -97,7 +97,8 @@ internal static class Patches
         long start = Stopwatch.GetTimestamp();
         try
         {
-            if (words.Japanese) Japanese.Prefer(__instance.m_FontData?.m_Font);
+            bool asian = words.Japanese || words.Korean;
+            if (asian) AsianText.Prefer(__instance.m_FontData?.m_Font, words.Korean);
             if (LeftAlone.TryGetValue(__instance.Pointer, out int id) && id == __instance.GetInstanceID()) return;
             var english = __instance.m_Text;
             var other = words.Of(english);
@@ -105,7 +106,7 @@ internal static class Patches
             __instance.m_Text = other;
             Swapped[__instance.Pointer] = other;
             __state.English = english;
-            if (words.Japanese) __state.Lines = Japanese.Spread(__instance.m_FontData);
+            if (asian) __state.Lines = AsianText.Spread(__instance.m_FontData);
             Shown.Count("HUD", english, other);
         }
         catch (Exception e) { Util.Warn("text", e); }
@@ -163,6 +164,7 @@ internal static class Patches
             var english = __instance.m_text;
             var other = words.Of(english);
             if (other == null) return;
+            if (words.Korean) AsianText.EndLinesAtSpaces();
             __instance.m_text = Letters.Fit(__instance.m_fontAsset, other, words.SpecialLetters);
             __state = english;
             Shown.Count("menu", english, other);

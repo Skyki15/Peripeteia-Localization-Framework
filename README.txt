@@ -3,15 +3,15 @@ LOCALIZATION FRAMEWORK 1.0.0
 Shows the texts of Peripeteia in another language. A language is a folder
 with text files, so anyone can translate without programming.
 
-It comes with German, Polish, Ukrainian, Brazilian Portuguese, Russian and
-Japanese: menus, options, keys, prompts, save messages, all guns, ammunition
-and implants with their descriptions, all diary entries, all notes and
-computers (but three that quote real books), and the conversations, remarks,
-people and things of all levels.
+It comes with German, Polish, Ukrainian, Brazilian Portuguese, Russian,
+Japanese and Korean: menus, options, keys, prompts, save messages, all guns,
+ammunition and implants with their descriptions, all diary entries, all notes
+and computers (but three that quote real books), and the conversations,
+remarks, people and things of all levels.
 
-No native speaker has checked the Polish, Ukrainian, Portuguese, Russian and
-Japanese texts yet. If you find a mistake, correct it in the text file and
-tell me about it.
+No native speaker has checked the Polish, Ukrainian, Portuguese, Russian,
+Japanese and Korean texts yet. If you find a mistake, correct it in the text
+file and tell me about it.
 
 
 INSTALL
@@ -70,8 +70,8 @@ To see your changes without a restart, switch the language to English and
 back.
 
 The labels in the options are narrow: about ten letters fit in a line, or
-five Japanese signs. Don't put spaces between Japanese signs: prompts,
-dialogues and notes break the line there.
+five Japanese or Korean signs. Don't put spaces between Japanese signs:
+prompts, dialogues and notes break the line there.
 Notes may be longer than the English ones: if one doesn't fit on the screen,
 its letters get smaller. The diary's list shows only the start of an entry;
 the mod takes that from your translation of the whole entry.
@@ -83,12 +83,15 @@ GOOD TO KNOW
   settings: they moved to the flag.
 - Voices, pictures and the babble of the man on the screens stay as they are.
 - The fonts of the menus only have English letters. The mod adds the others:
-  accents, Polish, Russian, Ukrainian, Greek, Japanese. They look a little
-  plainer than the game's own. Korean and Chinese don't work in the menus yet.
+  accents, Polish, Russian, Ukrainian, Greek, Japanese, Korean. They look a
+  little plainer than the game's own. Chinese doesn't work in the menus yet.
 - The game's typewriter font lacks many letters too. Notes that need them are
   shown in Courier New, the typewriter font of Windows.
 - In prompts, dialogues and notes the Japanese signs come from Windows, from
-  the font Yu Gothic UI.
+  the font Yu Gothic UI. The Korean ones come from Malgun Gothic everywhere,
+  a font that is part of Windows 10 and 11. If they are missing in the menus
+  (Linux), put a font file with Korean letters (.ttf) into the Fonts folder
+  of this mod.
 - The language files hold story texts of the whole game: reading them spoils
   it.
 - Nothing in the game's own files or in your saves is changed. To remove
@@ -106,4 +109,4 @@ folder).
 CHANGELOG
 
 1.0.0  First release: German, Polish, Ukrainian, Brazilian Portuguese,
-       Russian and Japanese.
+       Russian, Japanese and Korean.

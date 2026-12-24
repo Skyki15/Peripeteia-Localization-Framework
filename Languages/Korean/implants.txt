@@ -1,0 +1,53 @@
+# Korean: implants
+
+Thermoptic Camo = 열광학 위장
+Makes you completely invisible to all enemies. = 모든 적에게 완전히 보이지 않게 된다.
+Puppeteer = 인형사
+Grants control over characters without dialog options. = 대화 선택지가 없는 인물을 조종할 수 있게 된다.
+Reflex enhancement = 반사신경 강화
+Greatly decreases reaction time, experienced as a slow-motion effect. = 반응 시간을 크게 줄여, 주변이 슬로 모션처럼 느껴진다.
+Regeneration = 재생
+Heals damage at a 1:1 energy to health ratio. = 에너지와 체력을 1:1 비율로 바꾸어 피해를 회복한다.
+Enhanced Strength = 근력 강화
+Allows picking up heavy objects, improves grip, throw strength and weapon handling. = 무거운 물건을 들 수 있게 되고, 쥐는 힘과 던지는 힘, 무기를 다루는 솜씨가 좋아진다.
+Enhanced mobility = 기동력 강화
+Increases all movement speed to 150%. Allows for higher jumps at a higher energy cost. = 모든 이동 속도가 150%로 빨라진다. 에너지를 더 써서 더 높이 뛸 수도 있다.
+Enhanced awareness = 감각 강화
+Displays additional information about highlighted characters and items. = 강조 표시된 인물과 아이템의 추가 정보를 보여 준다.
+Ballistic Reinforcement = 방탄 강화
+A fraction of incoming damage is turned into energy drain. = 받는 피해의 일부를 에너지 소모로 바꾼다.
+Mid-air boost = 공중 도약
+Always active, passive effect. Servos allow you to perform a single jump mid-fall, nullifying potential damage. = 항상 작동하는 지속 효과. 떨어지는 도중에 서보의 힘으로 한 번 도약해 낙하 피해를 없앨 수 있다.
+Silent step = 무음 보행
+Nullifies all noise made while walking and running. = 걷거나 달릴 때 나는 모든 소리를 없앤다.
+Nightvision = 야간 투시
+Gives ability to see even in pitch black darkness. = 칠흑 같은 어둠 속에서도 앞을 볼 수 있게 된다.
+Environmental Protection = 환경 방호
+Nullifies the adverse effects of chemical agents and fire. = 화학 물질과 불의 해로운 영향을 없앤다.
+Dual wield = 쌍수 장비
+Allows you to carry two guns at the same time. Limits left hand dexterity. = 총 두 자루를 동시에 들 수 있다. 다만 왼손으로 할 수 있는 일이 줄어든다.
+Map Drone = 지도 드론
+Releases a remote-controlled drone for getting your bearings and scouting. Shooting possible during operation. = 위치를 파악하고 정찰하는 데 쓰는 원격 조종 드론을 띄운다. 조종 중에도 사격할 수 있다.
+
+# The long descriptions
+Popularly dubbed the "cloak", thermoptic camouflage is an active stealth technology that uses fiberscopic threads woven under the user's epidermis to create the illusion of "bending" light around them. Easily tricks thermovisual devices and biological eyes. = 흔히 "클로킹"이라고 부르는 열광학 위장은 사용자의 표피 밑에 짜 넣은 광섬유로 빛이 몸을 "휘어" 돌아가는 듯한 환영을 만드는 능동 은신 기술이다. 열화상 장비도 생물의 눈도 쉽게 속인다.
+All organisms desperately want to live. Give HeLa cells a bit of fine-tuned growth medium, a chrysotile scaffolding and prod 'em with some electric current and they'll form new tissues in no time. Modify their genetics and they'll secrete advanced polymers, healing damaged cyborgs. = 모든 생명체는 필사적으로 살고 싶어 한다. 헬라 세포에 알맞게 조절한 배양액과 크리소타일 지지체를 주고 전류로 콕콕 찔러 주면 순식간에 새 조직을 만들어 낸다. 유전자까지 손보면 고급 폴리머를 분비해 손상된 사이보그를 치유한다.
+This one's completely off the books, the darkest secret among the spooks. Referred to as "Frankenstein controls", the constant threshold brainthought radio intercept implant will take over any weak-willed person's mind and make them do your bidding. = 어떤 기록에도 없는, 첩보원들의 가장 어두운 비밀. "프랑켄슈타인 조종 장치"라 불리는 이 상시 역치 뇌내 사고 무선 감청 임플란트는 의지가 약한 사람이라면 누구든 정신을 빼앗아 시키는 대로 움직이게 한다.
+Bionic implants are a great improvement upon a human's capabilities, giving even the lightweight models the ability to effortlessly control heavy weapon recoil and pick up any object with enhanced gyroscopic precision and superhuman strength. = 생체공학 임플란트는 인간의 능력을 크게 끌어올린다. 경량형 모델조차 중화기의 반동을 거뜬히 다스리고, 향상된 자이로 정밀도와 초인적인 힘으로 무엇이든 집어 든다.
+System overvoltaging is a practice that is both extremely dangerous and widely used to give combatants that split-second edge in a fight. Its effect is experienced as a slowing down of time, accompanied by both sensory distortion and overstimulation. = 시스템 과전압은 극도로 위험하지만, 싸움에서 찰나의 우위를 얻으려고 널리 쓰는 방법이다. 시간이 느려지는 듯이 느껴지며, 감각 왜곡과 과잉 자극이 함께 따라온다.
+A colloidal solution of Polish-mined clinochrysotile fibers is a successful alternative to "decadent" Kevlar used in body armor and cyborg shells. This implant improves the bullet resistance of the material by flash-freezing it on impact. = 폴란드에서 캔 클리노크리소타일 섬유의 콜로이드 용액은 방탄복과 사이보그 외피에 쓰는 "퇴폐적인" 케블라를 훌륭하게 대체한다. 이 임플란트는 충격을 받는 순간 그 소재를 급속 냉각해 방탄 성능을 높인다.
+Opponents of human augmentation like to call it an "unnatural" process. They should be shown this little gizmo, made to mimic the biomechanics of mammalian predators. Popular among covert operators, this implant makes the user's every step completely silent. = 인체 증강에 반대하는 이들은 그걸 "부자연스러운" 일이라고 부르기를 좋아한다. 그런 이들에게는 포유류 포식자의 생체 역학을 본뜬 이 조그만 장치를 보여 줘야 한다. 비밀 요원들에게 인기 있는 이 임플란트는 모든 발걸음을 완전히 소리 없게 만든다.
+A ghastly mask that allegedly allows the wearer to see the hidden side of this world. = 쓰면 이 세상의 숨은 면이 보인다고들 하는 섬뜩한 가면.
+Seemingly no effect on anything. = 아무런 효과도 없어 보인다.
+Wonders of miniaturization, insectoidal automatons are a spook's best friend. Or were, before most insects they mimic went extinct, making a buzzing intruder quite suspicious. This advanced version has active noise cancelling and built-in camo, maintaining a low profile. = 소형화의 경이인 곤충형 자동 기계는 첩보원의 가장 친한 친구다. 적어도 본떠 만든 곤충이 거의 다 멸종해서 윙윙대는 불청객이 몹시 수상해지기 전까지는 그랬다. 이 개량형은 능동 소음 제거와 내장 위장 기능을 갖춰 눈에 잘 띄지 않는다.
+Movies make it look easy but ambidexterity is a rare trait, attained by years of training or natural genius. But doubling your firepower is such an enticing prospect, soldiers are willing to mangle their off-hand by installing this implant. = 영화에서는 쉬워 보이지만, 양손잡이는 오랜 훈련이나 타고난 재능으로만 얻는 드문 자질이다. 그래도 화력을 두 배로 늘린다는 유혹이 워낙 커서, 병사들은 반대쪽 손을 망가뜨리면서까지 이 임플란트를 단다.
+Putting a filter in your throat isn't enough in modern CBRN warfare, as early cybernetic soldiers learned the hard way. This implant neutralizes chemical agents through surfactance, preventing blisters, paralysis and oxidation. Luckily, cyborgs have little living tissue to protect. = 초기 사이버네틱 병사들이 호되게 배웠듯이, 현대 화생방전에서는 목에 필터를 다는 것만으로는 부족하다. 이 임플란트는 계면활성 작용으로 화학 작용제를 중화해 수포, 마비, 산화를 막는다. 다행히 사이보그에게는 지켜야 할 생체 조직이 얼마 없다.
+Highlights usable items = 쓸 수 있는 아이템을 강조 표시한다
+Cybernetic soldiers are capable of increasing their running speed and jump height at will, by overpressurizing lower limb actuators within safety limits, at the cost of battery life. Holding the jump button will increase jump height. = 사이버네틱 병사는 안전 한도 안에서 하체 구동기의 압력을 높여 달리기 속도와 점프 높이를 마음대로 올릴 수 있다. 대신 배터리가 빨리 닳는다. 점프 버튼을 길게 누르면 더 높이 뛴다.
+The Soviet Luna nightvision System's optoelectronic tubes require an electrical current to enable light enhancing capabilities, while the photoreflective film mimicking the tapetum lucidum membrane of nocturnal animals gives its users' eyes a distinctive azure glow. = 소련제 루나 야간 투시 장치의 광전관은 빛을 증폭하려면 전류가 필요하다. 야행성 동물의 휘판을 본뜬 반사막 때문에 사용자의 눈은 특유의 푸른빛을 띤다.
+"Knowing is half the battle", they say. And the more you know, the more effectively you can dispense violence. This implant expands the already available IFF information, allowing you to better react and plan fights, or choose to avoid them. = "알면 반은 이긴 싸움"이라고들 한다. 그리고 많이 알수록 폭력도 더 효과적으로 베풀 수 있다. 이 임플란트는 기존의 피아 식별 정보를 넓혀 싸움에 더 잘 대응하고 계획을 세우거나, 아예 피할 수 있게 해 준다.
+The Soviet Luna Nightvision System implant marries the latest developments in optoelectronics and bionic engineering. The cutting edge miniaturized photomultiplier tubes require an electrical current to enable the excellent light enhancing capabilities, while the photoreflective film mimicking the tapetum lucidum membrane of nocturnal animals gives its users’ eyes a distinctive azure glow. = 소련제 루나 야간 투시 임플란트는 광전자 공학과 생체공학의 최신 성과를 결합한 물건이다. 최첨단 초소형 광전자 증배관이 뛰어난 빛 증폭 능력을 내려면 전류가 필요하고, 야행성 동물의 휘판을 본뜬 반사막은 사용자의 눈에 특유의 푸른빛을 띠게 한다.
+Systems overvoltaging is a practice among cybernetic soldiers that is both extremely dangerous and widely used to give combatants that split second edge in a fight. Its effect is experienced by the user as a slowing down of time, accompanied by both sensory distortion and overstimulation. = 시스템 과전압은 극도로 위험하지만, 사이버네틱 병사들이 싸움에서 찰나의 우위를 얻으려고 널리 쓰는 방법이다. 사용자에게는 시간이 느려지는 듯이 느껴지며, 감각 왜곡과 과잉 자극이 함께 따라온다.
+Popularly called a “cloak”, thermoptic camouflage is an active stealth technology that uses subdermal fiberscopic threads and active optical amplifiers to create the illusion of “bending” light around its user. Unlike the visible spectrum, infrared is blocked by addidional piezoelectric generators partially powering the device – their actual amperage is miniscule but it effectively tricks thermovisual devices used by bots. = 흔히 "클로킹"이라고 부르는 열광학 위장은 피하 광섬유와 능동 광증폭기로 빛이 사용자를 "휘어" 돌아가는 듯한 환영을 만드는 능동 은신 기술이다. 가시광선과 달리 적외선은 장치 전력의 일부를 대는 추가 압전 발전기가 막는다. 실제 전류는 아주 미미하지만, 로봇이 쓰는 열화상 장비를 속이기에는 충분하다.
+Most cybernetic supersoldiers are capable of increasing their running speed and jump height at will, by overpressurizing their lower limb actuators within safety limits, at the cost of extra battery life. Holding the jump button will increase jump height. = 사이버네틱 초인 병사는 대부분 안전 한도 안에서 하체 구동기의 압력을 높여 달리기 속도와 점프 높이를 마음대로 올릴 수 있다. 대신 배터리를 더 잡아먹는다. 점프 버튼을 길게 누르면 더 높이 뛴다.
+Modern bionic implants are a great improvement upon a human’s biological capabilities, giving more lightweight models, like Marie’s, the ability to effortlessly hold onto any ledge and shimmy across it. When active enhancements are activated, this implant allows the user to decrease weapon recoil and pick up any object with enhanced gyroscopic precision and throw it with extra strength. = 현대의 생체공학 임플란트는 인간의 생물학적 능력을 크게 끌어올려서, 마리 같은 경량형 모델도 어떤 턱이든 거뜬히 붙잡고 옆으로 타고 갈 수 있다. 능동 강화를 켜면 무기의 반동이 줄고, 향상된 자이로 정밀도로 무엇이든 집어 들어 더 세게 던질 수 있다.

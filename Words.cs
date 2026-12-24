@@ -29,13 +29,15 @@ internal sealed class Words
     private readonly HashSet<string> _untranslated = new(StringComparer.OrdinalIgnoreCase);
     private readonly List<Pattern> _patterns = new();
     private readonly Dictionary<string, string> _cache = new();
+    private int _kana, _hangul;
 
     /// <summary>Lines that can't be used, in words for whoever wrote the file.</summary>
     public readonly List<string> Problems = new();
     /// <summary>All letters in the translations that aren't plain English ones.</summary>
     public readonly HashSet<char> SpecialLetters = new();
     /// <summary>Whether this is Japanese: only that is written with kana. Chinese uses many of the other signs too.</summary>
-    public bool Japanese { get; private set; }
+    public bool Japanese => _kana > _hangul;
+    public bool Korean => _hangul > _kana;
     /// <summary>Called once for every text that has no translation yet.</summary>
     public Action<string> Missing;
 
@@ -68,7 +70,8 @@ internal sealed class Words
             foreach (var c in Gap.Replace(translation, ""))
             {
                 if (c > '~') SpecialLetters.Add(c);
-                Japanese |= c is >= '\u3041' and <= '\u30FA';
+                if (c is >= '\u3041' and <= '\u30FA') _kana++;
+                else if (IsHangul(c)) _hangul++;
             }
             if (Gap.IsMatch(english)) AddPattern(file, number, english, translation);
             else if (_whole.TryGetValue(english, out var other) && other != translation)
@@ -156,12 +159,12 @@ internal sealed class Words
             if (next != other) sure = Math.Min(sure, Alike(next, other));
         }
         if (other == null) return null;
-        int fits = 0; // Japanese signs are twice as wide as other letters
+        int fits = 0; // Japanese and Korean signs are twice as wide as other letters
         for (int width = 0; fits < other.Length && (width += IsAsian(other[fits]) ? 2 : 1) <= start.Length; fits++) { }
         if (sure >= ShortestStart) fits = Math.Min(fits, sure);
         if (fits == other.Length) return Framed(text, other);
         int end = other.LastIndexOf(' ', fits); // between two words, and not longer than the English one; Japanese has no spaces
-        return Framed(text, other[..(end < fits / 2 || IsAsian(other[fits]) ? fits : end)] + " " + CutOff);
+        return Framed(text, other[..(end < fits / 2 || IsAsian(other[fits]) && !IsHangul(other[fits]) ? fits : end)] + " " + CutOff);
     }
 
     /// <summary>How many letters two texts have in common at the start.</summary>
@@ -236,11 +239,13 @@ internal sealed class Words
         if (word == null) return null;
         char mark = trimmed[^1];
         if (mark == '.' && word.Length > 0 && ".?!…。？！".IndexOf(word[^1]) >= 0) return word + text[trimmed.Length..]; // it has its end already
-        if (word.Length > 0 && IsAsian(word[^1])) mark = "。：！？"[".:!?".IndexOf(mark)];
+        if (word.Length > 0 && IsAsian(word[^1]) && !IsHangul(word[^1])) mark = "。：！？"[".:!?".IndexOf(mark)];
         return word + mark + text[trimmed.Length..];
     }
 
     private static bool IsAsian(char c) => c >= '\u2E80';
+    /// <summary>Korean letters. That language has spaces between its words and ends its sentences with . ! ? like English.</summary>
+    private static bool IsHangul(char c) => c is >= '\uAC00' and <= '\uD7A3';
 
     /// <summary>One space instead of any line breaks and spaces in a row, none at the ends: how the texts are compared.</summary>
     public static string Plain(string text)
