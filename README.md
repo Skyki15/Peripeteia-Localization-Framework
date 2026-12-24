@@ -2,7 +2,7 @@
 
 BepInEx mod for the game Peripeteia. Shows the game's texts in another language. A language is a folder with text files, so anyone can translate without programming.
 
-**Download:** [Releases](https://github.com/Skyki15/Peripeteia-Localization-Framework/releases)
+**Download:** [Localization Framework on ModDB](https://www.moddb.com/games/peripeteia/addons/peripeteia-localization-framework)
 
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
