@@ -23,7 +23,8 @@ internal static class Patches
 
     /// <summary>
     /// Text parts to leave alone (address and number of the object, because an address is used again later): the ones the dialogue
-    /// box types into, which hold half a translated line most of the time, and the ones the player types into, like a save's name.
+    /// box types into, which hold half a translated line most of the time, the ones the player types into, like a save's name, and
+    /// the names of the languages next to their flags.
     /// </summary>
     private static readonly Dictionary<IntPtr, int> LeftAlone = new();
     /// <summary>Translated lines the dialogue box has got: a click to skip sends the same line through again.</summary>
@@ -50,7 +51,23 @@ internal static class Patches
         bool chatter = TryPatch(AccessTools.Method(typeof(videmarkov), nameof(videmarkov.invokechangetext)), Method(nameof(ChatterPre)), Method(nameof(ChatterPost)));
         TryPatch(AccessTools.Method(typeof(TextAnimation), nameof(TextAnimation.OnStart)), null, Method(nameof(TypingPost)));
         bool entry = TryPatch(AccessTools.Method(typeof(InputField), nameof(InputField.UpdateLabel)), Method(nameof(EntryPre)), null);
-        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry}");
+        bool flag = TryPatch(AccessTools.Method(typeof(MainMenu), nameof(MainMenu.Update)), null, Method(nameof(MenuPost)));
+        bool notes = TryPatch(AccessTools.Method(typeof(newspaper), nameof(newspaper.readobject)), null, Method(nameof(NotePost)));
+        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry} flag={flag} notes={notes}");
+    }
+
+    /// <summary>This text part is never translated.</summary>
+    public static void LeaveAlone(Text text)
+    {
+        if (text is not null) LeftAlone[text.Pointer] = text.GetInstanceID();
+    }
+
+    private static void MenuPost(MainMenu __instance) => FlagMenu.Tick(__instance);
+
+    private static void NotePost(newspaper __instance)
+    {
+        try { NoteFont.Choose(__instance); }
+        catch (Exception e) { Util.Warn("note font", e); }
     }
 
     private static HarmonyMethod Method(string name) => new(typeof(Patches), name);
@@ -72,48 +89,50 @@ internal static class Patches
 
     // ------------------------------------------------------------------ prompts, HUD, dialogues
 
-    private static void TextPre(Text __instance, out string __state)
+    private static void TextPre(Text __instance, out (string English, float? Lines) __state)
     {
-        __state = null;
+        __state = default;
         var words = Language.Words;
         if (words == null || IsSwapped(__instance)) return;
         long start = Stopwatch.GetTimestamp();
         try
         {
+            if (words.Japanese) Japanese.Prefer(__instance.m_FontData?.m_Font);
             if (LeftAlone.TryGetValue(__instance.Pointer, out int id) && id == __instance.GetInstanceID()) return;
             var english = __instance.m_Text;
             var other = words.Of(english);
             if (other == null) return;
             __instance.m_Text = other;
             Swapped[__instance.Pointer] = other;
-            __state = english;
+            __state.English = english;
+            if (words.Japanese) __state.Lines = Japanese.Spread(__instance.m_FontData);
             Shown.Count("HUD", english, other);
         }
         catch (Exception e) { Util.Warn("text", e); }
         finally { Shown.Spent(start); }
     }
 
-    private static void TextPost(Text __instance, string __state)
+    private static void TextPost(Text __instance, (string English, float? Lines) __state)
     {
-        if (__state == null) return;
-        __instance.m_Text = __state;
+        if (__state.English == null) return;
+        __instance.m_Text = __state.English;
+        if (__state.Lines is { } lines) __instance.m_FontData.m_LineSpacing = lines;
         Swapped.Remove(__instance.Pointer);
     }
 
     private static bool IsSwapped(Text text) => Swapped.TryGetValue(text.Pointer, out var other) && other == text.m_Text;
 
     /// <summary>Drawing: as above, and a translation that is too long for its box gets smaller letters instead of losing its last lines.</summary>
-    private static void DrawPre(Text __instance, out (string English, int Smallest, int Largest, bool Fitted) __state)
+    private static void DrawPre(Text __instance, out ((string English, float? Lines) Before, int Smallest, int Largest, bool Fitted) __state)
     {
         __state = default;
-        TextPre(__instance, out var english);
-        if (english == null && !IsSwapped(__instance)) return;
-        __state.English = english;
+        TextPre(__instance, out __state.Before);
+        if (__state.Before.English == null && !IsSwapped(__instance)) return;
         try
         {
             var look = __instance.m_FontData;
             if (look == null || look.m_BestFit || look.m_VerticalOverflow != VerticalWrapMode.Truncate || look.m_HorizontalOverflow != HorizontalWrapMode.Wrap) return;
-            __state = (english, look.m_MinSize, look.m_MaxSize, true);
+            __state = (__state.Before, look.m_MinSize, look.m_MaxSize, true);
             look.m_MinSize = Math.Max(1, look.m_FontSize / 2);
             look.m_MaxSize = look.m_FontSize;
             look.m_BestFit = true;
@@ -121,9 +140,9 @@ internal static class Patches
         catch (Exception e) { Util.Warn("text size", e); }
     }
 
-    private static void DrawPost(Text __instance, (string English, int Smallest, int Largest, bool Fitted) __state)
+    private static void DrawPost(Text __instance, ((string English, float? Lines) Before, int Smallest, int Largest, bool Fitted) __state)
     {
-        TextPost(__instance, __state.English);
+        TextPost(__instance, __state.Before);
         if (!__state.Fitted) return;
         var look = __instance.m_FontData;
         look.m_BestFit = false;
@@ -193,8 +212,7 @@ internal static class Patches
     {
         try
         {
-            var text = __instance.attachedText;
-            if (text is not null) LeftAlone[text.Pointer] = text.GetInstanceID();
+            LeaveAlone(__instance.attachedText);
         }
         catch (Exception e) { Util.Warn("dialogue", e); }
     }
@@ -208,8 +226,7 @@ internal static class Patches
     {
         try
         {
-            var text = __instance.m_TextComponent;
-            if (text is not null) LeftAlone[text.Pointer] = text.GetInstanceID();
+            LeaveAlone(__instance.m_TextComponent);
         }
         catch (Exception e) { Util.Warn("text entry", e); }
     }
@@ -275,7 +292,7 @@ internal static class Shown
         _reported = all;
         var parts = new List<string>();
         foreach (var (way, texts) in Ways) parts.Add($"{way} {texts.Count}");
-        Plugin.L.LogInfo($"Translated so far: {string.Join(", ", parts)} different texts; {_calls} looked at in {_ticks * 1000.0 / Stopwatch.Frequency:0.0} ms altogether");
+        Plugin.L.LogInfo($"Translated so far: {string.Join(", ", parts)} different texts; {_calls} looked at in {_ticks * 1000.0 / Stopwatch.Frequency:0.0} ms altogether{Letters.Report()}");
     }
 
     private static string Short(string text)

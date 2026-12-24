@@ -1,0 +1,205 @@
+# German: conversations in the Memorial Tower, its mall and its station
+
+# Commissar Vasilyov of the Red Underground
+Welcome, girl, I've been told you're looking for things that eyes oft not see. The red underground has eyes that may yet help. = Willkommen, Mädchen. Man sagt mir, du suchst Dinge, die ein Auge selten erblickt. Der Rote Untergrund hat Augen, die dir vielleicht weiterhelfen.
+I am, but it's not going to be free is it? = Tu ich, aber umsonst wird das nicht, oder?
+Yes, you are astute. = Ja, du bist scharfsinnig.
+I'm looking for a bunker. = Ich suche einen Bunker.
+Tell me about it. This city is a tomb of hellfire-resistant catacombs, I'll need... specifics. = Erzähl mir davon. Diese Stadt ist ein Grab voller höllenfeuerfester Katakomben, ich brauche... Einzelheiten.
+It's advanced, and well hidden. If someone found it, they'd talk about it. It would be bragged of, or spoken in hushed tongues. = Er ist hochmodern und gut versteckt. Wer ihn findet, würde darüber reden. Damit prahlen oder nur im Flüsterton davon sprechen.
+Come to think about it, I've heard murmurs of... something like that, from some... associates. But, the information will cost you more than the lives of a few of my men. This is... the sort of thing that was for "my eyes only". = Jetzt, wo du es sagst, ich habe ein Raunen gehört von... so etwas in der Art, von ein paar... Bekannten. Aber die Auskunft kostet dich mehr als das Leben von ein paar meiner Männer. Das ist... etwas, das "nur für meine Augen bestimmt" war.
+Name your price. = Nenn deinen Preis.
+You're to the point, I like that. I like you, truly. Charming thing you are, if only you weren't built for murder I might call you cute. The job is simple, we need you to convince Jakub Francizsek, the leader of the local ethnic gang of Byelorussians, of our cause! Ah-haha. = Du kommst zur Sache, das gefällt mir. Du gefällst mir, wirklich. Ein bezauberndes Ding bist du, und wärst du nicht zum Morden gebaut, würde ich dich vielleicht süß nennen. Der Auftrag ist einfach: Du sollst Jakub Franciszek, den Anführer der weißrussischen Bande hier, von unserer Sache überzeugen! Ah-haha.
+And how should that be done? = Und wie soll das gehen?
+Without bloodshed. We need him alive, and for his men to accept us. He protects the local population, used to be a mob man, but they've not made their choice yet between the fascists and us. We want you to help them choose. Not to scrape his blood off the wall. = Ohne Blutvergießen. Wir brauchen ihn lebend, und seine Männer sollen uns annehmen. Er beschützt die Leute hier, war früher Mafioso, aber sie haben sich noch nicht zwischen den Faschisten und uns entschieden. Du sollst ihnen bei der Wahl helfen. Nicht sein Blut von der Wand kratzen.
+I see. = Verstehe.
+A good place to start would be the barman at the local pisshole. I hear he's had dealings with the guy. = Ein guter Anfang wäre der Barmann im örtlichen Pissloch. Der soll mit dem Kerl zu tun gehabt haben.
+So, is your work done? = Und, ist deine Arbeit getan?
+Yeah = Ja
+Good job, we will work together again. = Gut gemacht, wir werden wieder zusammenarbeiten.
+And the bunker? = Und der Bunker?
+Get on the next train, it's going to another district. You'll be looking for a commissar Dyatlov. He is head of information there; if there is something to know he knows it. I'll put in a good word for you. = Nimm den nächsten Zug, er fährt in einen anderen Bezirk. Dort suchst du einen Kommissar Dyatlov. Er leitet dort die Aufklärung; wenn es etwas zu wissen gibt, weiß er es. Ich lege ein gutes Wort für dich ein.
+Welcome, girl. I take it you're the blue eyed lass that shot four soldiers to defend my men? = Willkommen, Mädchen. Du bist also die Blauäugige, die vier Soldaten erschossen hat, um meine Männer zu verteidigen?
+Yeah, why? = Ja, warum?
+Well, we take care of our own here. You've done us a great service. We've been trying to push the Poles out for weeks. What can I do for you? Or, rather, what do you want from us? No one works for free. = Nun, wir hier kümmern uns um unsere Leute. Du hast uns einen großen Dienst erwiesen. Seit Wochen versuchen wir, die Polen hinauszudrängen. Was kann ich für dich tun? Oder vielmehr: Was willst du von uns? Niemand arbeitet umsonst.
+Jakub is dead = Jakub ist tot
+... why? = ... warum?
+I killed him. = Ich habe ihn getötet.
+Then you have failed us, in every way. Leave. = Dann hast du uns enttäuscht, in jeder Hinsicht. Geh.
+(Listen to him and leave...) = (Auf ihn hören und gehen...)
+Not yet. = Noch nicht.
+
+# A partisan at the entrance
+Halt, girl, what business have you here? = Halt, Mädchen, was hast du hier zu suchen?
+I'm looking for work = Ich suche Arbeit
+I'm looking for a way into the tower = Ich suche einen Weg in den Turm
+Well then you've come to the right place, come in and talk to the commander. He wears a beret. = Na, dann bist du hier richtig. Komm rein und sprich mit dem Kommandanten. Er trägt ein Barett.
+Why would you want that? Are you some sort of weirdo? = Wozu das denn? Bist du nicht ganz dicht?
+I have business there. = Ich habe dort zu tun.
+
+# Partisans after the fight
+Why did you join us, you're no local. I've never seen you before. = Warum hast du uns geholfen? Du bist nicht von hier. Ich hab dich noch nie gesehen.
+Do you know where the bunker is? = Weißt du, wo der Bunker ist?
+Searching for info, huh? That's your game? Tell you what, you did us a favor. There's a network underground, in the filth, in the sewer. The dim land. We have men down there, find them. Tell them you need particular info, they might lead you in the right direction. = Auf der Suche nach Informationen, was? Das ist dein Spiel? Pass auf, du hast uns einen Gefallen getan. Es gibt ein Netzwerk unter der Erde, im Dreck, in der Kanalisation. Das düstere Land. Wir haben Männer da unten, such sie. Sag ihnen, dass du bestimmte Informationen brauchst, vielleicht bringen sie dich auf die richtige Spur.
+
+# Polish soldiers after the fight
+Nothing but corpses left. = Nichts als Leichen übrig.
+Who were those people? = Wer waren diese Leute?
+Why did they attack you? = Warum haben sie euch angegriffen?
+Philosophers with ordnance, who think they have the will of their non-existent people behind them. = Philosophen mit Sprengstoff, die sich einbilden, den Willen ihres nicht vorhandenen Volkes hinter sich zu haben.
+We're getting hit left and right. Dumbasses just send in lowlifes with whatever rusted crap they can find feels like, we're never safe. Tonight's been especially rough. = Wir kriegen's von allen Seiten. Diese Trottel schicken einfach irgendwelches Gesindel rein, mit jedem rostigen Schrott, den es finden kann, so fühlt sich's an. Sicher sind wir nie. Heute Nacht war's besonders schlimm.
+Why are you defending this place? = Warum verteidigt ihr diesen Ort?
+Because we have to. PSR orders, they want us to defend the locals, until we get them to agree to cooperate. = Weil wir müssen. Befehl der PSR, wir sollen die Leute hier beschützen, bis sie sich zur Zusammenarbeit bereit erklären.
+Cooperate with what? = Zusammenarbeit wobei?
+I dunno, man. Government I suppose. You think I'm paid enough to know? Talk with our commander, he should be at the bar getting pissed. = Keine Ahnung, Mann. Beim Regieren, nehm ich an. Glaubst du, ich krieg genug bezahlt, um das zu wissen? Red mit unserem Kommandanten, der müsste an der Bar sitzen und sich volllaufen lassen.
+City is full of bunkers, lady. It's built like a damn hive, hundreds of pock marked little maggot holes dotting the rusty steel thorax of a wound in the Earth. Again, talk to our commander if you need info. = Die Stadt ist voller Bunker, Lady. Sie ist gebaut wie ein verdammter Bienenstock: Hunderte pockennarbige Madenlöcher übersäen den rostigen Stahlthorax einer Wunde in der Erde. Wie gesagt, red mit unserem Kommandanten, wenn du was wissen willst.
+
+# The Polish commander at the bar
+Smoky bars and white haired girls don't mix, stick too long around here and you may find yourself dirtied. = Verrauchte Bars und weißhaarige Mädchen passen nicht zusammen. Bleib zu lange hier, und du machst dich womöglich schmutzig.
+I'm looking for information. = Ich suche Informationen.
+On what? = Worüber?
+A bunker. = Über einen Bunker.
+A bunker? Yeah, I might know about one of those. We've been poking around the city for a while, but... that kind of info... it's classified you know. = Einen Bunker? Ja, von so einem weiß ich vielleicht was. Wir stochern schon eine Weile in der Stadt herum, aber... solche Informationen... die sind geheim, weißt du.
+Tell me. = Sag's mir.
+How rude. Well, maybe we can cut a deal. Let's not beat around the bush, you're not normal, you can do damage. We need to see someone... lose their position, so to speak. Someone prominent. = Wie unhöflich. Na, vielleicht kommen wir ins Geschäft. Reden wir nicht um den heißen Brei herum: Du bist nicht normal, du kannst Schaden anrichten. Es gibt da jemanden, der müsste... seinen Posten verlieren, sozusagen. Jemand Bekanntes.
+Who? = Wer?
+Jakub Francizek. He's a former mobster turned ethnic messiah, cursing our efforts to civilize this shithole with protectionist centrist rhetoric. He needs to go. Blackmail him, kill him, we don't care. But if you do kill him, make it bloody. It can't look like our work. = Jakub Franciszek. Früher Mafioso, jetzt Messias seiner Volksgruppe, der mit protektionistischem Zentristengeschwätz gegen unsere Mühen wettert, dieses Drecksloch zu zivilisieren. Er muss weg. Erpress ihn, bring ihn um, ist uns egal. Aber wenn du ihn umbringst, dann schön blutig. Es darf nicht nach uns aussehen.
+Understood. = Verstanden.
+What's he done against the PSR? = Was hat er der PSR getan?
+It's more what he's done against his own people. He's taken advantage of the situation, and used his criminal connections to pretend at politics. Claims one moment he'll protect his people, bashes in some grandpas knee caps for "militia funds" the next. He's nothing but a bandit. = Eher, was er seinen eigenen Leuten getan hat. Er hat die Lage ausgenutzt und spielt dank seiner Verbrecherkontakte den Politiker. Erst tönt er, er beschützt sein Volk, und im nächsten Moment zertrümmert er irgendeinem Opa die Kniescheiben für die "Milizkasse". Er ist nichts als ein Bandit.
+Welcome back, girl. = Willkommen zurück, Mädchen.
+I've found blackmail on Jakub. = Ich habe etwas gegen Jakub in der Hand.
+Well, give it here. = Na, dann gib her.
+What the... what the fuck is this? I'm going to be sick, sick in my mask... = Was zum... was ist das denn für eine Scheiße? Mir wird schlecht, gleich kotze ich in meine Maske...
+The man in the picture is Jakubk, correct? = Der Mann auf dem Bild ist Jakub, richtig?
+I knew he was a sick bastard but... christ. We can use this for certain, girl. Okay, I'll tell you what you wanted to know. = Ich wusste ja, dass er ein krankes Schwein ist, aber... Himmel. Das können wir auf jeden Fall verwenden, Mädchen. Na gut, ich erzähl dir, was du wissen wolltest.
+We've found... something, at a nuclear district a few miles away. There's been odd signals coming from there, stuff we can't explain. There's a guy above my rank up there, part of the scavenger corps. He can answer some more questions for you. = Wir haben... etwas gefunden, in einem Atombezirk ein paar Meilen von hier. Von dort kommen merkwürdige Signale, Zeug, das wir uns nicht erklären können. Da oben ist einer, der steht im Rang über mir, gehört zum Bergungskorps. Der kann dir noch ein paar Fragen beantworten.
+Thanks. = Danke.
+Come back when you get it, or deal with him some other way. = Komm wieder, wenn du es hast, oder werd ihn auf andere Weise los.
+I've killed Jakub. = Ich habe Jakub getötet.
+Good work. I'll tell you what you wanted to know. = Gute Arbeit. Ich erzähl dir, was du wissen wolltest.
+
+# The transmitter on top of the tower
+SIGNAL UPLOADED SUCCESSFULLY = SIGNAL ERFOLGREICH HOCHGELADEN
+I've killed Jakub, this is useless now. = Ich habe Jakub getötet, das hier nützt jetzt nichts mehr.
+
+# Metroface
+Metroface, at your service. = Metroface, zu deinen Diensten.
+Selling anything? = Verkaufst du was?
+Do you know of a bunker? = Weißt du was von einem Bunker?
+Why are you called Metroface? = Warum heißt du Metroface?
+You know, I could lie to you, charge you for info, and tell you bullshit. But you know what? I won't. I'm moral, I'll tell you, Metroface doesn't lie. So no, I don't know of any bunkers. = Weißt du, ich könnte dich anlügen, Geld für Informationen nehmen und dir Mist erzählen. Aber weißt du was? Mach ich nicht. Ich hab Moral, ich sag's dir, Metroface lügt nicht. Also nein, ich weiß von keinem Bunker.
+Cause I live in this dingy metro, and no one sees my face. I've been in here for ages, selling this and that, repairing tech, and eventually they just made me the ticket master by default. Pretty sweet if you ask me. = Weil ich in dieser schäbigen Metro lebe und keiner mein Gesicht sieht. Ich bin schon ewig hier unten, verkaufe dies und das, repariere Technik, und irgendwann haben sie mich einfach zum Fahrkartenchef gemacht. Gar nicht übel, wenn du mich fragst.
+But you wear a gasmask. = Aber du trägst eine Gasmaske.
+Yeah, I don't like to smell the bums walking off the trains, that includes you. = Ja, ich will die Penner nicht riechen, die aus den Zügen steigen, und das schließt dich ein.
+What do you want? = Was willst du?
+I'm looking for blackmail, well, I think. Bartender won't give me what I want. = Ich suche was zum Erpressen, na ja, glaub ich. Der Barkeeper rückt nicht raus, was ich will.
+You need blackmail on the bartender? Eh? Well, I know he's into- = Du willst den Barkeeper erpressen? Was? Na ja, ich weiß, dass er auf-
+No, not on the tender, I need dirt on Jakub Francizek, and I've been told to talk to you. = Nein, nicht den Barkeeper. Ich brauche Dreck über Jakub Franciszek, und man hat mich zu dir geschickt.
+Girl, do you have a deathwish? = Mädchen, bist du lebensmüde?
+Well, what you're asking for is pretty dangerous. What do you need that for? = Na ja, was du da willst, ist ziemlich gefährlich. Wozu brauchst du das?
+A job. He needs to tow the line. = Ein Auftrag. Er soll spuren.
+Well I can tell you this, he's barely a person. CIA controls him, they're behind his eyes. It was the price to have him keep a bit of his power, and for... other things... = Also, das kann ich dir sagen: Er ist kaum noch ein Mensch. Die CIA steuert ihn, sie sitzt hinter seinen Augen. Das war der Preis dafür, dass er ein bisschen von seiner Macht behält, und für... andere Dinge...
+Other things? = Andere Dinge?
+I won't get into that, I don't want to die. But rather than blackmail, have you considered controlling him directly? = Darauf geh ich nicht ein, ich will nicht sterben. Aber statt ihn zu erpressen, hast du mal daran gedacht, ihn direkt zu steuern?
+Directly? = Direkt?
+Like I said, he's a puppet of foreigners. Blackmail is pussy shit, all you really need is to trick him. = Wie gesagt, er ist eine Marionette von Ausländern. Erpressung ist was für Pussys, du musst ihn nur reinlegen.
+Any ideas? = Irgendeine Idee?
+Well it's simple, write up a nice message, say it's from the spooks, and broadcast it from a suitably high building. Spoof their signal, and he'll think he's getting instructions from his masters. And you can TRUST me that THEY have dirt on him. = Ganz einfach: Schreib eine hübsche Nachricht, sag, sie kommt von den Schlapphüten, und sende sie von einem Gebäude, das hoch genug ist. Fälsch ihr Signal, und er glaubt, er kriegt Anweisungen von seinen Herren. Und GLAUB mir, DIE haben Dreck über ihn.
+How? = Wie?
+Well, I can make you up a tape, and spoof the glows' signal. I'll do that for 250$. Their old codebooks have been out there for ages. But you'll have to jack their signal tower. Just get up there, plant the data in their tower, and watch the fireworks. = Also, ich kann dir ein Band machen und das Signal der CIA-Glühwürmchen fälschen. Das mache ich für 250$. Ihre alten Codebücher sind seit Ewigkeiten im Umlauf. Aber du musst ihren Signalturm anzapfen. Geh einfach da hoch, pflanz die Daten in ihren Turm und genieß das Feuerwerk.
+I have the money. = Ich habe das Geld.
+That's not enough. Come back when you have the cash. = Das reicht nicht. Komm wieder, wenn du das Geld hast.
+Welcome back, client. = Willkommen zurück, Kundin.
+Great, just give me a list of what you want transmitted. = Prima, gib mir einfach eine Liste mit allem, was gesendet werden soll.
+He's going to be working for new masters... = Bald arbeitet er für neue Herren...
+
+# Jakub Franciszek
+Who the hell are you? = Wer zum Teufel bist du?
+Get out of here! = Raus hier!
+No one. But I know who you are. (Show blackmail photo) = Niemand. Aber ich weiß, wer du bist. (Erpressungsfoto zeigen)
+I see the bartender has been talking. So, what's your cost, dear? Money? Drugs? = Der Barkeeper hat also geredet. Und, was ist dein Preis, Schätzchen? Geld? Drogen?
+The Commissar of the Red Underground wishes for your cooperation. = Der Kommissar des Roten Untergrunds wünscht deine Zusammenarbeit.
+Ahahahah, so he'll ruin my reputation if I don't send my men in to fight off the evil PSR? Such petty reasons. Do you know why that photo exists, doll? = Ahahahah, er ruiniert also meinen Ruf, wenn ich meine Männer nicht gegen die böse PSR schicke? So kleinliche Gründe. Weißt du, warum es dieses Foto gibt, Püppchen?
+Because you're a sick bastard? = Weil du ein krankes Schwein bist?
+Why would I know what goes on in your head? = Woher soll ich wissen, was in deinem Kopf vorgeht?
+Insurance. = Als Absicherung.
+Because I cut a deal with powers that aren't so weak and pissant as the PSR and its contemporaries. I made the mistake of thinking they'd help protect "local interests" for free. = Weil ich einen Handel mit Mächten eingegangen bin, die nicht so schwach und erbärmlich sind wie die PSR und ihresgleichen. Ich habe den Fehler gemacht zu glauben, sie würden umsonst helfen, "örtliche Interessen" zu schützen.
+You killed a young girl because politicians from America told you to? = Du hast ein junges Mädchen getötet, weil Politiker aus Amerika es dir gesagt haben?
+They start off with a glass or two of the finest alcohol you've ever had, so fine you miss the strange taste of its additives. You enter a trance like state, where every word off their tongues is as honey. And before you know it? You're doing awful things to good people. Reprehensible things. They give you your freedom afterwards, but with the knowledge that when they come calling, you are their slave. = Es fängt an mit ein, zwei Gläsern vom feinsten Alkohol, den du je getrunken hast, so fein, dass dir der seltsame Beigeschmack der Zusätze entgeht. Du gerätst in eine Art Trance, in der jedes Wort von ihren Zungen wie Honig ist. Und ehe du dich versiehst? Tust du guten Menschen Schreckliches an. Verwerfliches. Danach geben sie dir deine Freiheit, aber auch das Wissen, dass du ihr Sklave bist, sobald sie rufen.
+Why would they do that? = Warum sollten sie das tun?
+Control. Why threaten to kill me when they can make my own people do it instead? If my ethnic brothers who I claim to protect knew what I did under the influence, they'd kill me in an instant. Think, why does the world around us seem to always take heel towards foreign powers? = Kontrolle. Wozu mir mit dem Tod drohen, wenn das auch meine eigenen Leute erledigen können? Wüssten meine Landsleute, die ich angeblich beschütze, was ich unter dem Einfluss getan habe, sie brächten mich auf der Stelle um. Denk nach: Warum scheint die Welt um uns herum immer fremden Mächten zu gehorchen?
+Every intelligence agency, every corporation involved in information, every camera, every arm of every government organ, is held in strict confidence by blackmail. And so, somehow, your bartender friend got mine. So, say I help your communist lord, what's to say I won't feel a dagger in the back anyway? = Jeder Geheimdienst, jeder Konzern, der mit Informationen zu tun hat, jede Kamera, jeder Arm jedes Staatsorgans wird mit Erpressung bei der Stange gehalten. Und so ist mein Foto eben irgendwie bei deinem Freund, dem Barkeeper, gelandet. Also, angenommen, ich helfe deinem kommunistischen Herrn: Wer sagt mir, dass ich nicht trotzdem einen Dolch im Rücken spüre?
+And what proof do you have outside of this one photo? = Und welche Beweise hast du außer diesem einen Foto?
+Look around you, there are cameras even behind your own eyes. In Las Vegas, every hotel is equipped. Politicians even from their own countries are taken to these places to have sex with hookers or to perform strange acts, solely to be blackmailed after being drugged. = Sieh dich um, selbst hinter deinen eigenen Augen sind Kameras. In Las Vegas ist jedes Hotel damit ausgerüstet. Sogar Politiker aus dem eigenen Land bringt man dorthin, damit sie unter Drogen mit Huren schlafen oder seltsame Dinge tun, nur um sie danach zu erpressen.
+Entire fraternal orders, like the masons, deliberately obfuscate party lines and partisanship to force members of all compasses into one blackmail ring. One nation, under God? Only if that God has a lens. = Ganze Bruderschaften, die Freimaurer zum Beispiel, verwischen absichtlich Parteigrenzen und Gesinnung, um Mitglieder jeder Richtung in einen einzigen Erpressungsring zu zwingen. Eine Nation unter Gott? Nur, wenn dieser Gott ein Objektiv hat.
+Wouldn't people notice the murders and disappearances? Wouldn't the prostitutes say something? = Würden die Morde und das Verschwinden nicht auffallen? Würden die Prostituierten nicht reden?
+Why would they say anything? They are raised into it, and manipulated through both material possessions and mental control. Often, the older ones do the recruiting themselves! The girl in my photo was brought to my handlers by her own aunt. Sold into it not for money, but for the respect of her pimps alone. = Warum sollten sie etwas sagen? Sie werden da hineinerzogen, gefügig gemacht durch Besitz und durch Kontrolle über ihren Verstand. Oft werben die Älteren selbst neue an! Das Mädchen auf meinem Foto hat die eigene Tante zu meinen Hintermännern gebracht. Verkauft nicht für Geld, sondern allein für die Anerkennung ihrer Zuhälter.
+As for the corpses, they clean them up. An acid bath here, or they can leave them in the woods somewhere there. They mark it an "unsolved disappearance" and quietly drop it out of the news cycle. And why would the news keep on it, they have blackmail on the reporters too! = Und die Leichen räumen sie weg. Hier ein Säurebad, dort irgendwo im Wald abgelegt. Sie verbuchen es als "ungeklärtes Verschwinden" und lassen es still aus den Nachrichten fallen. Und warum sollten die Nachrichten dranbleiben, auch gegen die Reporter haben sie etwas in der Hand!
+And if they need harder targets, younger targets, they have their ways too. During major catastrophes in 3rd world countries, countless children go missing each time. Sometimes in the tens of thousands. Where do they go? Every year thousands go missing from public parks in the degenerate United States, no one reports on it. The bodies are never found. = Und wenn sie schwierigere Opfer brauchen, jüngere, haben sie auch dafür ihre Wege. Bei großen Katastrophen in der Dritten Welt verschwinden jedes Mal unzählige Kinder. Manchmal Zehntausende. Wohin? In den degenerierten Vereinigten Staaten verschwinden jedes Jahr Tausende aus öffentlichen Parks, und keiner berichtet davon. Die Leichen werden nie gefunden.
+Why don't your handlers want you to fight the PSR? = Warum wollen deine Hintermänner nicht, dass du gegen die PSR kämpfst?
+God knows, perhaps they just want an easier enemy here. Perhaps they just want to lessen Second Unionist influence. But me and my people are pawns now, just waiting until fighting kills us off. = Weiß Gott, vielleicht wollen sie hier nur einen leichteren Gegner. Vielleicht wollen sie nur den Einfluss der Zweiten Union verringern. Aber ich und meine Leute sind jetzt Bauern auf dem Brett und warten nur darauf, dass das Kämpfen uns umbringt.
+No, actually, that's a lie. The reason is simple now that I think about it. The PSR is militaristic and stable, it brings order to the area. Do you know how many girls, of all ages, came out of Eastern Europe when the Soviet Union was forced back halfway to Siberia, and the Iron Curtain fell? = Nein, das ist eigentlich gelogen. Der Grund ist einfach, jetzt, wo ich darüber nachdenke. Die PSR ist militaristisch und stabil, sie bringt Ordnung in die Gegend. Weißt du, wie viele Mädchen jeden Alters aus Osteuropa kamen, als die Sowjetunion halb bis nach Sibirien zurückgedrängt wurde und der Eiserne Vorhang fiel?
+Oh it was simple. Tell them they got a nice job in some other nation, give them a dream of escaping poverty. Have another woman do it even! Then bring them to a place they don't speak the language, have no citizenship, no friends, nothing. They feed them drugs, you know, get them addicted, use them. Do you know how many thousands of porn scenes and hookers came from this phenomenon? I think it would make a lot of men sick. They don't want this to change. It's an eternal catastrophe to exploit, poor people make easy slaves. = Oh, das war einfach. Man erzählt ihnen von einer guten Stelle in einem anderen Land, gibt ihnen den Traum, der Armut zu entkommen. Man lässt das sogar eine andere Frau machen! Dann bringt man sie an einen Ort, wo sie die Sprache nicht sprechen, keine Staatsbürgerschaft haben, keine Freunde, nichts. Man gibt ihnen Drogen, macht sie abhängig, benutzt sie. Weißt du, wie viele Tausende Pornos und Huren dabei herauskamen? Ich glaube, vielen Männern würde davon schlecht. Die wollen nicht, dass sich das ändert. Es ist eine ewige Katastrophe zum Ausbeuten, aus Armen macht man leicht Sklaven.
+It's funny that they're even at war with the Second Union, the West that is. The communists do the same thing you know. Their idol, their "chairman", that Beria, killed tens of young women. He'd ride up to them in a car, have his NKVD dogs grab them, and do what he would. Some say Stalin used it as a way to keep him loyal. = Komisch, dass sie sogar mit der Zweiten Union im Krieg liegen, der Westen, meine ich. Die Kommunisten machen doch dasselbe. Ihr Idol, ihr "Vorsitzender", dieser Beria, hat Dutzende junge Frauen getötet. Er fuhr mit dem Wagen vor, ließ sie von seinen NKWD-Hunden packen und tat, was er wollte. Manche sagen, Stalin habe das benutzt, damit er treu blieb.
+So you know what? Sure I'll send my forces in, but only because I know the retribution on my own people will be worse. = Und weißt du was? Klar schicke ich meine Leute rein, aber nur, weil ich weiß, dass die Vergeltung an meinem eigenen Volk sonst schlimmer wird.
+Pfft, tell me something I don't know. You think a man like me looks in the glowing eyes of an abomination like you and can't tell his own fate? = Pfft, erzähl mir was Neues. Glaubst du, ein Mann wie ich blickt in die glühenden Augen einer Abscheulichkeit wie dir und erkennt sein eigenes Schicksal nicht?
+You don't seem to care much. = Das scheint dir nicht viel auszumachen.
+Of course I don't, I know I'm a dead man. I've done bad things, girl. Had to. had to make deals, to protect my people. Lots of people hate that, hate me, so let's get this over with. = Natürlich nicht, ich weiß, dass ich ein toter Mann bin. Ich habe Schlimmes getan, Mädchen. Musste ich. Musste mich auf Geschäfte einlassen, um meine Leute zu schützen. Viele hassen das, hassen mich, also bringen wir's hinter uns.
+
+# The guard at the station
+"Eh? You need something?" = "Hä? Brauchst du was?"
+Can you tell me where a bunker is, sir? = Können Sie mir sagen, wo hier ein Bunker ist, mein Herr?
+The fuck does that mean? = Was soll der Scheiß heißen?
+I don't know. I need to find it. = Keine Ahnung. Ich muss ihn finden.
+You're on some weird shit aren't you? Bother the bartenders, not me. = Du bist auf irgendeinem komischen Zeug, was? Geh den Barkeepern auf den Sack, nicht mir.
+Bartender? = Barkeeper?
+Bothering? = Auf den Sack gehen?
+Vasily, out of the station, at the mall over there. He sells dog piss to Poles like you, go bother him. = Vasily, raus aus dem Bahnhof, drüben im Einkaufszentrum. Der verkauft Hundepisse an Polen wie dich, geh dem auf den Sack.
+You're not a Pole? = Du bist kein Pole?
+Why the hostility? = Warum so feindselig?
+Why does the bartender serve Poles? = Warum bedient der Barkeeper Polen?
+I'm Byelorussian. So is the guy who runs this joint. You PSR sorts might have leeway elsewhere, but we've cut our deals. = Ich bin Weißrusse. Der Kerl, dem der Laden hier gehört, auch. Woanders habt ihr von der PSR vielleicht freie Hand, aber wir haben unsere Abmachungen.
+Because you sorts are always trying to get up in our teeth, not all of us take it. You aren't from here, you don't know the people, the area. You're an outsider. Get lost. = Weil ihr uns ständig auf die Pelle rückt, und nicht jeder von uns lässt sich das gefallen. Du bist nicht von hier, du kennst die Leute nicht, die Gegend nicht. Du gehörst nicht dazu. Verzieh dich.
+Because the Zloty is actually worth a bit right now. The ruble ain't shit, and we have families to feed. = Weil der Zloty gerade wirklich was wert ist. Der Rubel ist einen Scheiß wert, und wir haben Familien zu ernähren.
+So he doesn't much appreciate our presence either? = Er hat uns also auch nicht so gern hier?
+Why would he? If it were up to Jakub, the local big-shit, we'd have the PSR out of here. = Warum sollte er? Wenn's nach Jakub ginge, dem Obermacker hier, wäre die PSR längst weg.
+Eh? I mean, yeah, you're schizing me out. You've got weird fucking eyes, and you're talking bullshit. = Hä? Ich mein, ja, du machst mich ganz kirre. Du hast verdammt komische Augen und laberst Scheiße.
+... no? = ... nein?
+No what? = Nein was?
+"What sort of 'interesting'? If you're looking for a drink and shady dealings the bar in that glowy building with the lenin face is your friend. Tender's a bastard though." = "Was für ein 'interessant'? Wenn du was trinken und krumme Geschäfte machen willst, ist die Bar in dem leuchtenden Gebäude mit dem Leningesicht dein Freund. Der Barkeeper ist aber ein Bastard."
+"A bastard? What did he do?" = "Ein Bastard? Was hat er getan?"
+"Sounds like you probably racked up a tab. Typical drunk." = "Klingt, als hättest du da einen Deckel offen. Typisch Säufer."
+"He chases you down like a wolf if you don't pay! He had some hick from the mob dent my shin over five rubles. Fucking cunt, that Vasily." = "Der jagt dich wie ein Wolf, wenn du nicht zahlst! Wegen fünf Rubel hat mir irgendein Bauerntrampel von der Mafia das Schienbein eingedellt. Verdammte Fotze, dieser Vasily."
+"Vasily, is that his name?" = "Vasily, heißt er so?"
+"Mob?" = "Mafia?"
+"Yeah it is, don't go spreading it though. Guy likes to keep his name under wraps, only for those 'in the know'." = "Ja, aber häng's nicht an die große Glocke. Der hält seinen Namen gern unter Verschluss, nur für 'Eingeweihte'."
+Buncha sick bastards wandering around the place. Some of them hang by the old metro they dug up, others are waiting in the dark of the walkways to bash your knees in.\nBe careful in the underground, they'll mess up that angel face of yours. Well... it's not like it matters, your face doesn't look real anyway. = Ein Haufen kranker Bastarde, die hier rumstreunen. Manche hängen bei der alten Metro rum, die sie ausgegraben haben, andere lauern im Dunkeln auf den Stegen, um dir die Knie einzuschlagen.\nPass auf im Untergrund, die ruinieren dir dein Engelsgesicht. Na ja... nicht dass es was ausmacht, dein Gesicht sieht eh nicht echt aus.
+"Piss off." = "Verpiss dich."
+Yeah but it'll cost you. = Ja, aber das kostet dich was.
+
+# The dead girl
+She's dead. = Sie ist tot.
+(Received Suicide Note) = (Abschiedsbrief erhalten)
+
+# Vasily, the bartender at the mall
+I can tell by your eyes, anything I serve you will only produce a fake effect. You've no true stomach. What do you want here? = Ich seh's an deinen Augen: Was ich dir auch einschenke, es wirkt bei dir nicht echt. Du hast keinen richtigen Magen. Was willst du hier?
+What do you know about Jakub Francizek? = Was weißt du über Jakub Franciszek?
+I need a beer, honestly. = Ganz ehrlich, ich brauche ein Bier.
+Nothing. Don't ask me about that. = Nichts. Frag mich nicht danach.
+Yeah, a "beer", sure. = Ja, ein "Bier", klar.
+I know you have info on Jakub. = Ich weiß, dass du etwas über Jakub hast.
+Oh, I know what you're after now. Let me tell you something. The price of a life, how much is it to you? My life is worth a lot to me. I know what I saw that day, but there is no way in hell I'm telling. Tell Commissar Vasilyov he and his mercenaries can fuck off! = Oh, jetzt weiß ich, worauf du aus bist. Ich sag dir mal was. Der Preis eines Lebens, wie hoch ist der für dich? Mir ist mein Leben viel wert. Ich weiß, was ich an dem Tag gesehen habe, aber nie im Leben verrate ich das. Sag Kommissar Vasilyov, er und seine Söldner können sich verpissen!
+What did you see that day? = Was hast du an dem Tag gesehen?
+Calm down, I'm just doing... independent research. = Ganz ruhig, ich stelle nur... unabhängige Nachforschungen an.
+More than I need to recount, and more than you and your red lot need to know. Stop extorting me. Vasilyov already knows my price. = Mehr, als ich erzählen muss, und mehr, als du und deine rote Bande wissen müsst. Hör auf, mich zu erpressen. Vasilyov kennt meinen Preis.
+How much? = Wie viel?
+Enough to get the hell out of here. No less than 1000 zloty, and only if you bastards leave me alone too. I'll give you all the info you want, the pictures too. = Genug, um hier zu verschwinden. Nicht weniger als 1000 Zloty, und nur, wenn ihr Bastarde mich dann in Ruhe lasst. Dann kriegst du alles, was ich weiß, die Bilder auch.
+I have your 1000 zloty. = Ich habe deine 1000 Zloty.
+I need to buy something else = Ich will etwas anderes kaufen
+(Insufficient funds) = (Nicht genug Geld)
+What'll it be? = Was darf's sein?
+Then talk to Metroface, you extorting bastard. Maybe he'll help you! = Dann red mit Metroface, du erpresserisches Miststück. Vielleicht hilft der dir!
+Back to extort me more? = Bist du wieder da, um mich noch mehr auszunehmen?
+Then hand it, quickly. This is enough... alright. Take your filth, and never look for me. = Dann her damit, schnell. Das reicht... gut. Nimm deinen Schmutz und such nie wieder nach mir.
+(Bartenders Knowledge placed in inventory) = (Das Wissen des Barkeepers ist jetzt im Inventar)

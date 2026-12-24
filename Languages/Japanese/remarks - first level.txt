@@ -1,0 +1,69 @@
+# Japanese: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = モールならもっといい武器が手に入るぜ。フィレモンはケチだからな。銃が嫌いなんだ。
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = ああ、俺はあの人の使い走りさ。エレベーターで荷物を上げ下げして、倉庫に放り込んでる。
+Boss does the talking, not me. = 話をするのはボスだ。俺じゃない。
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = にしても、いいインプラントだな。ダウングレードを考えたことは？ボスがたっぷり払ってくれるぜ。
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = 傭兵稼業を始めて数年になる。エスカレーションのときは東ドイツで戦ってた。まあ、そのあとすぐに軍は崩壊しちまったが。
+Me? I was a tanker, why do you think I have no limbs? = 俺か？戦車兵だった。手足がないのは何でだと思う？
+I've been waiting for 20 minutes. = もう20分も待ってるんだ。
+
+# The party in the planetarium
+I didn't sign up for this shit... = こんなクソみたいなことになるなんて聞いてない……
+You should get out of here. Tonight's not a good night. = 帰ったほうがいい。今夜はまずいんだ。
+Bet those bastards didn't see it coming! = あのクソ野郎ども、まさかって顔してただろうな！
+NATO money for fly honies. = NATOの金で、いい女を。
+Fuckin' PSR are cracking down on our fun... = クソったれのPSRが、俺たちの楽しみを取り締まりやがって……
+Careful. The boss is... not all there tonight. = 気をつけろ。ボスは今夜……ちょっとおかしいんだ。
+You should go somewhere else. Boss lost his mind tonight. = よそへ行ったほうがいい。ボスは今夜、頭がイカれちまった。
+You're clearly not from around here. = どう見ても、このへんの人間じゃないな。
+I'm not going to do shit. = 何もする気はないね。
+What a fucking joke... = とんだお笑いぐさだ……
+Pretty fuckin' schway, girly. = クソほどシュウェイだな、お嬢ちゃん。
+Why don't'cha stay a lil while, I'm from the UK. = ちょっとゆっくりしていきなよ。俺、イギリス出身なんだ。
+I need some fuckin' coke. = クソッ、コカインが要る。
+Never seen you before, you one of us? = 見ない顔だな。俺たちの仲間か？
+I wouldn't go in. Boss is... I can't say anymore. = 俺なら入らないね。ボスが……これ以上は言えない。
+I'm telling you, leave. = 言ってるだろ、帰れって。
+
+# Polish soldiers
+Mm? Anything wrong? = ん？何かあったか？
+Aaaah, my legs hurt. Been standing here all day. = ああ、脚が痛い。一日中ここに立ちっぱなしだ。
+You up to something? Why do you keep talking to me? = 何かたくらんでるのか？どうして何度も話しかけてくる？
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = このへんは初めてか？最近、引っ越してくる人間が多いんだ。この地区のほうが安全らしい。
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = 第二連邦の部隊がこの地区にいるらしい。あの間抜けども、引き際ってものを知らないんだ。
+I came off the train here about six months ago, I'm from Łódź. = 半年ほど前に列車でここに来た。出身はウッチだ。
+Something to report? = 何か報告か？
+You autistic or something? Say something. = 自閉症か何かか？何か言えよ。
+Weirdo. = 変なやつ。
+Citizen? You need something? = 市民？何か用か？
+You're not from around here, are you? = このへんの人間じゃないな？
+If you've got a crime to report talk to the lady at the back. = 犯罪を通報するなら、奥の女性に話してくれ。
+I've been standing here all day, but it beats being on patrol in the chasm district. = 一日中ここに立ちっぱなしだが、大亀裂地区の巡回よりはましだ。
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = あそこじゃ、アカどもがT72の砲塔を屋根に引っ張り上げて、駅を砲撃し始めたって話だ。
+Move along, I'm not on break. = 立ち止まるな。休憩中じゃないんだ。
+What do you want? You some kind of beggar? = 何の用だ？物乞いか何かか？
+Stop talking to me, I'm busy. = 話しかけるな、忙しいんだ。
+The hell do you want? = いったい何の用だ？
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = どうしてここにいるのか、自分でもよく分からないんだ。手招きされて入ったら、ゴキブリ大会の審判がどうとか言われてな。
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = 要するに、その……大会がちゃんと行われるように見ていろってことか？あの子たちは俺を笑ってばかりいる。何を言っているのか分からない。ポーランド語を話さないんだ。
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = こんにちは～！驚かないでね、私たち、ネズミと甲虫を繁殖させているの。エジプト人はスカラベでやっていたけれど、私たちにはもっと……強いものがあるのよ。
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = 驚かせすぎる心配はいらないわ。近くに撃ち込むだけでいいの。滑り方は私たちが教えてあげるから。
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = 私は星々の向こうを見通し、あらゆる星座を見つめてきた。この無限の一瞬の中で、私には分かる。あなたは顔から転ぶわ。
+Welcome, I humbly invite you to play with rats. = ようこそ。謹んで、ネズミたちとのお遊びにご招待するわ。
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = 愛らしいでしょう？カエルの卵は、肺の中でも孵ると思う？
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = ああ、ここ？ただの小さな素敵なアトリウムよ。特別なときにしか来ないの。私にはちょっとアメリカ的すぎて。
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = 何度も話しかけてくれ。もう一度聞いてくれ。そうすれば秘密を教えよう。
+If you're reading this, you've been in a coma for years now. = これを読んでいるなら、あなたはもう何年も昏睡状態にあります。
+We're trying a new technique. = 私たちは新しい方法を試しています。
+We don't know where this message will end up in your dream, but we hope it works. = このメッセージがあなたの夢のどこに現れるかは分かりませんが、うまくいくことを願っています。
+Please wake up, we miss you. = どうか目を覚まして。みんな、あなたに会いたがっています。
+Look at the picture! = あの絵を見ろ！
+Ah, sorry if I bumped into you, I'm blind. = あ、ぶつかってしまったらごめんなさい。目が見えないんです。
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = 子どもの頃から目が見えないんです……。でも、PSRはとても親切で、手当をくれるんです。
+Hello, gal. = やあ、お嬢さん。

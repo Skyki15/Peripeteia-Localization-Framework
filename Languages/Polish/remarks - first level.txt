@@ -1,0 +1,69 @@
+# Polish: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = W centrum handlowym dostaniesz lepsze uzbrojenie. Filemon to sknera. Nie lubi broni.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = A, jestem jego gońcem. Wożę graty windą w górę i w dół i zwalam je do magazynu.
+Boss does the talking, not me. = Od gadania jest szef, nie ja.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = Ale augi masz niezłe, nie myślałaś kiedyś, żeby wymienić je na gorsze? Szef dobrze by ci zapłacił.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Od paru lat robię za najemnika. Walczyłem w Niemczech Wschodnich podczas eskalacji, no, potem armia dość szybko się posypała.
+Me? I was a tanker, why do you think I have no limbs? = Ja? Byłem czołgistą, a jak myślisz, czemu nie mam rąk ani nóg?
+I've been waiting for 20 minutes. = Czekam już 20 minut.
+
+# The party in the planetarium
+I didn't sign up for this shit... = Kurwa, nie na to się umawialiśmy...
+You should get out of here. Tonight's not a good night. = Lepiej się stąd wynoś. To nie jest dobra noc.
+Bet those bastards didn't see it coming! = Te skurwysyny na pewno się tego nie spodziewały!
+NATO money for fly honies. = Hajs z NATO na gorące laski.
+Fuckin' PSR are cracking down on our fun... = Pieprzona PSR bierze się za nasze imprezy...
+Careful. The boss is... not all there tonight. = Ostrożnie. Szefowi dzisiaj... nie wszystko styka.
+You should go somewhere else. Boss lost his mind tonight. = Idź lepiej gdzie indziej. Szefowi dzisiaj odbiło.
+You're clearly not from around here. = Od razu widać, że nie jesteś stąd.
+I'm not going to do shit. = Gówno zrobię.
+What a fucking joke... = Kurwa, co za żart...
+Pretty fuckin' schway, girly. = Zajebiście czadowo, mała.
+Why don't'cha stay a lil while, I'm from the UK. = Może zostaniesz na chwilkę, co? Ja z Wielkiej Brytanii jestem.
+I need some fuckin' coke. = Kurwa, potrzebuję koksu.
+Never seen you before, you one of us? = Pierwszy raz cię widzę, jesteś jedną z nas?
+I wouldn't go in. Boss is... I can't say anymore. = Lepiej tam nie wchodź. Szef jest... Nie mogę powiedzieć nic więcej.
+I'm telling you, leave. = Mówię ci, idź stąd.
+
+# Polish soldiers
+Mm? Anything wrong? = Mm? Coś nie tak?
+Aaaah, my legs hurt. Been standing here all day. = Aaach, nogi mnie bolą. Stoję tu cały dzień.
+You up to something? Why do you keep talking to me? = Kombinujesz coś? Czemu ciągle mnie zagadujesz?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = Jesteś tu nowa? Ostatnio sporo ludzi się tu wprowadza. Widocznie ta dzielnica jest bezpieczniejsza.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Podobno Drugi Związek ma w dzielnicy swój oddział, tępe gnojki nie wiedzą, kiedy odpuścić.
+I came off the train here about six months ago, I'm from Łódź. = Przyjechałem tu pociągiem jakieś pół roku temu, jestem z Łodzi.
+Something to report? = Coś do zgłoszenia?
+You autistic or something? Say something. = Autystka jesteś czy co? Powiedz coś.
+Weirdo. = Dziwaczka.
+Citizen? You need something? = Obywatelko? Potrzebuje pani czegoś?
+You're not from around here, are you? = Nie jesteś stąd, co?
+If you've got a crime to report talk to the lady at the back. = Jeśli chcesz zgłosić przestępstwo, pogadaj z panią na tyłach.
+I've been standing here all day, but it beats being on patrol in the chasm district. = Stoję tu cały dzień, ale to i tak lepsze niż patrolowanie Rozpadliny.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Słyszałem, że komuchy wciągnęły na dach wieżę od T-72 i zaczęły ostrzeliwać tamtejszą stację kolejową.
+Move along, I'm not on break. = Przechodź dalej, nie mam przerwy.
+What do you want? You some kind of beggar? = Czego chcesz? Żebraczka jakaś czy co?
+Stop talking to me, I'm busy. = Przestań do mnie mówić, jestem zajęty.
+The hell do you want? = Czego, do diabła, chcesz?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Sam nie wiem, po co tu jestem. Skinęły na mnie, żebym wszedł, i mówiły coś o sędziowaniu zawodów karaluchów.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Chyba chcą, żebym dopilnował, by te... zawody miały sędziego? Dziewczyny ciągle się ze mnie śmieją, nie rozumiem ich. Nie mówią po polsku.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Witaj~! Nie bądź w szoku, hodujemy szczury i żuki. Egipcjanie robili to ze skarabeuszami, ale my mamy dostęp do czegoś... silniejszego.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = Nie przejmuj się tym, że je wystraszysz, po prostu strzelaj obok nich, a my im powiemy, jak jeździć na deskorolce.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = Spojrzałam poza gwiazdy i wpatrzyłam się w każdy gwiazdozbiór, i w tej nieskończonej chwili wiem, że wywalisz się na twarz.
+Welcome, I humbly invite you to play with rats. = Witaj, pokornie zapraszam cię do zabawy ze szczurami.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Urocze, prawda? Jak myślisz, czy żabi skrzek mógłby się wykluć w twoich płucach?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Och, to miejsce? Ot, takie małe, śliczne atrium. Bywamy tu tylko na specjalne okazje, jak dla mnie jest trochę zbyt amerykańskie.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Mów do mnie raz po raz, pytaj znowu, a zdradzę ci tajemnicę.
+If you're reading this, you've been in a coma for years now. = Jeśli to czytasz, jesteś w śpiączce już od lat.
+We're trying a new technique. = Próbujemy nowej metody.
+We don't know where this message will end up in your dream, but we hope it works. = Nie wiemy, gdzie ta wiadomość trafi w twoim śnie, ale mamy nadzieję, że to zadziała.
+Please wake up, we miss you. = Proszę, obudź się, tęsknimy za tobą.
+Look at the picture! = Spójrz na zdjęcie!
+Ah, sorry if I bumped into you, I'm blind. = Och, przepraszam, jeśli na kogoś wpadłam, jestem niewidoma.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Nie widzę od dzieciństwa... ale PSR jest dla mnie bardzo życzliwa, wypłacają mi zasiłek.
+Hello, gal. = Cześć, mała.

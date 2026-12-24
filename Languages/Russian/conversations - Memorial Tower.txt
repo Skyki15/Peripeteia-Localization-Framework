@@ -1,0 +1,205 @@
+# Russian: conversations in the Memorial Tower, its mall and its station
+
+# Commissar Vasilyov of the Red Underground
+Welcome, girl, I've been told you're looking for things that eyes oft not see. The red underground has eyes that may yet help. = Добро пожаловать, девочка. Мне сказали, ты ищешь то, что глазам нечасто доводится видеть. У Красного подполья есть глаза, которые ещё могут помочь.
+I am, but it's not going to be free is it? = Ищу. Но ведь бесплатно не выйдет, да?
+Yes, you are astute. = Верно, ты проницательна.
+I'm looking for a bunker. = Я ищу один бункер.
+Tell me about it. This city is a tomb of hellfire-resistant catacombs, I'll need... specifics. = Расскажи о нём. Этот город — сплошная гробница, катакомбы, которым и адское пламя нипочём. Мне нужны... подробности.
+It's advanced, and well hidden. If someone found it, they'd talk about it. It would be bragged of, or spoken in hushed tongues. = Он современный и хорошо спрятан. Если бы его кто-то нашёл, об этом бы говорили. Хвастались бы или перешёптывались.
+Come to think about it, I've heard murmurs of... something like that, from some... associates. But, the information will cost you more than the lives of a few of my men. This is... the sort of thing that was for "my eyes only". = Если подумать, я слышал, как кое-кто из... товарищей поговаривал о... чём-то подобном. Но эти сведения обойдутся тебе дороже, чем жизни нескольких моих людей. Это... из тех вещей, что предназначались «только для моих глаз».
+Name your price. = Назови цену.
+You're to the point, I like that. I like you, truly. Charming thing you are, if only you weren't built for murder I might call you cute. The job is simple, we need you to convince Jakub Francizsek, the leader of the local ethnic gang of Byelorussians, of our cause! Ah-haha. = Сразу к делу, мне это нравится. Ты мне нравишься, честное слово. Прелестное создание: не будь ты сделана для убийства, я бы, пожалуй, назвал тебя милашкой. Работа простая: нужно убедить Якуба Францишека, главаря местной этнической банды белорусов, что наше дело правое! А-ха-ха.
+And how should that be done? = И как же это сделать?
+Without bloodshed. We need him alive, and for his men to accept us. He protects the local population, used to be a mob man, but they've not made their choice yet between the fascists and us. We want you to help them choose. Not to scrape his blood off the wall. = Без кровопролития. Он нужен нам живым, и надо, чтобы его люди нас приняли. Он защищает местных, когда-то был бандитом, но они ещё не выбрали между фашистами и нами. Мы хотим, чтобы ты помогла им выбрать. А не чтобы потом отскребать его кровь от стены.
+I see. = Понятно.
+A good place to start would be the barman at the local pisshole. I hear he's had dealings with the guy. = Начать лучше с бармена в местном гадюшнике. Слышал, у них с Якубом были какие-то дела.
+So, is your work done? = Ну что, работа сделана?
+Yeah = Да.
+Good job, we will work together again. = Отличная работа, мы ещё потрудимся вместе.
+And the bunker? = А бункер?
+Get on the next train, it's going to another district. You'll be looking for a commissar Dyatlov. He is head of information there; if there is something to know he knows it. I'll put in a good word for you. = Садись на ближайший поезд, он идёт в другой район. Найдёшь там комиссара Дятлова. Он у них заведует информацией: если есть что знать, он это знает. Я замолвлю за тебя словечко.
+Welcome, girl. I take it you're the blue eyed lass that shot four soldiers to defend my men? = Добро пожаловать, девочка. Так это ты — та голубоглазая девица, что застрелила четверых солдат, защищая моих людей?
+Yeah, why? = Да, а что?
+Well, we take care of our own here. You've done us a great service. We've been trying to push the Poles out for weeks. What can I do for you? Or, rather, what do you want from us? No one works for free. = Ну, о своих мы тут заботимся. Ты оказала нам большую услугу. Мы уже не одну неделю пытаемся выбить отсюда поляков. Что я могу для тебя сделать? Или, вернее, чего ты от нас хочешь? Задаром никто не работает.
+Jakub is dead = Якуб мёртв.
+... why? = ... почему?
+I killed him. = Я его убила.
+Then you have failed us, in every way. Leave. = Тогда ты подвела нас по всем статьям. Уходи.
+(Listen to him and leave...) = (Послушаться и уйти...)
+Not yet. = Ещё нет.
+
+# A partisan at the entrance
+Halt, girl, what business have you here? = Стой, девушка! По какому делу?
+I'm looking for work = Я ищу работу.
+I'm looking for a way into the tower = Я ищу, как попасть в башню.
+Well then you've come to the right place, come in and talk to the commander. He wears a beret. = Тогда ты пришла по адресу. Заходи и поговори с командиром. Он в берете.
+Why would you want that? Are you some sort of weirdo? = А зачем тебе туда? Ты что, ненормальная?
+I have business there. = У меня там дела.
+
+# Partisans after the fight
+Why did you join us, you're no local. I've never seen you before. = Почему ты встала на нашу сторону? Ты же не местная. Я тебя раньше не видел.
+Do you know where the bunker is? = Ты не знаешь, где бункер?
+Searching for info, huh? That's your game? Tell you what, you did us a favor. There's a network underground, in the filth, in the sewer. The dim land. We have men down there, find them. Tell them you need particular info, they might lead you in the right direction. = Сведения ищешь, значит? Вот ты зачем здесь? Знаешь что, ты нам помогла. Под землёй есть сеть, в грязи, в канализации. Сумрачный край. Там внизу наши люди, найди их. Скажи, что тебе нужны особые сведения, — может, они тебя и направят куда надо.
+
+# Polish soldiers after the fight
+Nothing but corpses left. = Остались одни трупы.
+Who were those people? = Кто были эти люди?
+Why did they attack you? = Почему они на вас напали?
+Philosophers with ordnance, who think they have the will of their non-existent people behind them. = Философы с оружием. Думают, что за ними воля их несуществующего народа.
+We're getting hit left and right. Dumbasses just send in lowlifes with whatever rusted crap they can find feels like, we're never safe. Tonight's been especially rough. = По нам бьют со всех сторон. Такое чувство, что эти придурки просто гонят сюда всякое отребье с любым ржавым дерьмом, какое найдут. Покоя нет ни минуты. А сегодня ночка особенно тяжёлая.
+Why are you defending this place? = Почему вы защищаете это место?
+Because we have to. PSR orders, they want us to defend the locals, until we get them to agree to cooperate. = Потому что должны. Приказ ПСР: защищать местных, пока не уговорим их сотрудничать.
+Cooperate with what? = Сотрудничать с кем?
+I dunno, man. Government I suppose. You think I'm paid enough to know? Talk with our commander, he should be at the bar getting pissed. = Да кто его знает. С правительством, наверное. Думаешь, мне столько платят, чтобы я знал? Поговори с нашим командиром, он должен быть в баре, нажирается.
+City is full of bunkers, lady. It's built like a damn hive, hundreds of pock marked little maggot holes dotting the rusty steel thorax of a wound in the Earth. Again, talk to our commander if you need info. = В городе полно бункеров, дамочка. Он же построен как чёртов улей: сотни червивых норок, словно оспины, усеяли ржавый стальной панцирь этой раны в теле Земли. Повторяю: нужны сведения — поговори с нашим командиром.
+
+# The Polish commander at the bar
+Smoky bars and white haired girls don't mix, stick too long around here and you may find yourself dirtied. = Прокуренные бары и беловолосые девушки плохо сочетаются. Задержишься тут надолго — можешь и запачкаться.
+I'm looking for information. = Я ищу сведения.
+On what? = О чём?
+A bunker. = О бункере.
+A bunker? Yeah, I might know about one of those. We've been poking around the city for a while, but... that kind of info... it's classified you know. = О бункере? Да, об одном таком я, может, кое-что и знаю. Мы в этом городе давно уже копаемся, но... такие сведения... они, понимаешь ли, засекречены.
+Tell me. = Расскажи.
+How rude. Well, maybe we can cut a deal. Let's not beat around the bush, you're not normal, you can do damage. We need to see someone... lose their position, so to speak. Someone prominent. = Как невежливо. Ладно, может, и договоримся. Не будем ходить вокруг да около: ты не из обычных, ты можешь навести шороху. Нам надо, чтобы кое-кто... лишился своего места, скажем так. Кое-кто видный.
+Who? = Кто?
+Jakub Francizek. He's a former mobster turned ethnic messiah, cursing our efforts to civilize this shithole with protectionist centrist rhetoric. He needs to go. Blackmail him, kill him, we don't care. But if you do kill him, make it bloody. It can't look like our work. = Якуб Францишек. Бывший бандит, ныне этнический мессия, срывает нам все попытки цивилизовать эту сраную дыру своей протекционистской центристской риторикой. Его надо убрать. Шантажируй его, убей — нам всё равно. Но если будешь убивать, то чтобы крови было побольше. Это не должно выглядеть как наша работа.
+Understood. = Поняла.
+What's he done against the PSR? = А чем он навредил ПСР?
+It's more what he's done against his own people. He's taken advantage of the situation, and used his criminal connections to pretend at politics. Claims one moment he'll protect his people, bashes in some grandpas knee caps for "militia funds" the next. He's nothing but a bandit. = Скорее уж собственному народу. Воспользовался ситуацией и своими криминальными связями, чтобы поиграть в политику. То обещает, что защитит своих людей, то дробит какому-нибудь деду коленные чашечки, собирая «на ополчение». Обычный бандит, и больше ничего.
+Welcome back, girl. = С возвращением, девочка.
+I've found blackmail on Jakub. = Я нашла компромат на Якуба.
+Well, give it here. = Ну, давай сюда.
+What the... what the fuck is this? I'm going to be sick, sick in my mask... = Какого... это что, блядь, такое? Меня сейчас вырвет, вырвет прямо в маску...
+The man in the picture is Jakubk, correct? = Мужчина на снимке — Якуб, верно?
+I knew he was a sick bastard but... christ. We can use this for certain, girl. Okay, I'll tell you what you wanted to know. = Я знал, что он больной ублюдок, но... господи. Это нам точно пригодится, девочка. Ладно, расскажу тебе то, что ты хотела знать.
+We've found... something, at a nuclear district a few miles away. There's been odd signals coming from there, stuff we can't explain. There's a guy above my rank up there, part of the scavenger corps. He can answer some more questions for you. = Мы нашли... кое-что в районе атомной станции, в нескольких километрах отсюда. Оттуда идут странные сигналы, мы не можем их объяснить. Там есть человек званием повыше меня, из трофейного корпуса. Он сможет ответить ещё на кое-какие твои вопросы.
+Thanks. = Спасибо.
+Come back when you get it, or deal with him some other way. = Возвращайся, когда добудешь компромат, или разберись с Якубом как-нибудь иначе.
+I've killed Jakub. = Я убила Якуба.
+Good work. I'll tell you what you wanted to know. = Хорошая работа. Расскажу тебе то, что ты хотела знать.
+
+# The transmitter on top of the tower
+SIGNAL UPLOADED SUCCESSFULLY = СИГНАЛ УСПЕШНО ЗАГРУЖЕН
+I've killed Jakub, this is useless now. = Я убила Якуба, теперь это бесполезно.
+
+# Metroface
+Metroface, at your service. = Метрофейс, к твоим услугам.
+Selling anything? = Продаёшь что-нибудь?
+Do you know of a bunker? = Знаешь что-нибудь о бункере?
+Why are you called Metroface? = Почему тебя зовут Метрофейсом?
+You know, I could lie to you, charge you for info, and tell you bullshit. But you know what? I won't. I'm moral, I'll tell you, Metroface doesn't lie. So no, I don't know of any bunkers. = Вообще-то я мог бы соврать: взять с тебя денег за сведения и наплести херни. Но знаешь что? Не стану. Я человек порядочный, скажу как есть, Метрофейс не врёт. Так что нет, ни про какие бункеры я не слышал.
+Cause I live in this dingy metro, and no one sees my face. I've been in here for ages, selling this and that, repairing tech, and eventually they just made me the ticket master by default. Pretty sweet if you ask me. = Потому что живу в этом грязном метро, а фейса моего никто не видит. Я тут уже целую вечность: торгую тем да сем, чиню технику, ну и в конце концов меня просто сделали билетёром, раз уж я всё равно здесь. По-моему, неплохо устроился.
+But you wear a gasmask. = Но ты же ходишь в противогазе.
+Yeah, I don't like to smell the bums walking off the trains, that includes you. = Ну да, не люблю нюхать бомжей, которые вываливаются из поездов. Тебя это тоже касается.
+What do you want? = Чего тебе?
+I'm looking for blackmail, well, I think. Bartender won't give me what I want. = Я ищу компромат, ну, вроде бы. Бармен не даёт мне то, что нужно.
+You need blackmail on the bartender? Eh? Well, I know he's into- = Тебе нужен компромат на бармена? А? Ну, я знаю, что он любит—
+No, not on the tender, I need dirt on Jakub Francizek, and I've been told to talk to you. = Нет, не на бармена. Мне нужна грязь на Якуба Францишека, и мне посоветовали поговорить с тобой.
+Girl, do you have a deathwish? = Девочка, тебе что, жить надоело?
+Well, what you're asking for is pretty dangerous. What do you need that for? = Ну, просишь ты довольно опасную вещь. Зачем тебе это?
+A job. He needs to tow the line. = Для работы. Нужно, чтобы он ходил по струнке.
+Well I can tell you this, he's barely a person. CIA controls him, they're behind his eyes. It was the price to have him keep a bit of his power, and for... other things... = Ну, скажу тебе вот что: он и человек-то едва ли. Им управляет ЦРУ, они сидят у него за глазами. Такую цену он заплатил, чтобы сохранить хоть немного власти, и за... кое-что ещё...
+Other things? = Кое-что ещё?
+I won't get into that, I don't want to die. But rather than blackmail, have you considered controlling him directly? = В это я лезть не стану, умирать неохота. Но не думала ли ты вместо шантажа управлять им напрямую?
+Directly? = Напрямую?
+Like I said, he's a puppet of foreigners. Blackmail is pussy shit, all you really need is to trick him. = Я же говорю, он марионетка иностранцев. Шантаж — это для ссыкунов, на самом деле его нужно просто обмануть.
+Any ideas? = Есть идеи?
+Well it's simple, write up a nice message, say it's from the spooks, and broadcast it from a suitably high building. Spoof their signal, and he'll think he's getting instructions from his masters. And you can TRUST me that THEY have dirt on him. = Да всё просто: пишешь красивое сообщение, будто бы от шпионов, и передаёшь его с какого-нибудь здания повыше. Подделай их сигнал, и он решит, что получает указания от хозяев. А уж у НИХ на него грязь есть, можешь мне ПОВЕРИТЬ.
+How? = Как?
+Well, I can make you up a tape, and spoof the glows' signal. I'll do that for 250$. Their old codebooks have been out there for ages. But you'll have to jack their signal tower. Just get up there, plant the data in their tower, and watch the fireworks. = Ну, могу записать тебе кассету и подделать сигнал светящихся. Сделаю за 250$. Их старые шифровальные книги давным-давно ходят по рукам. Но тебе придётся взломать их сигнальную башню. Просто заберись наверх, подбрось им в башню данные и любуйся фейерверком.
+I have the money. = Деньги у меня есть.
+That's not enough. Come back when you have the cash. = Этого мало. Возвращайся, когда будут деньги.
+Welcome back, client. = С возвращением, клиентка.
+Great, just give me a list of what you want transmitted. = Отлично, просто дай мне список того, что нужно передать.
+He's going to be working for new masters... = Скоро он будет работать на новых хозяев...
+
+# Jakub Franciszek
+Who the hell are you? = Ты ещё кто такая, чёрт возьми?
+Get out of here! = Пошла вон отсюда!
+No one. But I know who you are. (Show blackmail photo) = Никто. Но я знаю, кто ты. (Показать компрометирующее фото)
+I see the bartender has been talking. So, what's your cost, dear? Money? Drugs? = Вижу, бармен разговорился. Ну и какова твоя цена, дорогуша? Деньги? Наркотики?
+The Commissar of the Red Underground wishes for your cooperation. = Комиссар Красного подполья желает, чтобы ты с ним сотрудничал.
+Ahahahah, so he'll ruin my reputation if I don't send my men in to fight off the evil PSR? Such petty reasons. Do you know why that photo exists, doll? = Ахахаха, значит, он погубит мою репутацию, если я не пошлю своих людей воевать со злобной ПСР? Какой мелочный повод. А знаешь, почему эта фотография вообще существует, куколка?
+Because you're a sick bastard? = Потому что ты больной ублюдок?
+Why would I know what goes on in your head? = Откуда мне знать, что творится у тебя в голове?
+Insurance. = Страховка.
+Because I cut a deal with powers that aren't so weak and pissant as the PSR and its contemporaries. I made the mistake of thinking they'd help protect "local interests" for free. = Потому что я заключил сделку с силами, которые не так слабы и ничтожны, как ПСР и ей подобные. Я совершил ошибку: решил, что они помогут защитить «интересы местных» даром.
+You killed a young girl because politicians from America told you to? = Ты убил молоденькую девушку, потому что так тебе велели политики из Америки?
+They start off with a glass or two of the finest alcohol you've ever had, so fine you miss the strange taste of its additives. You enter a trance like state, where every word off their tongues is as honey. And before you know it? You're doing awful things to good people. Reprehensible things. They give you your freedom afterwards, but with the knowledge that when they come calling, you are their slave. = Начинают они с бокала-другого лучшей выпивки в твоей жизни, такой хорошей, что странного привкуса добавок ты не замечаешь. Впадаешь во что-то вроде транса, и каждое слово с их языка — мёд. А потом и опомниться не успеешь, как уже творишь ужасные вещи с хорошими людьми. Непростительные вещи. После этого тебе возвращают свободу, но ты знаешь: когда они позовут, ты их раб.
+Why would they do that? = Зачем им это делать?
+Control. Why threaten to kill me when they can make my own people do it instead? If my ethnic brothers who I claim to protect knew what I did under the influence, they'd kill me in an instant. Think, why does the world around us seem to always take heel towards foreign powers? = Контроль. Зачем грозить мне смертью, если можно сделать так, чтобы меня убили свои же? Узнай мои братья по крови, которых я якобы защищаю, что я сделал под действием этой дряни, меня убили бы на месте. Подумай: почему мир вокруг нас вечно ходит на поводке у иностранных держав?
+Every intelligence agency, every corporation involved in information, every camera, every arm of every government organ, is held in strict confidence by blackmail. And so, somehow, your bartender friend got mine. So, say I help your communist lord, what's to say I won't feel a dagger in the back anyway? = Каждую спецслужбу, каждую корпорацию, связанную с информацией, каждую камеру, каждую руку каждого госоргана держит шантаж, держит крепко и в строгой тайне. И вот каким-то образом твой приятель-бармен добыл компромат на меня. Допустим, я помогу твоему коммунистическому господину, — кто поручится, что я всё равно не получу нож в спину?
+And what proof do you have outside of this one photo? = А какие у тебя доказательства, кроме одной этой фотографии?
+Look around you, there are cameras even behind your own eyes. In Las Vegas, every hotel is equipped. Politicians even from their own countries are taken to these places to have sex with hookers or to perform strange acts, solely to be blackmailed after being drugged. = Оглянись вокруг: камеры есть даже за твоими собственными глазами. В Лас-Вегасе ими оборудован каждый отель. Туда привозят политиков, даже своих же, чтобы те занимались сексом с проститутками или вытворяли странные вещи. Их накачивают наркотиками, и всё это только ради шантажа.
+Entire fraternal orders, like the masons, deliberately obfuscate party lines and partisanship to force members of all compasses into one blackmail ring. One nation, under God? Only if that God has a lens. = Целые братства, вроде масонов, нарочно размывают партийные границы и пристрастия, чтобы втянуть людей любых взглядов в один круг шантажа. «Одна нация под Богом»? Только если у этого Бога есть объектив.
+Wouldn't people notice the murders and disappearances? Wouldn't the prostitutes say something? = Разве люди не заметили бы убийств и исчезновений? Разве проститутки не проговорились бы?
+Why would they say anything? They are raised into it, and manipulated through both material possessions and mental control. Often, the older ones do the recruiting themselves! The girl in my photo was brought to my handlers by her own aunt. Sold into it not for money, but for the respect of her pimps alone. = А зачем им говорить? Их растят в этом, ими управляют и через вещи, и через разум. Часто те, что постарше, сами и вербуют! Девушку с моей фотографии привела к моим кураторам её родная тётка. Продала даже не за деньги, а только ради уважения своих сутенёров.
+As for the corpses, they clean them up. An acid bath here, or they can leave them in the woods somewhere there. They mark it an "unsolved disappearance" and quietly drop it out of the news cycle. And why would the news keep on it, they have blackmail on the reporters too! = А от трупов они избавляются. Где ванна с кислотой, а где просто бросят в лесу. Отмечают как «нераскрытое исчезновение» и потихоньку убирают из новостей. Да и с чего бы новостям об этом твердить, на журналистов у них тоже есть компромат!
+And if they need harder targets, younger targets, they have their ways too. During major catastrophes in 3rd world countries, countless children go missing each time. Sometimes in the tens of thousands. Where do they go? Every year thousands go missing from public parks in the degenerate United States, no one reports on it. The bodies are never found. = А если им нужны цели посложнее, помоложе, для этого у них тоже есть способы. Во время крупных катастроф в странах третьего мира каждый раз пропадает бесчисленное множество детей. Иногда десятки тысяч. Куда они деваются? В дегенеративных Соединённых Штатах каждый год тысячи пропадают в общественных парках, и никто об этом не сообщает. Тела так и не находят.
+Why don't your handlers want you to fight the PSR? = Почему твои кураторы не хотят, чтобы ты воевал с ПСР?
+God knows, perhaps they just want an easier enemy here. Perhaps they just want to lessen Second Unionist influence. But me and my people are pawns now, just waiting until fighting kills us off. = Бог знает. Может, им просто нужен здесь враг попроще. Может, они просто хотят ослабить влияние Второго Союза. Но мы с моими людьми теперь пешки: ждём, пока нас не перебьют в боях.
+No, actually, that's a lie. The reason is simple now that I think about it. The PSR is militaristic and stable, it brings order to the area. Do you know how many girls, of all ages, came out of Eastern Europe when the Soviet Union was forced back halfway to Siberia, and the Iron Curtain fell? = Нет, вру. Если подумать, причина проста. ПСР милитаристская и стабильная, она наводит в этих краях порядок. Знаешь, сколько девушек и девочек, всех возрастов, вывезли из Восточной Европы, когда Советский Союз отбросили чуть ли не до Сибири и пал железный занавес?
+Oh it was simple. Tell them they got a nice job in some other nation, give them a dream of escaping poverty. Have another woman do it even! Then bring them to a place they don't speak the language, have no citizenship, no friends, nothing. They feed them drugs, you know, get them addicted, use them. Do you know how many thousands of porn scenes and hookers came from this phenomenon? I think it would make a lot of men sick. They don't want this to change. It's an eternal catastrophe to exploit, poor people make easy slaves. = О, всё было просто. Скажи им, что нашлась хорошая работа в другой стране, подари мечту вырваться из нищеты. Пусть этим даже займётся другая женщина! А потом привези туда, где они не знают языка, где у них нет ни гражданства, ни друзей, ничего. Их пичкают наркотиками, понимаешь, подсаживают, используют. Знаешь, сколько тысяч порносцен и проституток вышло из всего этого? Думаю, многих мужчин бы стошнило. Они не хотят, чтобы это изменилось. Это вечная катастрофа, на которой можно наживаться: из бедняков выходят удобные рабы.
+It's funny that they're even at war with the Second Union, the West that is. The communists do the same thing you know. Their idol, their "chairman", that Beria, killed tens of young women. He'd ride up to them in a car, have his NKVD dogs grab them, and do what he would. Some say Stalin used it as a way to keep him loyal. = Забавно, что они вообще воюют со Вторым Союзом, — Запад то есть. Коммунисты ведь делают то же самое. Их идол, их «Председатель», этот Берия, убил десятки молодых женщин. Подъезжал к ним на машине, приказывал своим псам из НКВД их схватить и делал что хотел. Говорят, Сталин этим пользовался, чтобы держать его в узде.
+So you know what? Sure I'll send my forces in, but only because I know the retribution on my own people will be worse. = Так знаешь что? Ладно, пошлю я своих людей, но только потому, что знаю: иначе расплата для моего народа будет ещё страшнее.
+Pfft, tell me something I don't know. You think a man like me looks in the glowing eyes of an abomination like you and can't tell his own fate? = Пф, тоже мне новость. Думаешь, такой человек, как я, посмотрит в светящиеся глаза такого чудовища, как ты, и не поймёт, что его ждёт?
+You don't seem to care much. = Похоже, тебе всё равно.
+Of course I don't, I know I'm a dead man. I've done bad things, girl. Had to. had to make deals, to protect my people. Lots of people hate that, hate me, so let's get this over with. = Конечно, всё равно, я знаю, что я покойник. Я делал плохие вещи, девочка. Приходилось. Приходилось заключать сделки, чтобы защитить свой народ. Многие это ненавидят, ненавидят меня, так что давай покончим с этим.
+
+# The guard at the station
+"Eh? You need something?" = «А? Тебе чего-то надо?»
+Can you tell me where a bunker is, sir? = Пан, не подскажете, где тут бункер?
+The fuck does that mean? = Это ещё что, блядь, значит?
+I don't know. I need to find it. = Не знаю. Мне нужно его найти.
+You're on some weird shit aren't you? Bother the bartenders, not me. = Ты под какой-то странной дрянью, да? Приставай к барменам, а не ко мне.
+Bartender? = К бармену?
+Bothering? = Пристаю?
+Vasily, out of the station, at the mall over there. He sells dog piss to Poles like you, go bother him. = К Василию. Выйдешь со станции — там торговый центр. Он продаёт собачью мочу полякам вроде тебя, вот к нему и приставай.
+You're not a Pole? = А ты не поляк?
+Why the hostility? = Откуда такая враждебность?
+Why does the bartender serve Poles? = Почему бармен обслуживает поляков?
+I'm Byelorussian. So is the guy who runs this joint. You PSR sorts might have leeway elsewhere, but we've cut our deals. = Я белорус. И тот, кто здесь заправляет, тоже. Вам, пээсэровским, может, где-то и дают волю, но у нас свои договорённости.
+Because you sorts are always trying to get up in our teeth, not all of us take it. You aren't from here, you don't know the people, the area. You're an outsider. Get lost. = Оттого, что ваш брат вечно к нам лезет, а терпят это не все. Ты нездешняя, не знаешь ни людей, ни мест. Ты чужая. Проваливай.
+Because the Zloty is actually worth a bit right now. The ruble ain't shit, and we have families to feed. = Потому что злотый сейчас хоть чего-то стоит. Рубль — говно, а нам семьи кормить.
+So he doesn't much appreciate our presence either? = Значит, он тоже не в восторге от нашего присутствия?
+Why would he? If it were up to Jakub, the local big-shit, we'd have the PSR out of here. = А с чего бы? Будь воля Якуба, здешней шишки, ПСР бы отсюда как ветром сдуло.
+Eh? I mean, yeah, you're schizing me out. You've got weird fucking eyes, and you're talking bullshit. = А? Ну да, у меня от тебя крыша едет. Глаза у тебя, блядь, странные, и херню какую-то несёшь.
+... no? = ... нет?
+No what? = Что «нет»?
+"What sort of 'interesting'? If you're looking for a drink and shady dealings the bar in that glowy building with the lenin face is your friend. Tender's a bastard though." = «В каком смысле «интересное»? Если ищешь выпивку и тёмные делишки, тебе в бар, в то светящееся здание с лицом Ленина. Бармен, правда, ублюдок».
+"A bastard? What did he do?" = «Ублюдок? А что он сделал?»
+"Sounds like you probably racked up a tab. Typical drunk." = «Наверное, ты просто напил там в долг. Типичный алкаш».
+"He chases you down like a wolf if you don't pay! He had some hick from the mob dent my shin over five rubles. Fucking cunt, that Vasily." = «Он гоняется за тобой как волк, если не заплатишь! Натравил на меня из-за пяти рублей какую-то деревенщину из банды, так тот мне вмятину на голени оставил. Сука он, блядь, этот Василий».
+"Vasily, is that his name?" = «Василий? Его так зовут?»
+"Mob?" = «Банда?»
+"Yeah it is, don't go spreading it though. Guy likes to keep his name under wraps, only for those 'in the know'." = «Ну да, только не трепись об этом. Имя у него «для посвящённых», он предпочитает его не светить».
+Buncha sick bastards wandering around the place. Some of them hang by the old metro they dug up, others are waiting in the dark of the walkways to bash your knees in.\nBe careful in the underground, they'll mess up that angel face of yours. Well... it's not like it matters, your face doesn't look real anyway. = Толпа больных ублюдков, шляются тут повсюду. Одни ошиваются у старого метро, которое они раскопали, другие поджидают в темноте переходов, чтобы переломать тебе колени.\nВ подземке будь осторожна, попортят они твоё ангельское личико. Хотя... какая разница, лицо у тебя всё равно как ненастоящее.
+"Piss off." = «Отвали».
+Yeah but it'll cost you. = Да, но не задаром.
+
+# The dead girl
+She's dead. = Она мертва.
+(Received Suicide Note) = (Получена предсмертная записка)
+
+# Vasily, the bartender at the mall
+I can tell by your eyes, anything I serve you will only produce a fake effect. You've no true stomach. What do you want here? = По глазам вижу: что бы я тебе ни налил, подействует оно только понарошку. Настоящего желудка у тебя нет. Чего тебе здесь надо?
+What do you know about Jakub Francizek? = Что ты знаешь о Якубе Францишеке?
+I need a beer, honestly. = Если честно, мне бы пива.
+Nothing. Don't ask me about that. = Ничего. Не спрашивай меня об этом.
+Yeah, a "beer", sure. = Ага, «пива», как же.
+I know you have info on Jakub. = Я знаю, что у тебя есть сведения о Якубе.
+Oh, I know what you're after now. Let me tell you something. The price of a life, how much is it to you? My life is worth a lot to me. I know what I saw that day, but there is no way in hell I'm telling. Tell Commissar Vasilyov he and his mercenaries can fuck off! = А, теперь понятно, что тебе нужно. Вот что я тебе скажу. Сколько, по-твоему, стоит жизнь? Моя мне очень дорога. Я знаю, что видел в тот день, но хрен я об этом расскажу. Передай комиссару Васильеву: пусть он со своими наёмниками катится на хер!
+What did you see that day? = Что ты видел в тот день?
+Calm down, I'm just doing... independent research. = Успокойся, я просто провожу... независимое расследование.
+More than I need to recount, and more than you and your red lot need to know. Stop extorting me. Vasilyov already knows my price. = Больше, чем мне хочется вспоминать, и больше, чем нужно знать тебе и твоей красной шайке. Хватит тянуть из меня жилы. Васильев уже знает мою цену.
+How much? = Сколько?
+Enough to get the hell out of here. No less than 1000 zloty, and only if you bastards leave me alone too. I'll give you all the info you want, the pictures too. = Достаточно, чтобы убраться отсюда к чёртовой матери. Не меньше 1000 злотых, и только если вы, ублюдки, ещё и оставите меня в покое. Тогда получишь все сведения, какие захочешь, и фотографии тоже.
+I have your 1000 zloty. = У меня есть твои 1000 злотых.
+I need to buy something else = Мне нужно купить кое-что другое.
+(Insufficient funds) = (Недостаточно средств)
+What'll it be? = Что будешь брать?
+Then talk to Metroface, you extorting bastard. Maybe he'll help you! = Тогда поговори с Метрофейсом, вымогательница хренова. Может, он тебе поможет!
+Back to extort me more? = Снова пришла тянуть из меня жилы?
+Then hand it, quickly. This is enough... alright. Take your filth, and never look for me. = Тогда давай сюда, живо. Этого хватит... хорошо. Забирай свою грязь и никогда больше меня не ищи.
+(Bartenders Knowledge placed in inventory) = (Сведения бармена добавлены в инвентарь)

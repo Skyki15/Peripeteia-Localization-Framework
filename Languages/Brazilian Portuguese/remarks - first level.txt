@@ -1,0 +1,69 @@
+# Brazilian Portuguese: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = Dá para arranjar armamento melhor no shopping. O Filemon é pão-duro. Ele não gosta de armas.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = Ah, eu sou mensageiro dele. Levo coisas para cima e para baixo no elevador e despejo tudo no depósito.
+Boss does the talking, not me. = Quem fala é o chefe, não eu.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = Mas você tem uns augs bem bons. Já pensou em fazer um downgrade? O chefe pagaria bem.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Já faz uns anos que eu estou no ramo mercenário. Lutei na Alemanha Oriental durante a escalada; bom, o exército desmoronou bem rápido depois disso.
+Me? I was a tanker, why do you think I have no limbs? = Eu? Eu era tanquista, por que você acha que eu não tenho braços nem pernas?
+I've been waiting for 20 minutes. = Estou esperando há 20 minutos.
+
+# The party in the planetarium
+I didn't sign up for this shit... = Não foi pra isso que eu entrei nessa merda...
+You should get out of here. Tonight's not a good night. = É melhor você sair daqui. Hoje não é uma boa noite.
+Bet those bastards didn't see it coming! = Aposto que aqueles desgraçados nem viram de onde veio!
+NATO money for fly honies. = Grana da OTAN pras gatas.
+Fuckin' PSR are cracking down on our fun... = A porra da PSR está acabando com a nossa diversão...
+Careful. The boss is... not all there tonight. = Cuidado. O chefe... não está batendo bem hoje.
+You should go somewhere else. Boss lost his mind tonight. = É melhor você ir pra outro lugar. O chefe pirou hoje.
+You're clearly not from around here. = Dá pra ver que você não é daqui.
+I'm not going to do shit. = Eu não vou fazer porra nenhuma.
+What a fucking joke... = Que palhaçada do caralho...
+Pretty fuckin' schway, girly. = Irado pra caralho, gatinha.
+Why don't'cha stay a lil while, I'm from the UK. = Fica mais um pouquinho, vai. Eu sou do Reino Unido.
+I need some fuckin' coke. = Preciso de pó, caralho.
+Never seen you before, you one of us? = Nunca te vi por aqui, você é uma de nós?
+I wouldn't go in. Boss is... I can't say anymore. = Eu não entraria aí. O chefe está... Não posso falar mais nada.
+I'm telling you, leave. = Estou te avisando, vai embora.
+
+# Polish soldiers
+Mm? Anything wrong? = Hm? Algum problema?
+Aaaah, my legs hurt. Been standing here all day. = Aaaai, minhas pernas doem. Estou em pé aqui o dia todo.
+You up to something? Why do you keep talking to me? = Está aprontando alguma coisa? Por que não para de falar comigo?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = Você é nova por aqui? Tem muita gente se mudando para cá ultimamente. Parece que este distrito é mais seguro.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Ouvi dizer que a Segunda União tem um contingente no distrito. Esses idiotas de merda não sabem a hora de parar.
+I came off the train here about six months ago, I'm from Łódź. = Desci do trem aqui há uns seis meses. Sou de Łódź.
+Something to report? = Algo a relatar?
+You autistic or something? Say something. = Você é autista ou coisa assim? Diga alguma coisa.
+Weirdo. = Esquisita.
+Citizen? You need something? = Cidadã? Precisa de alguma coisa?
+You're not from around here, are you? = Você não é daqui, é?
+If you've got a crime to report talk to the lady at the back. = Se tiver um crime para denunciar, fale com a moça lá no fundo.
+I've been standing here all day, but it beats being on patrol in the chasm district. = Estou em pé aqui o dia todo, mas é melhor do que patrulhar o distrito do Abismo.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Ouvi dizer que os comunas rebocaram uma torre de T72 para cima de um telhado e começaram a atirar na estação de trem de lá.
+Move along, I'm not on break. = Circulando, não estou no intervalo.
+What do you want? You some kind of beggar? = O que você quer? É mendiga, por acaso?
+Stop talking to me, I'm busy. = Pare de falar comigo, estou ocupado.
+The hell do you want? = Que diabos você quer?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Não sei direito por que estou aqui. Elas me chamaram para entrar e falaram alguma coisa sobre ser juiz de um concurso de baratas.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Acho que querem que eu garanta que o... concurso tenha um juiz? As garotas não param de rir de mim, e não entendo o que elas dizem. Elas não falam polonês.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Olá~! Não se assuste, temos criado ratos e besouros. Os egípcios faziam isso com escaravelhos, mas nós temos acesso a algo.... mais forte.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = Não se preocupe tanto se assustá-los; é só atirar perto deles, que nós dizemos a eles como andar de skate.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = Olhei para além das estrelas e contemplei cada constelação; neste momento infinito, eu sei que você vai cair de cara no chão.
+Welcome, I humbly invite you to play with rats. = Bem-vinda. Eu humildemente convido você a brincar com os ratos.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Encantadores, não são? Você acha que ovas de rã poderiam eclodir nos seus pulmões?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Ah, este lugar? Só um pequeno e adorável átrio. Só o visitamos em ocasiões especiais, é um pouco americano demais para mim.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Fale comigo várias vezes, pergunte de novo, e eu lhe contarei o segredo.
+If you're reading this, you've been in a coma for years now. = Se você está lendo isto, já faz anos que está em coma.
+We're trying a new technique. = Estamos tentando uma nova técnica.
+We don't know where this message will end up in your dream, but we hope it works. = Não sabemos onde esta mensagem vai aparecer no seu sonho, mas esperamos que funcione.
+Please wake up, we miss you. = Por favor, acorde, estamos com saudade.
+Look at the picture! = Olhe para a imagem!
+Ah, sorry if I bumped into you, I'm blind. = Ah, desculpe se esbarrei em você, eu sou cega.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Não enxergo desde criança... mas a PSR é muito bondosa, eles me dão um auxílio.
+Hello, gal. = Olá, garota.

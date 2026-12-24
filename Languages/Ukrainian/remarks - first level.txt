@@ -1,0 +1,69 @@
+# Ukrainian: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = Кращу зброю дістанеш у торговому центрі. Філемон скнара. Стволів він не любить.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = А, я в нього за посильного. Тягаю всяке добро ліфтом угору-вниз і звалюю в комору.
+Boss does the talking, not me. = Говорить тут бос, а не я.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = А ауги в тебе файні, не думала спростити комплектацію? Бос добре заплатить.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Я вже кілька років у найманцях. Довелося повоювати у Східній Німеччині під час ескалації, ну, а після того армія досить швидко розвалилася.
+Me? I was a tanker, why do you think I have no limbs? = Я? Танкістом був, чого, по-твоєму, у мене ні рук, ні ніг?
+I've been waiting for 20 minutes. = Я вже 20 хвилин чекаю.
+
+# The party in the planetarium
+I didn't sign up for this shit... = Ми про таке лайно не домовлялися...
+You should get out of here. Tonight's not a good night. = Іди-но ти звідси. Ніч сьогодні недобра.
+Bet those bastards didn't see it coming! = Закладаюся, ті виродки такого не чекали!
+NATO money for fly honies. = Натівські гроші для файних кралечок.
+Fuckin' PSR are cracking down on our fun... = Довбана ПСР душить нам усі веселощі...
+Careful. The boss is... not all there tonight. = Обережно. Бос сьогодні... трохи не при собі.
+You should go somewhere else. Boss lost his mind tonight. = Іди краще деінде. Бос сьогодні геть з'їхав із глузду.
+You're clearly not from around here. = Одразу видно, що ти не тутешня.
+I'm not going to do shit. = Ні хріна я робити не буду.
+What a fucking joke... = Що за довбаний цирк...
+Pretty fuckin' schway, girly. = Охрініти як кльово, мала.
+Why don't'cha stay a lil while, I'm from the UK. = Чого б тобі не лишитися на трошки? Я з Британії.
+I need some fuckin' coke. = Мені треба, бляха, коксу.
+Never seen you before, you one of us? = Уперше тебе бачу, ти з наших?
+I wouldn't go in. Boss is... I can't say anymore. = Краще туди не заходь. Бос... більше нічого не скажу.
+I'm telling you, leave. = Кажу тобі, іди звідси.
+
+# Polish soldiers
+Mm? Anything wrong? = Мм? Щось не так?
+Aaaah, my legs hurt. Been standing here all day. = Оооох, ноги болять. Цілий день тут стою.
+You up to something? Why do you keep talking to me? = Ти щось замислила? Чого ти весь час до мене говориш?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = Ти тут новенька? Останнім часом сюди багато хто переїжджає. Схоже, у цьому районі безпечніше.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Чув, у районі стоїть загін Другого Союзу, от же тупі гівнюки, ніяк не вгамуються.
+I came off the train here about six months ago, I'm from Łódź. = Я зійшов тут із поїзда десь пів року тому, сам я з Лодзі.
+Something to report? = Є що доповісти?
+You autistic or something? Say something. = Ти що, аутистка? Скажи щось.
+Weirdo. = Дивачка.
+Citizen? You need something? = Громадянко? Щось треба?
+You're not from around here, are you? = Ти ж не тутешня, правда?
+If you've got a crime to report talk to the lady at the back. = Якщо хочеш заявити про злочин, звернися до пані в глибині зали.
+I've been standing here all day, but it beats being on patrol in the chasm district. = Стою тут цілий день, але це краще, ніж патрулювати район Прірви.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Чув, комуняки витягли на дах башту від Т-72 і почали гатити з неї по тамтешній станції.
+Move along, I'm not on break. = Проходь, у мене не перерва.
+What do you want? You some kind of beggar? = Чого тобі? Ти що, жебрачка?
+Stop talking to me, I'm busy. = Годі до мене говорити, я зайнятий.
+The hell do you want? = Якого дідька тобі треба?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Я й сам до пуття не знаю, чого я тут. Вони поманили мене всередину й сказали щось про суддівство на тарганячих змаганнях.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Мабуть, я маю подбати, щоб... змагання відсудили як слід? Дівчата весь час із мене сміються, а я їх не розумію. Польською вони не говорять.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Привіт~! Не лякайся, ми тут розводимо щурів і жуків. Єгиптяни робили так зі скарабеями, але в нас є дещо... сильніше.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = Не бійся їх дуже налякати, просто стріляй біля них, а ми їм скажемо, як кататися на скейті.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = Я зазирнула за зорі й вдивилася в кожне сузір'я, і в цю нескінченну мить я знаю: ти гепнешся носом об землю.
+Welcome, I humbly invite you to play with rats. = Вітаю, покірно запрошую тебе погратися зі щурами.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Чарівні, правда? Як гадаєш, із жаб'ячої ікри в тебе в легенях міг би хтось вилупитися?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = О, це місце? Просто милий маленький атріум. Ми буваємо тут лише з особливих нагод, як на мене, тут трохи забагато Америки.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Говори зі мною знову й знову, спитай іще раз, і я відкрию тобі таємницю.
+If you're reading this, you've been in a coma for years now. = Якщо ти це читаєш, ти вже багато років у комі.
+We're trying a new technique. = Ми пробуємо нову методику.
+We don't know where this message will end up in your dream, but we hope it works. = Ми не знаємо, де саме у твоєму сні з'явиться це повідомлення, але сподіваємося, що воно подіє.
+Please wake up, we miss you. = Прокинься, будь ласка, ми за тобою сумуємо.
+Look at the picture! = Подивися на картинку!
+Ah, sorry if I bumped into you, I'm blind. = Ой, вибач, якщо я на тебе наштовхнулася, я сліпа.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Я не бачу з дитинства... але ПСР дуже добра, мені виплачують допомогу.
+Hello, gal. = Привіт, дівчино.

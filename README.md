@@ -6,17 +6,19 @@ BepInEx mod for the game Peripeteia. Shows the game's texts in another language.
 
 See [README.txt](README.txt) for the full guide, settings and changelog.
 
-Comes with a German sample: menus, prompts, items, implants, diary, notes and the first conversation. The game stays English until you choose a language in the settings. How to make your own translation is in [README.txt](README.txt).
+Comes with German, Polish, Ukrainian, Brazilian Portuguese, Russian and Japanese (menus, prompts, items, implants, diary, notes, and the conversations, remarks, people and things of all levels). The game stays English until you click the flag on the main menu and choose another language. How to make your own translation is in [README.txt](README.txt).
 
 ## Credits
 
 The language files contain the game's own texts. These belong to the developers of Peripeteia and are **not** covered by the MIT license.
 
+The letters added to the menus come from the font M PLUS 1p by The M+ Project Authors (SIL Open Font License, see the `Fonts` folder).
+
 ## Install
 
 Requires BepInEx 6 bleeding edge build 793 (`BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.793+dbc82f0.zip` from https://builds.bepinex.dev/projects/bepinex_be). BepInEx 5 and the Mono versions don't work: the game is IL2CPP.
 
-Put `LocalizationFramework.dll` and the `Languages` folder into `Peripeteia\BepInEx\plugins\LocalizationFramework\`.
+Put `LocalizationFramework.dll` and the folders `Languages` and `Fonts` into `Peripeteia\BepInEx\plugins\LocalizationFramework\`.
 
 ## Building
 

@@ -1,0 +1,69 @@
+# German: what people in the first level say when there is no conversation with them
+
+# Around Filemon's bar
+You can get better ordnance at the mall. Filemon is stingy. He doesn't like guns. = Im Einkaufszentrum kriegst du bessere Waffen. Filemon ist geizig. Er mag keine Knarren.
+Ah, I'm a runner for him. I cart stuff up and down the elevator and dump it into the storage. = Ah, ich bin sein Kurier. Ich karre Zeug im Aufzug rauf und runter und kipp es ins Lager.
+Boss does the talking, not me. = Das Reden übernimmt der Boss, nicht ich.
+You've got some nice augs though, ever thought of downgrading? Boss'd pay you well. = Schicke Augs hast du da aber, schon mal an ein Downgrade gedacht? Der Boss würde gut zahlen.
+I've been doing the merc trade for a few years now. I fought in East Germany during the escalation, well, the army collapsed pretty quick after that. = Ich mach den Söldnerjob schon ein paar Jahre. Während der Eskalation hab ich in Ostdeutschland gekämpft. Na ja, danach ist die Armee ziemlich schnell zusammengebrochen.
+Me? I was a tanker, why do you think I have no limbs? = Ich? Ich war Panzerfahrer, was glaubst du, warum ich keine Arme und Beine mehr habe?
+I've been waiting for 20 minutes. = Ich warte schon seit 20 Minuten.
+
+# The party in the planetarium
+I didn't sign up for this shit... = Für so eine Scheiße hab ich mich nicht gemeldet...
+You should get out of here. Tonight's not a good night. = Verschwinde lieber. Heute ist keine gute Nacht.
+Bet those bastards didn't see it coming! = Das haben die Schweine bestimmt nicht kommen sehen!
+NATO money for fly honies. = NATO-Geld für heiße Schnecken.
+Fuckin' PSR are cracking down on our fun... = Die verdammte PSR macht uns den ganzen Spaß kaputt...
+Careful. The boss is... not all there tonight. = Vorsicht. Der Boss ist... heute Nacht nicht ganz da.
+You should go somewhere else. Boss lost his mind tonight. = Geh lieber woandershin. Der Boss hat heute Nacht den Verstand verloren.
+You're clearly not from around here. = Du bist eindeutig nicht von hier.
+I'm not going to do shit. = Einen Scheiß werd ich tun.
+What a fucking joke... = Was für ein verdammter Witz...
+Pretty fuckin' schway, girly. = Echt verdammt schway, Mädel.
+Why don't'cha stay a lil while, I'm from the UK. = Bleib doch 'n bisschen, ich bin aus'm UK.
+I need some fuckin' coke. = Ich brauch verdammt noch mal Koks.
+Never seen you before, you one of us? = Dich hab ich hier noch nie gesehen, gehörst du zu uns?
+I wouldn't go in. Boss is... I can't say anymore. = Ich würde da nicht reingehen. Der Boss ist... mehr darf ich nicht sagen.
+I'm telling you, leave. = Ich sag's dir, hau ab.
+
+# Polish soldiers
+Mm? Anything wrong? = Mm? Stimmt was nicht?
+Aaaah, my legs hurt. Been standing here all day. = Aaaah, meine Beine tun weh. Ich steh hier schon den ganzen Tag.
+You up to something? Why do you keep talking to me? = Führst du was im Schilde? Warum redest du ständig mit mir?
+You new around here? We've had a lot of people moving in lately. Seems this district is safer. = Bist du neu hier? In letzter Zeit ziehen viele Leute her. Das Viertel hier ist wohl sicherer.
+I heard the Second Union has a contingent in the district, dumb shits don't know when to quit. = Die Zweite Union soll ein Kontingent hier im Viertel haben. Die Blödmänner wissen nicht, wann Schluss ist.
+I came off the train here about six months ago, I'm from Łódź. = Ich bin hier vor etwa sechs Monaten aus dem Zug gestiegen, ich komme aus Łódź.
+Something to report? = Gibt's was zu melden?
+You autistic or something? Say something. = Bist du autistisch oder was? Sag was.
+Weirdo. = Spinnerin.
+Citizen? You need something? = Bürgerin? Brauchst du was?
+You're not from around here, are you? = Du bist nicht von hier, oder?
+If you've got a crime to report talk to the lady at the back. = Wenn du ein Verbrechen melden willst, sprich mit der Dame da hinten.
+I've been standing here all day, but it beats being on patrol in the chasm district. = Ich steh hier schon den ganzen Tag, aber besser als Streife im Viertel an der Schlucht.
+I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Die Kommis sollen dort den Turm eines T72 auf ein Dach geschleppt und den Bahnhof beschossen haben.
+Move along, I'm not on break. = Weitergehen, ich habe keine Pause.
+What do you want? You some kind of beggar? = Was willst du? Bist du eine Bettlerin oder was?
+Stop talking to me, I'm busy. = Hör auf, mich anzuquatschen, ich bin beschäftigt.
+The hell do you want? = Was zum Teufel willst du?
+
+# Ishtar and Lilith, and their contest with rats and beetles
+I don't really know why I'm here. They beckoned me in and said something about officiating a roach contest. = Ich weiß eigentlich gar nicht, warum ich hier bin. Die haben mich reingewunken und irgendwas davon gesagt, dass ich einen Kakerlaken-Wettkampf leiten soll.
+I guess they want me to make sure the... contest is officiated? The girls keep laughing at me, I can't understand them. They don't speak Polish. = Ich soll wohl dafür sorgen, dass der... Wettkampf ordentlich abläuft? Die Mädchen lachen mich ständig aus. Ich verstehe sie nicht, sie sprechen kein Polnisch.
+Hello~! Do not be shocked, we have been breeding rats and beetles. The Egyptians did so with scarabs, but we have access to something.... stronger. = Hallo~! Nicht erschrecken, wir züchten Ratten und Käfer. Die Ägypter taten es mit Skarabäen, aber wir haben etwas.... Stärkeres.
+Don't worry about shocking them much, just shoot near them, we'll tell them how to skate. = Keine Sorge, erschreck sie ruhig, schieß einfach in ihre Nähe. Wie man skatet, sagen wir ihnen dann schon.
+I've looked past the stars and stared at each constellation, in this infinite moment I know you're going to fall on your face. = Ich habe hinter die Sterne geblickt und jedes Sternbild angestarrt, und in diesem unendlichen Augenblick weiß ich: Du wirst auf die Nase fallen.
+Welcome, I humbly invite you to play with rats. = Willkommen, ich lade dich in aller Demut ein, mit Ratten zu spielen.
+Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Bezaubernd, nicht wahr? Meinst du, Froschlaich könnte in deiner Lunge schlüpfen?
+Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, das hier? Nur ein reizendes kleines Atrium. Wir kommen nur zu besonderen Anlässen her, mir ist es ein bisschen zu amerikanisch.
+
+# Others
+Speak to me repeatedly, ask again, and I'll tell you the secret. = Sprich mich immer wieder an, frag noch einmal, und ich verrate dir das Geheimnis.
+If you're reading this, you've been in a coma for years now. = Wenn du das hier liest, liegst du schon seit Jahren im Koma.
+We're trying a new technique. = Wir probieren eine neue Methode aus.
+We don't know where this message will end up in your dream, but we hope it works. = Wir wissen nicht, wo in deinem Traum diese Nachricht auftaucht, aber wir hoffen, dass es klappt.
+Please wake up, we miss you. = Bitte wach auf, wir vermissen dich.
+Look at the picture! = Sieh dir das Bild an!
+Ah, sorry if I bumped into you, I'm blind. = Ah, entschuldige, falls ich dich angerempelt habe, ich bin blind.
+I haven't been able to see since childhood... the PSR is very kind though, they give me a stipend. = Ich kann seit meiner Kindheit nichts sehen... aber die PSR ist sehr gut zu mir, sie zahlt mir eine Unterstützung.
+Hello, gal. = Hallo, Mädchen.

@@ -34,6 +34,8 @@ internal sealed class Words
     public readonly List<string> Problems = new();
     /// <summary>All letters in the translations that aren't plain English ones.</summary>
     public readonly HashSet<char> SpecialLetters = new();
+    /// <summary>Whether this is Japanese: only that is written with kana. Chinese uses many of the other signs too.</summary>
+    public bool Japanese { get; private set; }
     /// <summary>Called once for every text that has no translation yet.</summary>
     public Action<string> Missing;
 
@@ -64,7 +66,10 @@ internal sealed class Words
                 continue;
             }
             foreach (var c in Gap.Replace(translation, ""))
+            {
                 if (c > '~') SpecialLetters.Add(c);
+                Japanese |= c is >= '\u3041' and <= '\u30FA';
+            }
             if (Gap.IsMatch(english)) AddPattern(file, number, english, translation);
             else if (_whole.TryGetValue(english, out var other) && other != translation)
                 Problems.Add($"{file}, line {number}: \"{Short(english)}\" has a different translation further up, that one is used");
@@ -141,15 +146,30 @@ internal sealed class Words
     {
         var start = Plain(text)[..^CutOff.Length].TrimEnd();
         if (start.Length < ShortestStart) return null;
+        string other = null;
+        int sure = int.MaxValue; // two entries can start alike in English: then only what their translations have in common is certain
         foreach (var (english, translation) in _whole)
         {
             if (!english.StartsWith(start, StringComparison.OrdinalIgnoreCase)) continue;
-            var other = Plain(translation);
-            if (other.Length <= start.Length) return Framed(text, other);
-            int end = other.LastIndexOf(' ', start.Length); // between two words, and not longer than the English one
-            return Framed(text, other[..(end < start.Length / 2 ? start.Length : end)] + " " + CutOff);
+            var next = Plain(translation);
+            other ??= next;
+            if (next != other) sure = Math.Min(sure, Alike(next, other));
         }
-        return null;
+        if (other == null) return null;
+        int fits = 0; // Japanese signs are twice as wide as other letters
+        for (int width = 0; fits < other.Length && (width += IsAsian(other[fits]) ? 2 : 1) <= start.Length; fits++) { }
+        if (sure >= ShortestStart) fits = Math.Min(fits, sure);
+        if (fits == other.Length) return Framed(text, other);
+        int end = other.LastIndexOf(' ', fits); // between two words, and not longer than the English one; Japanese has no spaces
+        return Framed(text, other[..(end < fits / 2 || IsAsian(other[fits]) ? fits : end)] + " " + CutOff);
+    }
+
+    /// <summary>How many letters two texts have in common at the start.</summary>
+    private static int Alike(string a, string b)
+    {
+        int n = 0;
+        while (n < a.Length && n < b.Length && a[n] == b[n]) n++;
+        return n;
     }
 
     /// <summary>"Press F to pick up Beer": the line with gaps that fits, with the translated words in the gaps.</summary>
@@ -209,10 +229,18 @@ internal sealed class Words
     private string WithoutEnd(string text, int depth, List<string> missed)
     {
         var trimmed = text.TrimEnd();
-        if (trimmed.Length < 3 || trimmed.IndexOf('\n') >= 0 || ".:!?".IndexOf(trimmed[^1]) < 0 || !char.IsLetterOrDigit(trimmed[^2])) return null;
+        if (trimmed.Length < 3 || trimmed.IndexOf('\n') >= 0 || ".:!?".IndexOf(trimmed[^1]) < 0) return null;
+        // The inventory puts a dot behind every name, also behind "Juice?" and "Oh God...": those have to be known as they are.
+        if (!char.IsLetterOrDigit(trimmed[^2]) && (trimmed[^1] != '.' || !_whole.ContainsKey(Plain(trimmed[..^1])))) return null;
         var word = Find(trimmed[..^1], depth + 1, new List<string>());
-        return word == null ? null : word + trimmed[^1] + text[trimmed.Length..];
+        if (word == null) return null;
+        char mark = trimmed[^1];
+        if (mark == '.' && word.Length > 0 && ".?!…。？！".IndexOf(word[^1]) >= 0) return word + text[trimmed.Length..]; // it has its end already
+        if (word.Length > 0 && IsAsian(word[^1])) mark = "。：！？"[".:!?".IndexOf(mark)];
+        return word + mark + text[trimmed.Length..];
     }
+
+    private static bool IsAsian(char c) => c >= '\u2E80';
 
     /// <summary>One space instead of any line breaks and spaces in a row, none at the ends: how the texts are compared.</summary>
     public static string Plain(string text)

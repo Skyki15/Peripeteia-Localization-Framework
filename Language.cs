@@ -9,10 +9,15 @@ namespace LocalizationFramework;
 internal static class Language
 {
     public const string English = "English";
-    private const string NewTexts = "_new texts.txt";
+    private const string NewTexts = "_new texts.txt", NameFile = "name.txt";
     private const int MostNewTexts = 3000;
 
     public static readonly string Root = Path.Combine(Path.GetDirectoryName(typeof(Language).Assembly.Location) ?? ".", "Languages");
+
+    private static readonly Dictionary<string, string> Names = new(); // stays above All, which needs it
+
+    /// <summary>English and the languages there were when the game started.</summary>
+    public static readonly string[] All = Available();
 
     /// <summary>Null while the game stays English.</summary>
     public static Words Words { get; private set; }
@@ -22,11 +27,25 @@ internal static class Language
     private static readonly List<string> Fresh = new();
     private static long _nextSave;
 
-    /// <summary>English, and every folder in "Languages".</summary>
+    /// <summary>What a language calls itself (Deutsch, 日本語): the first line of the "name.txt" in its folder, or else the folder's name.</summary>
+    public static string NameOf(string language)
+    {
+        if (Names.TryGetValue(language, out var name)) return name;
+        try
+        {
+            var file = Path.Combine(Root, language, NameFile);
+            if (File.Exists(file)) name = File.ReadLines(file).Select(l => l.Trim()).FirstOrDefault(l => l.Length > 0);
+        }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { } // then the folder's name does
+        if (string.IsNullOrEmpty(name)) name = language;
+        return Names[language] = name.Length > 30 ? name[..30] : name;
+    }
+
+    /// <summary>English, and every folder in "Languages" (the folder "English" only holds the flag), in the order of their own names.</summary>
     public static string[] Available()
     {
         var folders = Directory.Exists(Root) ? Directory.GetDirectories(Root).Select(Path.GetFileName) : Enumerable.Empty<string>();
-        return new[] { English }.Concat(folders.Where(f => !f.Equals(English, StringComparison.OrdinalIgnoreCase)).OrderBy(f => f, StringComparer.OrdinalIgnoreCase)).ToArray();
+        return new[] { English }.Concat(folders.Where(f => !f.Equals(English, StringComparison.OrdinalIgnoreCase)).OrderBy(NameOf, StringComparer.OrdinalIgnoreCase)).ToArray();
     }
 
     public static void Load(string name)
@@ -42,7 +61,8 @@ internal static class Language
         try
         {
             _folder = Path.Combine(Root, name);
-            var files = Directory.GetFiles(_folder, "*.txt").OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray();
+            var files = Directory.GetFiles(_folder, "*.txt").Where(f => !Path.GetFileName(f).Equals(NameFile, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray();
             var words = new Words { Missing = AddNewText };
             foreach (var file in files) words.Read(Path.GetFileName(file), File.ReadAllLines(file));
             Words = words;
