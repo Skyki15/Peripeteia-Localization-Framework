@@ -1,4 +1,4 @@
-LOCALIZATION FRAMEWORK 1.7.0
+LOCALIZATION FRAMEWORK 1.0.0
 
 Shows the texts of Peripeteia in another language. A language is a folder
 with text files, so anyone can translate without programming.
@@ -105,25 +105,5 @@ folder).
 
 CHANGELOG
 
-1.7.0  Ukrainian, with the same texts as the other languages.
-1.6.0  The later levels in every language, about 2,270 more texts: all
-       conversations, remarks, people and things in the Memorial Tower, the
-       Chasm, Belgrade and Karabash.
-1.5.0  About 1,170 more texts in every language: all conversations and remarks
-       in Marie's flat and the first level, the descriptions of all guns,
-       ammunition and implants, the names of the things you can use or move,
-       and more prompts and menus. The inventory also finds names that end
-       in a sign, like "Juice?".
-1.4.0  Russian and Japanese in full. Prompts, dialogues and notes use a
-       Japanese font for Japanese (before, the engine took a Chinese one),
-       and the lines of such notes no longer touch. The diary's list no
-       longer shows the same start for two entries that differ.
-1.3.0  Polish and Brazilian Portuguese. Every language is listed under its own
-       name, in its own letters. Notes show all accents and Polish letters.
-       What people are doing (patrolling, searching ...) and a few buttons
-       (unequip, sell, heal) are translated now as well.
-1.2.0  The language is chosen with a flag on the main menu instead of in the
-       Mod Configurator. Every language can bring its own flag.
-1.1.0  Menus can show Russian, Japanese and letters with accents. Short
-       samples in Russian and Japanese.
-1.0.0  First release.
+1.0.0  First release: German, Polish, Ukrainian, Brazilian Portuguese,
+       Russian and Japanese.
