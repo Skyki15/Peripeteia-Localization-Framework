@@ -23,6 +23,7 @@
     <!-- All generated game/Unity wrappers (Assembly-CSharp, UnityEngine.*, Il2CppSystem, ...) -->
     <Reference Include="$(BepInExDir)\interop\*.dll" Private="false" />
     <LanguageFile Include="Languages\**\*.txt;Languages\**\flag.png" />
+    <EmbeddedResource Include="FontBundle.bin" LogicalName="FontBundle.bin" />
     <SpareFontFile Include="Fonts\*.*" />
   </ItemGroup>
 

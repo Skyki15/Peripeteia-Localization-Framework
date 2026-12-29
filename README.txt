@@ -1,4 +1,4 @@
-LOCALIZATION FRAMEWORK 1.1.0
+LOCALIZATION FRAMEWORK 1.1.2
 
 Shows the texts of Peripeteia in another language. A language is a folder
 with text files, so anyone can translate without programming.
@@ -29,9 +29,31 @@ The flag on the main menu shows the language in use. Click it to see the
 flags of the others, then click one of those. The game switches at once and
 remembers it.
 
-There is only one other setting, for translators: ListNewTexts collects the
-texts that have no translation yet (it is on). It is in
+There are two other settings in
 BepInEx\config\community.peripeteia.localizationframework.cfg
+
+NotesFont: the font for notes in letters the game's typewriter font doesn't
+have, like Russian or Ukrainian ones (see below). It is in the Mod
+Configurator too.
+ListNewTexts: for translators, collects the texts that have no translation
+yet (it is on).
+
+
+CHANGING THE FONTS
+
+Notes: put a font file (.ttf or .otf) into
+BepInEx\plugins\LocalizationFramework\Fonts and set NotesFont to its name,
+for example Kurland-Regular. The next note you open has it. You don't have to
+install the font or restart the game. The name of a font that is installed in
+Windows works too, for example Consolas.
+The font needs the letters of your language: what it lacks comes from Courier
+New.
+If you have put another font into the game's own files (with UABE, for
+example), set NotesFont to Game, and the mod leaves it alone.
+
+Menus: to change the letters the mod adds, put your own .ttf into
+BepInEx\plugins\LocalizationFramework\Fonts in place of
+MPLUS1p-Medium.ttf, under the same name.
 
 
 HOW TO TRANSLATE
@@ -64,7 +86,10 @@ HOW TO TRANSLATE
 7. Play with ListNewTexts on. Everything the game shows without a
    translation is added to "_new texts.txt" in your folder. Write the
    translation behind the = and it is used from the next start on.
-8. To share your translation, give others your folder. They put it into
+8. If your language needs a certain font for its notes: put the font file into
+   your folder too, and a text file named font.txt with only the name of the
+   font in it. Players who choose their own with NotesFont still get that.
+9. To share your translation, give others your folder. They put it into
    their Languages folder.
 
 To see your changes without a restart, switch the language to English and
@@ -80,14 +105,13 @@ the mod takes that from your translation of the whole entry.
 
 GOOD TO KNOW
 
-- A Mod Configurator older than 1.1.1 still lists this mod, but without any
-  settings: they moved to the flag.
 - Voices, pictures and the babble of the man on the screens stay as they are.
 - The fonts of the menus only have English letters. The mod adds the others:
   accents, Polish, Russian, Ukrainian, Greek, Japanese, Chinese, Korean. They
   look a little plainer than the game's own.
 - The game's typewriter font lacks many letters too. Notes that need them are
-  shown in Courier New, the typewriter font of Windows.
+  shown in Courier New, the typewriter font of Windows, or in the one that
+  the language or you choose (see CHANGING THE FONTS).
 - In prompts, dialogues and notes the Japanese signs come from Windows, from
   the font Yu Gothic UI. The Chinese ones come from Microsoft YaHei and the
   Korean ones from Malgun Gothic everywhere. Both fonts are part of Windows 10
@@ -108,6 +132,13 @@ folder).
 
 
 CHANGELOG
+
+1.1.2  Notes can use any font file from the Fonts folder, without installing
+       it. A language can bring its own font for them.
+
+1.1.1  New setting NotesFont: choose the font for Russian, Ukrainian and
+       other notes the typewriter font lacks letters for, or keep a font you
+       have put into the game's files yourself.
 
 1.1.0  French, Italian, Spanish and Simplified Chinese.
 

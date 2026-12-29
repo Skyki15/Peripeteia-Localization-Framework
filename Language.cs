@@ -9,7 +9,7 @@ namespace LocalizationFramework;
 internal static class Language
 {
     public const string English = "English";
-    private const string NewTexts = "_new texts.txt", NameFile = "name.txt";
+    private const string NewTexts = "_new texts.txt", NameFile = "name.txt", FontFileName = "font.txt";
     private const int MostNewTexts = 3000;
 
     public static readonly string Root = Path.Combine(Path.GetDirectoryName(typeof(Language).Assembly.Location) ?? ".", "Languages");
@@ -22,7 +22,12 @@ internal static class Language
     /// <summary>Null while the game stays English.</summary>
     public static Words Words { get; private set; }
 
-    private static string _folder;
+    /// <summary>The folder of the language in use. Null while the game stays English.</summary>
+    public static string Folder { get; private set; }
+
+    /// <summary>The font the language wants for its notes: the first line of the "font.txt" in its folder. Null if it has none.</summary>
+    public static string NotesFont { get; private set; }
+
     private static readonly HashSet<string> Listed = new(StringComparer.OrdinalIgnoreCase);
     private static readonly List<string> Fresh = new();
     private static long _nextSave;
@@ -31,14 +36,15 @@ internal static class Language
     public static string NameOf(string language)
     {
         if (Names.TryGetValue(language, out var name)) return name;
-        try
-        {
-            var file = Path.Combine(Root, language, NameFile);
-            if (File.Exists(file)) name = File.ReadLines(file).Select(l => l.Trim()).FirstOrDefault(l => l.Length > 0);
-        }
-        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { } // then the folder's name does
-        if (string.IsNullOrEmpty(name)) name = language;
+        name = FirstLine(Path.Combine(Root, language, NameFile)) ?? language;
         return Names[language] = name.Length > 30 ? name[..30] : name;
+    }
+
+    /// <summary>The first line of a file that isn't empty. Null if there is none.</summary>
+    private static string FirstLine(string file)
+    {
+        try { return File.Exists(file) ? File.ReadLines(file).Select(l => l.Trim()).FirstOrDefault(l => l.Length > 0) : null; }
+        catch (Exception e) when (e is IOException or UnauthorizedAccessException) { return null; }
     }
 
     /// <summary>English, and every folder in "Languages" (the folder "English" only holds the flag), in the order of their own names.</summary>
@@ -52,6 +58,7 @@ internal static class Language
     {
         SaveNewTexts();
         Words = null;
+        Folder = NotesFont = null;
         Listed.Clear();
         if (name.Equals(English, StringComparison.OrdinalIgnoreCase))
         {
@@ -60,8 +67,9 @@ internal static class Language
         }
         try
         {
-            _folder = Path.Combine(Root, name);
-            var files = Directory.GetFiles(_folder, "*.txt").Where(f => !Path.GetFileName(f).Equals(NameFile, StringComparison.OrdinalIgnoreCase))
+            Folder = Path.Combine(Root, name);
+            NotesFont = FirstLine(Path.Combine(Folder, FontFileName));
+            var files = Directory.GetFiles(Folder, "*.txt").Where(f => Path.GetFileName(f).ToLowerInvariant() is not (NameFile or FontFileName))
                 .OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray();
             var words = new Words { Missing = AddNewText };
             foreach (var file in files) words.Read(Path.GetFileName(file), File.ReadAllLines(file));
@@ -94,10 +102,10 @@ internal static class Language
 
     private static void SaveNewTexts()
     {
-        if (Fresh.Count == 0 || _folder == null) return;
+        if (Fresh.Count == 0 || Folder == null) return;
         try
         {
-            var file = Path.Combine(_folder, NewTexts);
+            var file = Path.Combine(Folder, NewTexts);
             if (!File.Exists(file))
                 Fresh.InsertRange(0, new[]
                 {
