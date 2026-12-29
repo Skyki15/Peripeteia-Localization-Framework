@@ -1,4 +1,4 @@
-LOCALIZATION FRAMEWORK 1.1.2
+LOCALIZATION FRAMEWORK 1.2.0
 
 Shows the texts of Peripeteia in another language. A language is a folder
 with text files, so anyone can translate without programming.
@@ -7,8 +7,8 @@ It comes with German, French, Italian, Spanish, Polish, Ukrainian, Brazilian
 Portuguese, Russian, Japanese, Simplified Chinese and Korean: menus, options,
 keys, prompts, save messages, all guns, ammunition and implants with their
 descriptions, all diary entries, all notes and computers (but three that
-quote real books), and the conversations, remarks, people and things of all
-levels.
+quote real books), and the conversations, remarks, people, things, signs and
+screens of all levels.
 
 No native speaker has checked the French, Italian, Spanish, Polish,
 Ukrainian, Portuguese, Russian, Japanese, Chinese and Korean texts yet. If
@@ -89,7 +89,11 @@ HOW TO TRANSLATE
 8. If your language needs a certain font for its notes: put the font file into
    your folder too, and a text file named font.txt with only the name of the
    font in it. Players who choose their own with NotesFont still get that.
-9. To share your translation, give others your folder. They put it into
+9. The signs and screens in the levels have a file of their own, signs.txt.
+   Keep those texts short: a screen has room for 8 lines of about 15 letters,
+   or of 10 Japanese, Chinese or Korean signs. The first lines of the German
+   one say more.
+10. To share your translation, give others your folder. They put it into
    their Languages folder.
 
 To see your changes without a restart, switch the language to English and
@@ -105,18 +109,19 @@ the mod takes that from your translation of the whole entry.
 
 GOOD TO KNOW
 
-- Voices, pictures and the babble of the man on the screens stay as they are.
+- Voices, pictures and the babble of the man on TV stay as they are.
 - The fonts of the menus only have English letters. The mod adds the others:
   accents, Polish, Russian, Ukrainian, Greek, Japanese, Chinese, Korean. They
   look a little plainer than the game's own.
 - The game's typewriter font lacks many letters too. Notes that need them are
   shown in Courier New, the typewriter font of Windows, or in the one that
   the language or you choose (see CHANGING THE FONTS).
-- In prompts, dialogues and notes the Japanese signs come from Windows, from
-  the font Yu Gothic UI. The Chinese ones come from Microsoft YaHei and the
-  Korean ones from Malgun Gothic everywhere. Both fonts are part of Windows 10
-  and 11. If the signs are missing in the menus (Linux), put a font file that
-  has them (.ttf or .ttc) into the Fonts folder of this mod.
+- In prompts, dialogues, notes and on the screens in the levels the Japanese
+  signs come from Windows, from the font Yu Gothic UI. The Chinese ones come
+  from Microsoft YaHei and the Korean ones from Malgun Gothic everywhere.
+  Both fonts are part of Windows 10 and 11. If the signs are missing in the
+  menus (Linux), put a font file that has them (.ttf or .ttc) into the Fonts
+  folder of this mod.
 - The language files hold story texts of the whole game: reading them spoils
   it.
 - Nothing in the game's own files or in your saves is changed. To remove
@@ -132,6 +137,16 @@ folder).
 
 
 CHANGELOG
+
+1.2.0  The signs and screens in the levels are translated too, like those at
+       the station and in the waterworks of the Outskirts. Translators find
+       them in signs.txt. Names that were still English are translated as
+       well: the club guards, dumpsters, pieces of broken crates and more.
+
+1.1.3  Some people still spoke English, like the civilians in the Outskirts.
+       Also translated: locked doors, the attempts left in the hacking game,
+       the message about a full inventory. The arena menu in Ratical no
+       longer cuts off its numbers.
 
 1.1.2  Notes can use any font file from the Fonts folder, without installing
        it. A language can bring its own font for them.

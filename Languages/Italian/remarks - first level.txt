@@ -26,6 +26,8 @@ I need some fuckin' coke. = Mi serve un po' di coca, cazzo.
 Never seen you before, you one of us? = Mai vista prima, sei una di noi?
 I wouldn't go in. Boss is... I can't say anymore. = Io non entrerei. Il capo è... non posso dire altro.
 I'm telling you, leave. = Dammi retta, vattene.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Una lampadina? Eh? Nel seminterrato, la sala del proiettore, o quel che è: un macchinone dall'aria cattiva.
+City's going to shit and cuckolds like Filemon are making it worse. = La città sta andando a puttane, e i cornuti come Filemon peggiorano le cose.
 
 # Polish soldiers
 Mm? Anything wrong? = Mmm? Qualcosa non va?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Tu non sei di queste parti, vero?
 If you've got a crime to report talk to the lady at the back. = Se devi denunciare un reato, parla con la signora là in fondo.
 I've been standing here all day, but it beats being on patrol in the chasm district. = È tutto il giorno che sto qui in piedi, ma è sempre meglio che stare di pattuglia nel distretto dell'Abisso.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Ho sentito che lì i rossi hanno trascinato la torretta di un T72 su un tetto e si sono messi a sparare alla stazione.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Occhio dalle parti del planetario, signorina, non l'abbiamo ancora ripulito. Lì comandano gli alternativi.
 Move along, I'm not on break. = Circolare, non sono in pausa.
 What do you want? You some kind of beggar? = Che vuoi? Sei una specie di mendicante?
 Stop talking to me, I'm busy. = Smettila di parlarmi, ho da fare.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Benvenuta, ti invito umilmente a giocare coi ratti.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Adorabili, vero? Secondo te le uova di rana potrebbero schiudersi nei tuoi polmoni?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, questo posto? Solo un piccolo, delizioso atrio. Ci veniamo soltanto nelle occasioni speciali, è un po' troppo americano per i miei gusti.
+Hostilities are postponed until we discover who can SHRED the most. = Le ostilità sono rimandate finché non scopriamo chi SPACCA di più.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Parlami più volte, chiedimelo ancora, e ti dirò il segreto.

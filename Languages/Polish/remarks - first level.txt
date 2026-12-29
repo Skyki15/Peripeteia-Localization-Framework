@@ -26,6 +26,8 @@ I need some fuckin' coke. = Kurwa, potrzebuję koksu.
 Never seen you before, you one of us? = Pierwszy raz cię widzę, jesteś jedną z nas?
 I wouldn't go in. Boss is... I can't say anymore. = Lepiej tam nie wchodź. Szef jest... Nie mogę powiedzieć nic więcej.
 I'm telling you, leave. = Mówię ci, idź stąd.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Jakaś żarówka? Hę? W piwnicy, w sali z projektorem czy jak jej tam, taka wielka, groźnie wyglądająca maszyna.
+City's going to shit and cuckolds like Filemon are making it worse. = Miasto schodzi na psy, a takie rogacze jak Filemon tylko pogarszają sprawę.
 
 # Polish soldiers
 Mm? Anything wrong? = Mm? Coś nie tak?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Nie jesteś stąd, co?
 If you've got a crime to report talk to the lady at the back. = Jeśli chcesz zgłosić przestępstwo, pogadaj z panią na tyłach.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Stoję tu cały dzień, ale to i tak lepsze niż patrolowanie Rozpadliny.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Słyszałem, że komuchy wciągnęły na dach wieżę od T-72 i zaczęły ostrzeliwać tamtejszą stację kolejową.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Uważaj koło planetarium, panienko, jeszcze go nie oczyściliśmy. Rządzą tam subkulturowcy.
 Move along, I'm not on break. = Przechodź dalej, nie mam przerwy.
 What do you want? You some kind of beggar? = Czego chcesz? Żebraczka jakaś czy co?
 Stop talking to me, I'm busy. = Przestań do mnie mówić, jestem zajęty.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Witaj, pokornie zapraszam cię do zabawy ze szczurami.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Urocze, prawda? Jak myślisz, czy żabi skrzek mógłby się wykluć w twoich płucach?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Och, to miejsce? Ot, takie małe, śliczne atrium. Bywamy tu tylko na specjalne okazje, jak dla mnie jest trochę zbyt amerykańskie.
+Hostilities are postponed until we discover who can SHRED the most. = Działania wojenne są zawieszone, dopóki się nie okaże, kto najbardziej WYMIATA.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Mów do mnie raz po raz, pytaj znowu, a zdradzę ci tajemnicę.

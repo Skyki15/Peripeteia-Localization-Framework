@@ -26,6 +26,8 @@ I need some fuckin' coke. = Ich brauch verdammt noch mal Koks.
 Never seen you before, you one of us? = Dich hab ich hier noch nie gesehen, gehörst du zu uns?
 I wouldn't go in. Boss is... I can't say anymore. = Ich würde da nicht reingehen. Der Boss ist... mehr darf ich nicht sagen.
 I'm telling you, leave. = Ich sag's dir, hau ab.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Irgendeine Glühbirne? Hä? Im Keller, Projektorraum, was weiß ich, große, fies aussehende Maschine.
+City's going to shit and cuckolds like Filemon are making it worse. = Die Stadt geht vor die Hunde, und Schlappschwänze wie Filemon machen es noch schlimmer.
 
 # Polish soldiers
 Mm? Anything wrong? = Mm? Stimmt was nicht?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Du bist nicht von hier, oder?
 If you've got a crime to report talk to the lady at the back. = Wenn du ein Verbrechen melden willst, sprich mit der Dame da hinten.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Ich steh hier schon den ganzen Tag, aber besser als Streife im Viertel an der Schlucht.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Die Kommis sollen dort den Turm eines T72 auf ein Dach geschleppt und den Bahnhof beschossen haben.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Vorsicht beim Planetarium, Lady, das haben wir noch nicht geräumt. Dort haben die Subkulturler das Sagen.
 Move along, I'm not on break. = Weitergehen, ich habe keine Pause.
 What do you want? You some kind of beggar? = Was willst du? Bist du eine Bettlerin oder was?
 Stop talking to me, I'm busy. = Hör auf, mich anzuquatschen, ich bin beschäftigt.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Willkommen, ich lade dich in aller Demut ein, mit Ratten zu spielen.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Bezaubernd, nicht wahr? Meinst du, Froschlaich könnte in deiner Lunge schlüpfen?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, das hier? Nur ein reizendes kleines Atrium. Wir kommen nur zu besonderen Anlässen her, mir ist es ein bisschen zu amerikanisch.
+Hostilities are postponed until we discover who can SHRED the most. = Die Feindseligkeiten sind aufgeschoben, bis wir herausgefunden haben, wer am heftigsten SHREDDET.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Sprich mich immer wieder an, frag noch einmal, und ich verrate dir das Geheimnis.

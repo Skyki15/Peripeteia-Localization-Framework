@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = Torre Memorial: um dis
 The Chasm: A battleground between towers long gone. = O Abismo: um campo de batalha entre torres há muito desaparecidas.
 Reclamation: (No Data, Error, error). = Recuperação: (Sem dados, Erro, erro).
 Outskirts: Trains on the periphery. = Periferia: trens nos confins da cidade.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Inventário cheio demais para viajar. Guarde itens no seu depósito no porão ou largue alguns.
 
 # Screens and signs in the levels
 BLOW IT UP = EXPLODIR
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = ADMIN DA TORRE MEMORIAL
 CT Network: Ver 91 = Rede CT: Ver. 91
 WELCOME = BOAS-VINDAS
 UNLOCK\nPEDWAY = LIBERAR\nPASSARELA
-ONLINE = ONLINE
-DRAINING = DRENANDO
-PROCEED = PROSSIGA
+ATTEMPTS\nREMAINING: = TENTATIVAS\n     RESTANTES:
 
 # Arena and testing ground
 Kills = Abates
 Time Remaining = Tempo restante
+Time: = Tempo:
 Round = Rodada
-Toggle Menu = Abrir/fechar menu
+Toggle Menu = Mostrar menu
 Arena Mode Toggle = Modo arena
 Neutral NPC Toggle = NPCs neutros
 Skateboards: ON = Skates: SIM
 Skateboards: OFF = Skates: NÃO
-Entity scale: {n} = Escala dos NPCs: {n}
-Entity scale = Escala dos NPCs
-Entity Sim-Speed: {n} = Velocidade dos NPCs: {n}
-Entity Sim-Speed = Velocidade dos NPCs
-Entity Lifetime: {n} = Duração dos corpos: {n}
+Entity scale: {n} = Escala NPC: {n}
+Entity scale = Escala NPC
+Entity Sim-Speed: {n} = Velocidade NPC: {n}
+Entity Sim-Speed = Velocidade NPC
+Entity Lifetime: {n} = Corpos duram: {n}
+Spawnlife: = Corpos duram:
+Rats: {n} = Ratos: {n}
+Rats: = Ratos:
+Roaches: {n} = Baratas: {n}
+Roaches: = Baratas:
 
 # Crosshair: the names of the presets
 Default = Padrão

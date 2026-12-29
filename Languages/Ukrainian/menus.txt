@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = Вежа Пам'яті
 The Chasm: A battleground between towers long gone. = Прірва: поле битви між вежами, яких давно немає.
 Reclamation: (No Data, Error, error). = Рекультивація: (Немає даних, Помилка, помилка).
 Outskirts: Trains on the periphery. = Околиці: поїзди на периферії.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Інвентар надто повний для подорожі. Сховайте щось у схованці в підвалі або викиньте.
 
 # Screens and signs in the levels
 BLOW IT UP = ПІДІРВАТИ
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = АДМІНІСТРАЦІЯ ВЕЖІ ПАМ'ЯТІ
 CT Network: Ver 91 = Мережа CT: вер. 91
 WELCOME = ВІТАЄМО
 UNLOCK\nPEDWAY = ВІДКРИТИ\nПЕРЕХІД
-ONLINE = ПРАЦЮЄ
-DRAINING = ЗЛИВ ВОДИ
-PROCEED = ПРОХОДЬТЕ
+ATTEMPTS\nREMAINING: = ЗАЛИШИЛОСЯ\n     СПРОБ:
 
 # Arena and testing ground
 Kills = Убито
 Time Remaining = Залишилося часу
+Time: = Час:
 Round = Раунд
-Toggle Menu = Показати/сховати меню
+Toggle Menu = Показати меню
 Arena Mode Toggle = Режим арени
 Neutral NPC Toggle = Нейтральні NPC
 Skateboards: ON = Скейтборди: УВІМК.
 Skateboards: OFF = Скейтборди: ВИМК.
-Entity scale: {n} = Розмір персонажів: {n}
-Entity scale = Розмір персонажів
-Entity Sim-Speed: {n} = Швидкість персонажів: {n}
-Entity Sim-Speed = Швидкість персонажів
-Entity Lifetime: {n} = Тіла зникають через: {n}
+Entity scale: {n} = Розмір NPC: {n}
+Entity scale = Розмір NPC
+Entity Sim-Speed: {n} = Швидкість NPC: {n}
+Entity Sim-Speed = Швидкість NPC
+Entity Lifetime: {n} = Тіла зникають: {n}
+Spawnlife: = Тіла зникають:
+Rats: {n} = Щури: {n}
+Rats: = Щури:
+Roaches: {n} = Таргани: {n}
+Roaches: = Таргани:
 
 # Crosshair: the names of the presets
 Default = Стандартний

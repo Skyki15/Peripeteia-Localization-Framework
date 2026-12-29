@@ -26,6 +26,8 @@ I need some fuckin' coke. = Мені треба, бляха, коксу.
 Never seen you before, you one of us? = Уперше тебе бачу, ти з наших?
 I wouldn't go in. Boss is... I can't say anymore. = Краще туди не заходь. Бос... більше нічого не скажу.
 I'm telling you, leave. = Кажу тобі, іди звідси.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Якась лампочка? Га? У підвалі, в проєкторній чи як її там, така здоровенна машина лихого вигляду.
+City's going to shit and cuckolds like Filemon are making it worse. = Місто котиться в сраку, а рогоносці на кшталт Філемона роблять тільки гірше.
 
 # Polish soldiers
 Mm? Anything wrong? = Мм? Щось не так?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Ти ж не тутешня, правд�
 If you've got a crime to report talk to the lady at the back. = Якщо хочеш заявити про злочин, звернися до пані в глибині зали.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Стою тут цілий день, але це краще, ніж патрулювати район Прірви.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Чув, комуняки витягли на дах башту від Т-72 і почали гатити з неї по тамтешній станції.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Обережніше біля планетарію, пані, ми його ще не зачистили. Там усім заправляють субкультурники.
 Move along, I'm not on break. = Проходь, у мене не перерва.
 What do you want? You some kind of beggar? = Чого тобі? Ти що, жебрачка?
 Stop talking to me, I'm busy. = Годі до мене говорити, я зайнятий.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Вітаю, покірно запрошую тебе погратися зі щурами.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Чарівні, правда? Як гадаєш, із жаб'ячої ікри в тебе в легенях міг би хтось вилупитися?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = О, це місце? Просто милий маленький атріум. Ми буваємо тут лише з особливих нагод, як на мене, тут трохи забагато Америки.
+Hostilities are postponed until we discover who can SHRED the most. = Бойові дії відкладено, доки не з'ясуємо, хто найкрутіше КАТАЄ.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Говори зі мною знову й знову, спитай іще раз, і я відкрию тобі таємницю.

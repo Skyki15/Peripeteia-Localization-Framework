@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = La Tour du Souvenir :
 The Chasm: A battleground between towers long gone. = Le Gouffre : un champ de bataille entre des tours disparues depuis longtemps.
 Reclamation: (No Data, Error, error). = Récupération : (Aucune donnée, Erreur, erreur).
 Outskirts: Trains on the periphery. = Les Faubourgs : des trains en périphérie.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Inventaire trop plein pour voyager. Rangez des objets dans votre réserve au sous-sol ou jetez-en.
 
 # Screens and signs in the levels
 BLOW IT UP = FAIRE SAUTER
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = ADMIN TOUR DU SOUVENIR
 CT Network: Ver 91 = Réseau CT : ver. 91
 WELCOME = BIENVENUE
 UNLOCK\nPEDWAY = OUVRIR LA\nPASSERELLE
-ONLINE = EN LIGNE
-DRAINING = VIDANGE
-PROCEED = AVANCEZ
+ATTEMPTS\nREMAINING: = ESSAIS\n     RESTANTS :
 
 # Arena and testing ground
 Kills = Tués
 Time Remaining = Temps restant
+Time: = Temps :
 Round = Manche
-Toggle Menu = Afficher/masquer le menu
+Toggle Menu = Afficher le menu
 Arena Mode Toggle = Mode arène
 Neutral NPC Toggle = PNJ neutres
-Skateboards: ON = Skateboards : activés
-Skateboards: OFF = Skateboards : désactivés
-Entity scale: {n} = Taille des personnages : {n}
-Entity scale = Taille des personnages
-Entity Sim-Speed: {n} = Vitesse des personnages : {n}
-Entity Sim-Speed = Vitesse des personnages
-Entity Lifetime: {n} = Persistance des corps : {n}
+Skateboards: ON = Skateboards : OUI
+Skateboards: OFF = Skateboards : NON
+Entity scale: {n} = Taille PNJ : {n}
+Entity scale = Taille PNJ
+Entity Sim-Speed: {n} = Vitesse PNJ : {n}
+Entity Sim-Speed = Vitesse PNJ
+Entity Lifetime: {n} = Durée corps : {n}
+Spawnlife: = Durée corps :
+Rats: {n} = Rats : {n}
+Rats: = Rats :
+Roaches: {n} = Cafards : {n}
+Roaches: = Cafards :
 
 # Crosshair: the names of the presets
 Default = Par défaut

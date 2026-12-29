@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = 記念塔：謎と腐�
 The Chasm: A battleground between towers long gone. = 大亀裂：とうに滅びた塔に挟まれた戦場。
 Reclamation: (No Data, Error, error). = リクラメーション：（データなし、エラー、エラー）。
 Outskirts: Trains on the periphery. = 郊外：街はずれを走る列車。
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = インベントリがいっぱいで移動できません。地下の隠し場所にアイテムを預けるか、いくつか捨ててください。
 
 # Screens and signs in the levels
 BLOW IT UP = 爆破する
@@ -280,13 +281,12 @@ MEMORIAL TOWER ADMIN = 記念塔管理局
 CT Network: Ver 91 = CTネットワーク：Ver 91
 WELCOME = ようこそ
 UNLOCK\nPEDWAY = 空中通路\nロック解除
-ONLINE = オンライン
-DRAINING = 排水中
-PROCEED = 進む
+ATTEMPTS\nREMAINING: = 残り試行\n     回数：
 
 # Arena and testing ground
 Kills = キル数
 Time Remaining = 残り時間
+Time: = 時間：
 Round = ラウンド
 Toggle Menu = メニュー切替
 Arena Mode Toggle = アリーナモード切替
@@ -298,6 +298,11 @@ Entity scale = キャラの大きさ
 Entity Sim-Speed: {n} = キャラの速さ：{n}
 Entity Sim-Speed = キャラの速さ
 Entity Lifetime: {n} = 死体が残る時間：{n}
+Spawnlife: = 死体が残る時間：
+Rats: {n} = ネズミ：{n}
+Rats: = ネズミ：
+Roaches: {n} = ゴキブリ：{n}
+Roaches: = ゴキブリ：
 
 # Crosshair: the names of the presets
 Default = デフォルト

@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = 纪念塔：充满谜�
 The Chasm: A battleground between towers long gone. = 裂谷：昔日高塔之间的战场。
 Reclamation: (No Data, Error, error). = 收复区：（无数据，错误，错误）。
 Outskirts: Trains on the periphery. = 城郊：边缘地带的列车。
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = 物品栏太满，无法出行。请把部分物品存进地下室的储藏处，或者丢掉一些。
 
 # Screens and signs in the levels
 BLOW IT UP = 引爆
@@ -280,13 +281,12 @@ MEMORIAL TOWER ADMIN = 纪念塔管理系统
 CT Network: Ver 91 = CT网络：版本91
 WELCOME = 欢迎
 UNLOCK\nPEDWAY = 解锁\n天桥
-ONLINE = 在线
-DRAINING = 正在排水
-PROCEED = 请通行
+ATTEMPTS\nREMAINING: = 剩余尝试\n     次数：
 
 # Arena and testing ground
 Kills = 击杀数
 Time Remaining = 剩余时间
+Time: = 时间：
 Round = 轮次
 Toggle Menu = 开关菜单
 Arena Mode Toggle = 竞技场模式开关
@@ -298,6 +298,11 @@ Entity scale = 人物大小
 Entity Sim-Speed: {n} = 人物模拟速度：{n}
 Entity Sim-Speed = 人物模拟速度
 Entity Lifetime: {n} = 尸体留存时间：{n}
+Spawnlife: = 尸体留存时间：
+Rats: {n} = 老鼠：{n}
+Rats: = 老鼠：
+Roaches: {n} = 蟑螂：{n}
+Roaches: = 蟑螂：
 
 # Crosshair: the names of the presets
 Default = 默认

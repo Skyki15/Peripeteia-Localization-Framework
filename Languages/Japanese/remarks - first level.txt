@@ -26,6 +26,8 @@ I need some fuckin' coke. = クソッ、コカインが要る。
 Never seen you before, you one of us? = 見ない顔だな。俺たちの仲間か？
 I wouldn't go in. Boss is... I can't say anymore. = 俺なら入らないね。ボスが……これ以上は言えない。
 I'm telling you, leave. = 言ってるだろ、帰れって。
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = 電球だって？はあ？地下の、投影室だか何だかだよ。でかくていかつい機械があるところ。
+City's going to shit and cuckolds like Filemon are making it worse. = 街はクソみたいになってくし、フィレモンみたいな寝取られ野郎どもが、それに拍車をかけてやがる。
 
 # Polish soldiers
 Mm? Anything wrong? = ん？何かあったか？
@@ -42,6 +44,7 @@ You're not from around here, are you? = このへんの人間じゃないな？
 If you've got a crime to report talk to the lady at the back. = 犯罪を通報するなら、奥の女性に話してくれ。
 I've been standing here all day, but it beats being on patrol in the chasm district. = 一日中ここに立ちっぱなしだが、大亀裂地区の巡回よりはましだ。
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = あそこじゃ、アカどもがT72の砲塔を屋根に引っ張り上げて、駅を砲撃し始めたって話だ。
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = プラネタリウムのあたりには気をつけな、お嬢さん。まだ掃討が済んでないんだ。あそこを仕切ってるのはサブカル連中だ。
 Move along, I'm not on break. = 立ち止まるな。休憩中じゃないんだ。
 What do you want? You some kind of beggar? = 何の用だ？物乞いか何かか？
 Stop talking to me, I'm busy. = 話しかけるな、忙しいんだ。
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = ようこそ。謹んで、ネズミたちとのお遊びにご招待するわ。
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = 愛らしいでしょう？カエルの卵は、肺の中でも孵ると思う？
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = ああ、ここ？ただの小さな素敵なアトリウムよ。特別なときにしか来ないの。私にはちょっとアメリカ的すぎて。
+Hostilities are postponed until we discover who can SHRED the most. = 誰が一番激しく「シュレッド」できるか分かるまで、戦闘は延期だ。
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = 何度も話しかけてくれ。もう一度聞いてくれ。そうすれば秘密を教えよう。

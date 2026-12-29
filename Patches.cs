@@ -15,7 +15,8 @@ namespace LocalizationFramework;
 /// The game keeps its English texts all the time. Only while a text is being drawn (or measured) it is swapped for the
 /// translation, and right afterwards the English one is back. So the game's own code, which reads some of its texts back, and
 /// other mods, which look for English names, never notice.
-/// The one exception is the dialogue box: it types a line letter by letter, so it gets the translated line from the start.
+/// There are two exceptions: the dialogue box types a line letter by letter, so it gets the translated line from the start, and the
+/// signs in the levels keep their translation (see Signs).
 /// </summary>
 internal static class Patches
 {
@@ -53,7 +54,9 @@ internal static class Patches
         bool entry = TryPatch(AccessTools.Method(typeof(InputField), nameof(InputField.UpdateLabel)), Method(nameof(EntryPre)), null);
         bool flag = TryPatch(AccessTools.Method(typeof(MainMenu), nameof(MainMenu.Update)), null, Method(nameof(MenuPost)));
         bool notes = TryPatch(AccessTools.Method(typeof(newspaper), nameof(newspaper.readobject)), null, Method(nameof(NotePost)));
-        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry} flag={flag} notes={notes}");
+        bool signs = TryPatch(AccessTools.PropertySetter(typeof(TextMesh), nameof(TextMesh.text)), Method(nameof(SignPre)), null);
+        bool level = TryPatch(AccessTools.Method(typeof(SceneManager), nameof(SceneManager.Internal_SceneLoaded)), null, Method(nameof(LevelPost)));
+        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry} flag={flag} notes={notes} signs={signs} level={level}");
     }
 
     /// <summary>This text part is never translated.</summary>
@@ -224,6 +227,16 @@ internal static class Patches
     private static void ChatterPre() => _chatter = true;
     private static void ChatterPost() => _chatter = false;
 
+    // ------------------------------------------------------------------ signs in the levels
+
+    private static void SignPre(TextMesh __instance, ref string __0)
+    {
+        try { __0 = Signs.Write(__instance, __0); }
+        catch (Exception e) { Util.Warn("sign", e); }
+    }
+
+    private static void LevelPost() => Signs.Look(false);
+
     // ------------------------------------------------------------------ what the player types
 
     private static void EntryPre(InputField __instance)
@@ -252,6 +265,7 @@ internal static class Patches
             }
         }
         catch (Exception e) { Util.Warn("redraw", e); }
+        Signs.Look(true);
     }
 }
 
@@ -282,6 +296,7 @@ internal static class Shown
         {
             _scene = scene;
             Letters.Reset(); // another level may have loaded the fonts again
+            Signs.Look(false); // most have been done when it was loaded
         }
         Language.Tick();
         if (now >= _nextReport) Report(now);

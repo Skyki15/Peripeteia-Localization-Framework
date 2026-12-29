@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = La Torre del Memoriale
 The Chasm: A battleground between towers long gone. = L'Abisso: un campo di battaglia tra torri scomparse da tempo.
 Reclamation: (No Data, Error, error). = Recupero: (Nessun dato, Errore, errore).
 Outskirts: Trains on the periphery. = Periferia: treni ai margini della città.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Inventario troppo pieno per viaggiare. Riponi degli oggetti nel tuo deposito in cantina o lasciane qualcuno.
 
 # Screens and signs in the levels
 BLOW IT UP = FAI ESPLODERE
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = ADMIN TORRE DEL MEMORIALE
 CT Network: Ver 91 = Rete CT: ver. 91
 WELCOME = BENVENUTI
 UNLOCK\nPEDWAY = SBLOCCA\nPASSERELLA
-ONLINE = ONLINE
-DRAINING = SVUOTAMENTO
-PROCEED = PROCEDERE
+ATTEMPTS\nREMAINING: = TENTATIVI\n     RIMASTI:
 
 # Arena and testing ground
 Kills = Uccisioni
 Time Remaining = Tempo rimasto
+Time: = Tempo:
 Round = Round
 Toggle Menu = Apri/chiudi menu
 Arena Mode Toggle = Modalità arena
 Neutral NPC Toggle = PNG neutrali
 Skateboards: ON = Skateboard: SÌ
 Skateboards: OFF = Skateboard: NO
-Entity scale: {n} = Dimensioni dei personaggi: {n}
-Entity scale = Dimensioni dei personaggi
-Entity Sim-Speed: {n} = Velocità dei personaggi: {n}
-Entity Sim-Speed = Velocità dei personaggi
-Entity Lifetime: {n} = Permanenza dei corpi: {n}
+Entity scale: {n} = Dimensioni PNG: {n}
+Entity scale = Dimensioni PNG
+Entity Sim-Speed: {n} = Velocità PNG: {n}
+Entity Sim-Speed = Velocità PNG
+Entity Lifetime: {n} = Durata corpi: {n}
+Spawnlife: = Durata corpi:
+Rats: {n} = Ratti: {n}
+Rats: = Ratti:
+Roaches: {n} = Scarafaggi: {n}
+Roaches: = Scarafaggi:
 
 # Crosshair: the names of the presets
 Default = Predefinito

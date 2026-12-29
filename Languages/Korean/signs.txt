@@ -1,0 +1,34 @@
+# Korean: the signs and screens in the levels
+# These words are only for signs: there OPEN says how a door is, in the other files what to do with it.
+# \n ends a line. A screen has room for 8 lines of about 10 signs. TRAIN, BRIDGE VALVE, OFFLINE and ONLINE have to stay one line.
+# <size=19>text</size> makes letters smaller, 22 is the usual size.
+
+# The first level
+EXIT TO\nARCOLOGY\nMARKET\nCENTER = 출구:\n아콜로지\n쇼핑몰
+TRAM TO\nCRYONICS\nINSTITUTE\n<-------- = 냉동 연구소행\n트램\n<--------
+NOW SERVING: = 현재 번호:
+NOW SERVING:{number} = 현재 번호: {number}
+
+# Belgrade
+VALVE {number}: CLOSED = 밸브 {number}: 닫힘
+OPENING: {seconds} = 여는 중: {seconds}
+VALVE OPEN = 밸브 열림
+ACCESS TO\nBIO-PROCESSING\nAVAILABLE FROM\nFOREMAN'S OFFICE\nPC = 생체 처리 구역은\n작업반장 사무실\nPC에서\n열 수 있습니다
+
+# Karabash
+TRAIN LEAVES IN: = 열차 출발까지:
+OFFLINE = 오프라인
+ONLINE = 온라인
+HALL OF THE\nUNBORN MOON\nCLOSED:\nPLEASE OPEN\nFROM FIRST\nFLOOR\nTERMINAL. = 태어나지 않은\n달의 전당\n폐쇄됨:\n1층 단말기에서\n열어 주십시오.
+OPEN = 개방됨
+ELEVATOR\nLOCKED:\nLIBRARY\nACCESS\nBY REFERRAL\nONLY. = 승강기 잠김:\n도서관은\n추천을 받은\n분만 이용할 수\n있습니다.
+OFFICE OF\nCAPTAIN\nTOMASZ:\nNO ENTRY = 토마시 대위\n집무실:\n출입 금지
+PLEASE INSERT\nKEYCARD:\nHIGH LEVEL\nACCESS\nREQUIRED. = 카드키를\n넣어 주십시오:\n높은 등급의\n출입 권한이\n필요합니다.
+PROCEED = 통과하십시오
+BRIDGE VALVE {number}: = 교량 밸브 {number}:
+RESERVOIR\nLEVELS:\nNORMAL = 저수조\n수위:\n정상
+DRAINING = 배수 중
+POWER LOW\nPLEASE\nRESTORE\nPOWER\nOR\nINPUT\nADMIN\nMODE = 전력 부족:\n전력을 복구하거나\n관리자 모드로\n전환해 주십시오.
+POWER RESTORED = 전력 복구 완료
+WARNING:\nNETWORK ERROR,\nSECURITY IN BLITZ MODE.\nPLEASE DISABLE BEFORE\nMAINTENACE. = 경고:\n네트워크 오류,\n보안이 블리츠 모드입니다.\n정비 전에\n해제해 주십시오.
+PLEASE INPUT\nADMIN PASS\nTO SHUT OFF\nLIGHTING\nSYSTEM = 조명을 끄려면\n관리자 암호를\n입력해 주십시오

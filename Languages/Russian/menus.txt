@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = Башня Памят�
 The Chasm: A battleground between towers long gone. = Пропасть: поле боя среди башен, которых давно нет.
 Reclamation: (No Data, Error, error). = Рекультивация: (нет данных, ошибка, ошибка).
 Outskirts: Trains on the periphery. = Окраина: поезда на периферии.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Инвентарь слишком полон для поездки. Сложите что-нибудь в тайник в подвале или выбросьте.
 
 # Screens and signs in the levels
 BLOW IT UP = ВЗОРВАТЬ
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = УПРАВЛЕНИЕ БАШНЕЙ ПАМЯТИ
 CT Network: Ver 91 = Сеть CT: версия 91
 WELCOME = ДОБРО ПОЖАЛОВАТЬ
 UNLOCK\nPEDWAY = ОТКРЫТЬ\nПЕРЕХОД
-ONLINE = АКТИВНО
-DRAINING = СЛИВ ВОДЫ
-PROCEED = ПРОХОДИТЕ
+ATTEMPTS\nREMAINING: = ОСТАЛОСЬ\n     ПОПЫТОК:
 
 # Arena and testing ground
 Kills = Убито
 Time Remaining = Осталось времени
+Time: = Время:
 Round = Раунд
-Toggle Menu = Открыть/закрыть меню
+Toggle Menu = Показать меню
 Arena Mode Toggle = Режим арены
 Neutral NPC Toggle = Нейтральные NPC
 Skateboards: ON = Скейтборды: ВКЛ.
 Skateboards: OFF = Скейтборды: ВЫКЛ.
-Entity scale: {n} = Размер персонажей: {n}
-Entity scale = Размер персонажей
-Entity Sim-Speed: {n} = Скорость персонажей: {n}
-Entity Sim-Speed = Скорость персонажей
-Entity Lifetime: {n} = Время исчезновения тел: {n}
+Entity scale: {n} = Размер NPC: {n}
+Entity scale = Размер NPC
+Entity Sim-Speed: {n} = Скорость NPC: {n}
+Entity Sim-Speed = Скорость NPC
+Entity Lifetime: {n} = Тела исчезают: {n}
+Spawnlife: = Тела исчезают:
+Rats: {n} = Крысы: {n}
+Rats: = Крысы:
+Roaches: {n} = Тараканы: {n}
+Roaches: = Тараканы:
 
 # Crosshair: the names of the presets
 Default = По умолчанию

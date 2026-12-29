@@ -1,0 +1,34 @@
+# Russian: the signs and screens in the levels
+# These words are only for signs: there OPEN says how a door is, in the other files what to do with it.
+# \n ends a line. A screen has room for 8 lines of about 15 letters. TRAIN, BRIDGE VALVE, OFFLINE and ONLINE have to stay one line.
+# <size=19>text</size> makes letters smaller, 22 is the usual size.
+
+# The first level
+EXIT TO\nARCOLOGY\nMARKET\nCENTER = ВЫХОД В\nТОРГОВЫЙ\nЦЕНТР\nАРКОЛОГИИ
+TRAM TO\nCRYONICS\nINSTITUTE\n<-------- = ТРАМВАЙ\nДО КРИО-\nИНСТИТУТА\n<--------
+NOW SERVING: = СЕЙЧАС НОМЕР:
+NOW SERVING:{number} = СЕЙЧАС НОМЕР: {number}
+
+# Belgrade
+VALVE {number}: CLOSED = ВЕНТИЛЬ {number}:\nЗАКРЫТ
+OPENING: {seconds} = ОТКРЫВАЕТСЯ:\n{seconds}
+VALVE OPEN = ВЕНТИЛЬ\nОТКРЫТ
+ACCESS TO\nBIO-PROCESSING\nAVAILABLE FROM\nFOREMAN'S OFFICE\nPC = ДОСТУП К\nБИОПЕРЕРАБОТКЕ\nС КОМПЬЮТЕРА\nВ КАБИНЕТЕ\nБРИГАДИРА
+
+# Karabash
+TRAIN LEAVES IN: = ДО ОТПРАВЛЕНИЯ:
+OFFLINE = НЕ РАБОТАЕТ
+ONLINE = РАБОТАЕТ
+HALL OF THE\nUNBORN MOON\nCLOSED:\nPLEASE OPEN\nFROM FIRST\nFLOOR\nTERMINAL. = ЗАЛ\nНЕРОЖДЁННОЙ\nЛУНЫ\nЗАКРЫТ:\nОТКРОЙТЕ С\nТЕРМИНАЛА НА\n1-М ЭТАЖЕ.
+OPEN = ОТКРЫТО
+ELEVATOR\nLOCKED:\nLIBRARY\nACCESS\nBY REFERRAL\nONLY. = ЛИФТ\nЗАБЛОКИРОВАН:\nДОСТУП В\nБИБЛИОТЕКУ\nТОЛЬКО ПО\nНАПРАВЛЕНИЮ.
+OFFICE OF\nCAPTAIN\nTOMASZ:\nNO ENTRY = КАБИНЕТ\nКАПИТАНА\nТОМАША:\nВХОД\nЗАПРЕЩЁН
+PLEASE INSERT\nKEYCARD:\nHIGH LEVEL\nACCESS\nREQUIRED. = ВСТАВЬТЕ\nКЛЮЧ-КАРТУ:\nНУЖЕН ВЫСОКИЙ\nУРОВЕНЬ\nДОСТУПА.
+PROCEED = ПРОХОДИТЕ
+BRIDGE VALVE {number}: = <size=21>ВЕНТИЛЬ МОСТА {number}:</size>
+RESERVOIR\nLEVELS:\nNORMAL = <size=20>УРОВЕНЬ В\nРЕЗЕРВУАРЕ:\nНОРМА</size>
+DRAINING = СЛИВ ВОДЫ
+POWER LOW\nPLEASE\nRESTORE\nPOWER\nOR\nINPUT\nADMIN\nMODE = МАЛО ЭНЕРГИИ:\nВОССТАНОВИТЕ\nПИТАНИЕ ИЛИ\nВОЙДИТЕ В\nРЕЖИМ АДМИНА.
+POWER RESTORED = ПИТАНИЕ\nВОССТАНОВЛЕНО
+WARNING:\nNETWORK ERROR,\nSECURITY IN BLITZ MODE.\nPLEASE DISABLE BEFORE\nMAINTENACE. = ВНИМАНИЕ:\nОШИБКА СЕТИ,\nОХРАНА В РЕЖИМЕ\n«БЛИЦ». ОТКЛЮЧИТЕ ДО\nТЕХОБСЛУЖИВАНИЯ.
+PLEASE INPUT\nADMIN PASS\nTO SHUT OFF\nLIGHTING\nSYSTEM = ВВЕДИТЕ ПАРОЛЬ\nАДМИНА, ЧТОБЫ\nОТКЛЮЧИТЬ\nОСВЕЩЕНИЕ

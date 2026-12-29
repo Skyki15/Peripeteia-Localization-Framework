@@ -1,0 +1,34 @@
+# Ukrainian: the signs and screens in the levels
+# These words are only for signs: there OPEN says how a door is, in the other files what to do with it.
+# \n ends a line. A screen has room for 8 lines of about 15 letters. TRAIN, BRIDGE VALVE, OFFLINE and ONLINE have to stay one line.
+# <size=19>text</size> makes letters smaller, 22 is the usual size.
+
+# The first level
+EXIT TO\nARCOLOGY\nMARKET\nCENTER = ВИХІД ДО\nТОРГОВОГО\nЦЕНТРУ\nАРКОЛОГІЇ
+TRAM TO\nCRYONICS\nINSTITUTE\n<-------- = ТРАМВАЙ\nДО КРІО-\nІНСТИТУТУ\n<--------
+NOW SERVING: = ЗАРАЗ НОМЕР:
+NOW SERVING:{number} = ЗАРАЗ НОМЕР: {number}
+
+# Belgrade
+VALVE {number}: CLOSED = ВЕНТИЛЬ {number}:\nЗАКРИТО
+OPENING: {seconds} = ВІДКРИВАЄТЬСЯ:\n{seconds}
+VALVE OPEN = ВЕНТИЛЬ\nВІДКРИТО
+ACCESS TO\nBIO-PROCESSING\nAVAILABLE FROM\nFOREMAN'S OFFICE\nPC = ДОСТУП ДО\nБІОПЕРЕРОБКИ\nЗ КОМП'ЮТЕРА\nВ КАБІНЕТІ\nБРИГАДИРА
+
+# Karabash
+TRAIN LEAVES IN: = <size=20>ДО ВІДПРАВЛЕННЯ:</size>
+OFFLINE = НЕ ПРАЦЮЄ
+ONLINE = ПРАЦЮЄ
+HALL OF THE\nUNBORN MOON\nCLOSED:\nPLEASE OPEN\nFROM FIRST\nFLOOR\nTERMINAL. = ЗАЛУ\nНЕНАРОДЖЕНОГО\nМІСЯЦЯ\nЗАЧИНЕНО:\nВІДЧИНІТЬ З\nТЕРМІНАЛА НА\n1-МУ ПОВЕРСІ.
+OPEN = ВІДЧИНЕНО
+ELEVATOR\nLOCKED:\nLIBRARY\nACCESS\nBY REFERRAL\nONLY. = ЛІФТ\nЗАБЛОКОВАНО:\nДОСТУП ДО\nБІБЛІОТЕКИ\nЛИШЕ ЗА\nНАПРАВЛЕННЯМ.
+OFFICE OF\nCAPTAIN\nTOMASZ:\nNO ENTRY = КАБІНЕТ\nКАПІТАНА\nТОМАША:\nВХІД\nЗАБОРОНЕНО
+PLEASE INSERT\nKEYCARD:\nHIGH LEVEL\nACCESS\nREQUIRED. = ВСТАВТЕ\nКЛЮЧ-КАРТКУ:\nПОТРІБЕН\nВИСОКИЙ РІВЕНЬ\nДОСТУПУ.
+PROCEED = ПРОХОДЬТЕ
+BRIDGE VALVE {number}: = <size=21>ВЕНТИЛЬ МОСТУ {number}:</size>
+RESERVOIR\nLEVELS:\nNORMAL = <size=20>РІВЕНЬ У\nРЕЗЕРВУАРІ:\nНОРМА</size>
+DRAINING = ЗЛИВ ВОДИ
+POWER LOW\nPLEASE\nRESTORE\nPOWER\nOR\nINPUT\nADMIN\nMODE = МАЛО СТРУМУ:\nВІДНОВІТЬ\nЖИВЛЕННЯ АБО\nУВІЙДІТЬ У\nРЕЖИМ АДМІНА.
+POWER RESTORED = ЖИВЛЕННЯ\nВІДНОВЛЕНО
+WARNING:\nNETWORK ERROR,\nSECURITY IN BLITZ MODE.\nPLEASE DISABLE BEFORE\nMAINTENACE. = УВАГА:\nПОМИЛКА МЕРЕЖІ,\nОХОРОНА В РЕЖИМІ\n«БЛІЦ». ВИМКНІТЬ ПЕРЕД\nОБСЛУГОВУВАННЯМ.
+PLEASE INPUT\nADMIN PASS\nTO SHUT OFF\nLIGHTING\nSYSTEM = ВВЕДІТЬ ПАРОЛЬ\nАДМІНА, ЩОБ\nВИМКНУТИ\nОСВІТЛЕННЯ

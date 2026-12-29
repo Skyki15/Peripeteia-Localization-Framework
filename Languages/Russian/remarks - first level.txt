@@ -26,6 +26,8 @@ I need some fuckin' coke. = Мне нужен кокс, блядь.
 Never seen you before, you one of us? = Что-то я тебя раньше не видел, ты из наших?
 I wouldn't go in. Boss is... I can't say anymore. = Лучше туда не заходи. Босс... больше я ничего не могу сказать.
 I'm telling you, leave. = Говорю тебе, уходи.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Лампочка какая-то? А? В подвале, в проекторной или как её там, такая здоровая машина зловещего вида.
+City's going to shit and cuckolds like Filemon are making it worse. = Город катится в жопу, а рогоносцы вроде Филемона делают только хуже.
 
 # Polish soldiers
 Mm? Anything wrong? = Мм? Что-то не так?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Ты ведь нездешняя, да?
 If you've got a crime to report talk to the lady at the back. = Если хочешь сообщить о преступлении, поговори с девушкой в глубине зала.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Весь день тут стою, но это лучше, чем патрулировать район Пропасти.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Слышал, коммуняки втащили на крышу башню от Т-72 и давай палить по тамошней станции.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Осторожнее у планетария, дамочка, мы его ещё не зачистили. Там всем заправляют субкультурщики.
 Move along, I'm not on break. = Проходи, у меня не перерыв.
 What do you want? You some kind of beggar? = Чего тебе? Попрошайка, что ли?
 Stop talking to me, I'm busy. = Хватит со мной болтать, я занят.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Добро пожаловать. Смиренно приглашаю тебя поиграть с крысами.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Очаровательны, правда? Как думаешь, из лягушачьей икры у тебя в лёгких кто-нибудь вылупится?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = О, это место? Просто милый маленький атриум. Мы приходим сюда лишь по особым случаям, для меня здесь как-то слишком по-американски.
+Hostilities are postponed until we discover who can SHRED the most. = Боевые действия откладываются, пока мы не выясним, кто ЖЖЁТ круче всех.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Заговаривай со мной снова и снова, спроси ещё раз, и я открою тебе тайну.

@@ -26,6 +26,8 @@ I need some fuckin' coke. = 他妈的，我得来点可卡因。
 Never seen you before, you one of us? = 没见过你啊，自己人？
 I wouldn't go in. Boss is... I can't say anymore. = 换我就不进去。老大他……我不能再说了。
 I'm telling you, leave. = 听我的，快走。
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = 什么灯泡？嗯？在地下室，投影仪室还是什么的，有台又大又凶的机器。
+City's going to shit and cuckolds like Filemon are making it worse. = 这城市正往粪坑里掉，菲莱蒙那种绿毛龟还在添乱。
 
 # Polish soldiers
 Mm? Anything wrong? = 嗯？出什么事了？
@@ -42,6 +44,7 @@ You're not from around here, are you? = 你不是本地人吧？
 If you've got a crime to report talk to the lady at the back. = 要报案的话，去找后面那位小姐。
 I've been standing here all day, but it beats being on patrol in the chasm district. = 我在这儿站了一整天，不过总比去裂谷区巡逻强。
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = 听说赤佬把一个T72炮塔拖上了屋顶，朝那边的火车站开炮。
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = 天文馆那边当心点，女士，我们还没清完场。现在是亚文化青年在那儿说了算。
 Move along, I'm not on break. = 走开，我还没到休息时间。
 What do you want? You some kind of beggar? = 你想干什么？要饭的？
 Stop talking to me, I'm busy. = 别跟我说话，我忙着呢。
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = 欢迎，谨此诚邀你来跟老鼠玩哦。
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = 很迷人吧？你说，蛙卵能不能在你肺里孵出来呀？
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = 哦，这地方呀？就是个可爱的小中庭啦。我们只有特别的日子才来，对我来说有点太美国了。
+Hostilities are postponed until we discover who can SHRED the most. = 敌对行动推迟，等弄清楚谁滑得最炸再说。
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = 反复跟我说话，再问一次，我就把秘密告诉你。

@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = La Torre Memorial: un 
 The Chasm: A battleground between towers long gone. = El Abismo: un campo de batalla entre torres desaparecidas hace mucho.
 Reclamation: (No Data, Error, error). = Recuperación: (Sin datos, Error, error).
 Outskirts: Trains on the periphery. = Las Afueras: trenes en la periferia.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Inventario demasiado lleno para viajar. Guarda objetos en tu alijo del sótano o suelta algunos.
 
 # Screens and signs in the levels
 BLOW IT UP = DETONAR
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = ADMIN. TORRE MEMORIAL
 CT Network: Ver 91 = Red CT: ver. 91
 WELCOME = BIENVENIDOS
 UNLOCK\nPEDWAY = ABRIR\nPASARELA
-ONLINE = EN LÍNEA
-DRAINING = VACIANDO
-PROCEED = ADELANTE
+ATTEMPTS\nREMAINING: = INTENTOS\n     RESTANTES:
 
 # Arena and testing ground
 Kills = Bajas
 Time Remaining = Tiempo restante
+Time: = Tiempo:
 Round = Ronda
-Toggle Menu = Abrir/cerrar menú
+Toggle Menu = Mostrar menú
 Arena Mode Toggle = Modo arena
 Neutral NPC Toggle = PNJ neutrales
 Skateboards: ON = Monopatines: SÍ
 Skateboards: OFF = Monopatines: NO
-Entity scale: {n} = Tamaño de personajes: {n}
-Entity scale = Tamaño de personajes
-Entity Sim-Speed: {n} = Velocidad de personajes: {n}
-Entity Sim-Speed = Velocidad de personajes
-Entity Lifetime: {n} = Permanencia de cuerpos: {n}
+Entity scale: {n} = Tamaño PNJ: {n}
+Entity scale = Tamaño PNJ
+Entity Sim-Speed: {n} = Velocidad PNJ: {n}
+Entity Sim-Speed = Velocidad PNJ
+Entity Lifetime: {n} = Cuerpos duran: {n}
+Spawnlife: = Cuerpos duran:
+Rats: {n} = Ratas: {n}
+Rats: = Ratas:
+Roaches: {n} = Cucarachas: {n}
+Roaches: = Cucarachas:
 
 # Crosshair: the names of the presets
 Default = Por defecto

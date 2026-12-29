@@ -1,0 +1,34 @@
+# Japanese: the signs and screens in the levels
+# These words are only for signs: there OPEN says how a door is, in the other files what to do with it.
+# \n ends a line. A screen has room for 8 lines of about 10 signs. TRAIN, BRIDGE VALVE, OFFLINE and ONLINE have to stay one line.
+# <size=19>text</size> makes letters smaller, 22 is the usual size.
+
+# The first level
+EXIT TO\nARCOLOGY\nMARKET\nCENTER = 出口：\nアーコロジー\nショッピング\nモール
+TRAM TO\nCRYONICS\nINSTITUTE\n<-------- = 冷凍保存\n研究所行き\nトラム\n<--------
+NOW SERVING: = ただいまの番号：
+NOW SERVING:{number} = ただいまの番号：{number}
+
+# Belgrade
+VALVE {number}: CLOSED = バルブ{number}：閉
+OPENING: {seconds} = 開栓中：{seconds}
+VALVE OPEN = バルブ：開
+ACCESS TO\nBIO-PROCESSING\nAVAILABLE FROM\nFOREMAN'S OFFICE\nPC = 生体処理区画は\n現場監督室の\nPCから\n解錠できます
+
+# Karabash
+TRAIN LEAVES IN: = 発車まで：
+OFFLINE = オフライン
+ONLINE = オンライン
+HALL OF THE\nUNBORN MOON\nCLOSED:\nPLEASE OPEN\nFROM FIRST\nFLOOR\nTERMINAL. = 生まれざる月の間\n閉鎖中：\n1階の端末から\n開けてください。
+OPEN = 開放中
+ELEVATOR\nLOCKED:\nLIBRARY\nACCESS\nBY REFERRAL\nONLY. = エレベーター\nロック中：\n図書館の利用は\n紹介制です。
+OFFICE OF\nCAPTAIN\nTOMASZ:\nNO ENTRY = トマシュ大尉\n執務室：\n立入禁止
+PLEASE INSERT\nKEYCARD:\nHIGH LEVEL\nACCESS\nREQUIRED. = キーカードを\n挿入してください：\n高レベルの\nアクセス権が\n必要です。
+PROCEED = お進みください
+BRIDGE VALVE {number}: = 橋のバルブ{number}：
+RESERVOIR\nLEVELS:\nNORMAL = 貯水池\n水位：\n正常
+DRAINING = 排水中
+POWER LOW\nPLEASE\nRESTORE\nPOWER\nOR\nINPUT\nADMIN\nMODE = 電力低下：\n電源を復旧するか\n管理者モードに\n入ってください。
+POWER RESTORED = 電源復旧
+WARNING:\nNETWORK ERROR,\nSECURITY IN BLITZ MODE.\nPLEASE DISABLE BEFORE\nMAINTENACE. = 警告：\nネットワークエラー、\n警備はブリッツモード中。\n保守作業の前に\n解除してください。
+PLEASE INPUT\nADMIN PASS\nTO SHUT OFF\nLIGHTING\nSYSTEM = 照明を消すには\n管理者\nパスワードを\n入力してください

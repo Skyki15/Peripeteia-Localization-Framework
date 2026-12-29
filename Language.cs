@@ -9,7 +9,7 @@ namespace LocalizationFramework;
 internal static class Language
 {
     public const string English = "English";
-    private const string NewTexts = "_new texts.txt", NameFile = "name.txt", FontFileName = "font.txt";
+    private const string NewTexts = "_new texts.txt", NameFile = "name.txt", FontFileName = "font.txt", SignsFile = "signs.txt";
     private const int MostNewTexts = 3000;
 
     public static readonly string Root = Path.Combine(Path.GetDirectoryName(typeof(Language).Assembly.Location) ?? ".", "Languages");
@@ -21,6 +21,12 @@ internal static class Language
 
     /// <summary>Null while the game stays English.</summary>
     public static Words Words { get; private set; }
+
+    /// <summary>
+    /// The words of the signs in the levels (the file "signs.txt"), apart from the others: on a sign "OPEN" says how a door is, in a
+    /// prompt what to do. Null while the game stays English.
+    /// </summary>
+    public static Words SignWords { get; private set; }
 
     /// <summary>The folder of the language in use. Null while the game stays English.</summary>
     public static string Folder { get; private set; }
@@ -57,7 +63,7 @@ internal static class Language
     public static void Load(string name)
     {
         SaveNewTexts();
-        Words = null;
+        Words = SignWords = null;
         Folder = NotesFont = null;
         Listed.Clear();
         if (name.Equals(English, StringComparison.OrdinalIgnoreCase))
@@ -72,12 +78,19 @@ internal static class Language
             var files = Directory.GetFiles(Folder, "*.txt").Where(f => Path.GetFileName(f).ToLowerInvariant() is not (NameFile or FontFileName))
                 .OrderBy(f => f, StringComparer.OrdinalIgnoreCase).ToArray();
             var words = new Words { Missing = AddNewText };
-            foreach (var file in files) words.Read(Path.GetFileName(file), File.ReadAllLines(file));
+            var signs = new Words(); // what is missing here is looked for in the others, which report it
+            foreach (var file in files)
+            {
+                var its = Path.GetFileName(file);
+                (its.Equals(SignsFile, StringComparison.OrdinalIgnoreCase) ? signs : words).Read(its, File.ReadAllLines(file));
+            }
             Words = words;
-            Plugin.L.LogInfo($"Language: {name}, {words.Count} texts and {words.PatternCount} lines with gaps from {files.Length} files" +
+            SignWords = signs;
+            Plugin.L.LogInfo($"Language: {name}, {words.Count} texts and {words.PatternCount} lines with gaps from {files.Length} files, {signs.Count + signs.PatternCount} texts for signs" +
                 (words.SpecialLetters.Count == 0 ? "" : ", special letters: " + string.Join(" ", words.SpecialLetters.OrderBy(c => c))));
-            foreach (var problem in words.Problems.Take(20)) Plugin.L.LogWarning(problem);
-            if (words.Problems.Count > 20) Plugin.L.LogWarning($"... and {words.Problems.Count - 20} more lines that can't be used");
+            var problems = signs.Problems.Concat(words.Problems).ToArray();
+            foreach (var problem in problems.Take(20)) Plugin.L.LogWarning(problem);
+            if (problems.Length > 20) Plugin.L.LogWarning($"... and {problems.Length - 20} more lines that can't be used");
         }
         catch (Exception e) when (e is IOException or UnauthorizedAccessException)
         {

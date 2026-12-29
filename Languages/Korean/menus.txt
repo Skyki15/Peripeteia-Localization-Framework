@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = 메모리얼 타워: �
 The Chasm: A battleground between towers long gone. = 협곡: 오래전에 사라진 탑들 사이의 전쟁터.
 Reclamation: (No Data, Error, error). = 수복지: (데이터 없음, 오류, 오류).
 Outskirts: Trains on the periphery. = 외곽: 변두리를 달리는 열차들.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = 인벤토리가 너무 꽉 차서 이동할 수 없습니다. 지하실 보관함에 물건을 넣거나 몇 개를 버리세요.
 
 # Screens and signs in the levels
 BLOW IT UP = 폭파
@@ -280,13 +281,12 @@ MEMORIAL TOWER ADMIN = 메모리얼 타워 관리 시스템
 CT Network: Ver 91 = CT 네트워크: 버전 91
 WELCOME = 환영합니다
 UNLOCK\nPEDWAY = 보행교\n잠금 해제
-ONLINE = 온라인
-DRAINING = 배수 중
-PROCEED = 통과하십시오
+ATTEMPTS\nREMAINING: = 남은 시도\n     횟수:
 
 # Arena and testing ground
 Kills = 처치 수
 Time Remaining = 남은 시간
+Time: = 시간:
 Round = 라운드
 Toggle Menu = 메뉴 열기/닫기
 Arena Mode Toggle = 투기장 모드 전환
@@ -295,9 +295,14 @@ Skateboards: ON = 스케이트보드: 켜짐
 Skateboards: OFF = 스케이트보드: 꺼짐
 Entity scale: {n} = 캐릭터 크기: {n}
 Entity scale = 캐릭터 크기
-Entity Sim-Speed: {n} = 캐릭터 시뮬레이션 속도: {n}
-Entity Sim-Speed = 캐릭터 시뮬레이션 속도
+Entity Sim-Speed: {n} = 캐릭터 속도: {n}
+Entity Sim-Speed = 캐릭터 속도
 Entity Lifetime: {n} = 시체 유지 시간: {n}
+Spawnlife: = 시체 유지 시간:
+Rats: {n} = 쥐: {n}
+Rats: = 쥐:
+Roaches: {n} = 바퀴벌레: {n}
+Roaches: = 바퀴벌레:
 
 # Crosshair: the names of the presets
 Default = 기본

@@ -26,6 +26,8 @@ I need some fuckin' coke. = Il me faut de la coke, putain.
 Never seen you before, you one of us? = Je t'ai jamais vue, t'es des nôtres ?
 I wouldn't go in. Boss is... I can't say anymore. = À ta place, j'entrerais pas. Le patron est... je peux pas en dire plus.
 I'm telling you, leave. = Je te dis de partir.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Une ampoule ? Hein ? Au sous-sol, dans la salle du projecteur, j'en sais rien, une grosse machine à l'air méchant.
+City's going to shit and cuckolds like Filemon are making it worse. = La ville part en couilles, et les cocus comme Filemon arrangent rien.
 
 # Polish soldiers
 Mm? Anything wrong? = Mm ? Y a un problème ?
@@ -42,6 +44,7 @@ You're not from around here, are you? = T'es pas d'ici, hein ?
 If you've got a crime to report talk to the lady at the back. = Si t'as un crime à signaler, vois ça avec la dame, au fond.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Je suis planté là toute la journée, mais ça vaut mieux que de patrouiller dans le quartier du Gouffre.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Il paraît que les cocos ont hissé une tourelle de T72 sur un toit et qu'ils se sont mis à tirer sur la station, là-bas.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Fais gaffe du côté du planétarium, ma p'tite dame, on l'a pas encore nettoyé. C'est les subculturels qui font la loi, là-bas.
 Move along, I'm not on break. = Circule, je suis pas en pause.
 What do you want? You some kind of beggar? = Qu'est-ce que tu veux ? T'es une mendiante ou quoi ?
 Stop talking to me, I'm busy. = Arrête de me parler, je suis occupé.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Bienvenue, je t'invite humblement à jouer avec des rats.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Charmants, non ? Tu crois que des œufs de grenouille pourraient éclore dans tes poumons ?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Oh, cet endroit ? Juste un charmant petit atrium. On n'y vient que pour les grandes occasions, c'est un peu trop américain pour moi.
+Hostilities are postponed until we discover who can SHRED the most. = Les hostilités sont reportées jusqu'à ce qu'on sache qui SHREDDE le mieux.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Parle-moi encore et encore, redemande, et je te dirai le secret.

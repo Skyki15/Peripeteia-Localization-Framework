@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = Wieża Pamięci: dziel
 The Chasm: A battleground between towers long gone. = Rozpadlina: pole bitwy między wieżami, których dawno już nie ma.
 Reclamation: (No Data, Error, error). = Odzysk: (Brak danych, Błąd, błąd).
 Outskirts: Trains on the periphery. = Obrzeża: pociągi na peryferiach.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Ekwipunek jest zbyt pełny, by podróżować. Schowaj coś w skrytce w piwnicy albo coś wyrzuć.
 
 # Screens and signs in the levels
 BLOW IT UP = WYSADŹ
@@ -280,13 +281,12 @@ MEMORIAL TOWER ADMIN = ADMIN WIEŻY PAMIĘCI
 CT Network: Ver 91 = Sieć CT: wer. 91
 WELCOME = WITAMY
 UNLOCK\nPEDWAY = ODBLOKUJ\nKŁADKI
-ONLINE = ONLINE
-DRAINING = OPRÓŻNIANIE
-PROCEED = DROGA WOLNA
+ATTEMPTS\nREMAINING: = POZOSTAŁE\n     PRÓBY:
 
 # Arena and testing ground
 Kills = Zabici
 Time Remaining = Pozostały czas
+Time: = Czas:
 Round = Runda
 Toggle Menu = Pokaż/ukryj menu
 Arena Mode Toggle = Tryb areny
@@ -297,7 +297,12 @@ Entity scale: {n} = Skala postaci: {n}
 Entity scale = Skala postaci
 Entity Sim-Speed: {n} = Tempo postaci: {n}
 Entity Sim-Speed = Tempo postaci
-Entity Lifetime: {n} = Ciała znikają po: {n}
+Entity Lifetime: {n} = Ciała znikają: {n}
+Spawnlife: = Ciała znikają:
+Rats: {n} = Szczury: {n}
+Rats: = Szczury:
+Roaches: {n} = Karaluchy: {n}
+Roaches: = Karaluchy:
 
 # Crosshair: the names of the presets
 Default = Domyślny

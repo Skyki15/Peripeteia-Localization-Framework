@@ -13,7 +13,7 @@ public class Plugin : BasePlugin
 {
     public const string Guid = "community.peripeteia.localizationframework";
     public const string Name = "Localization Framework";
-    public const string Version = "1.1.2";
+    public const string Version = "1.2.0";
 
     internal static ManualLogSource L;
     internal static ConfigEntry<string> Chosen;

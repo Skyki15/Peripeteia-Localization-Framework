@@ -26,6 +26,8 @@ I need some fuckin' coke. = Preciso de pó, caralho.
 Never seen you before, you one of us? = Nunca te vi por aqui, você é uma de nós?
 I wouldn't go in. Boss is... I can't say anymore. = Eu não entraria aí. O chefe está... Não posso falar mais nada.
 I'm telling you, leave. = Estou te avisando, vai embora.
+Some lightbulb? Eh? In the basement, projector room, whatever, big mean looking machine. = Uma lâmpada? Hein? No porão, na sala do projetor, sei lá, uma máquina enorme com cara de má.
+City's going to shit and cuckolds like Filemon are making it worse. = A cidade está indo pra merda, e cornos como o Filemon só pioram as coisas.
 
 # Polish soldiers
 Mm? Anything wrong? = Hm? Algum problema?
@@ -42,6 +44,7 @@ You're not from around here, are you? = Você não é daqui, é?
 If you've got a crime to report talk to the lady at the back. = Se tiver um crime para denunciar, fale com a moça lá no fundo.
 I've been standing here all day, but it beats being on patrol in the chasm district. = Estou em pé aqui o dia todo, mas é melhor do que patrulhar o distrito do Abismo.
 I heard that the commies towed a T72 turret onto a roof and started shooting at the train station there. = Ouvi dizer que os comunas rebocaram uma torre de T72 para cima de um telhado e começaram a atirar na estação de trem de lá.
+Careful around the Planetarium, lady, we haven't cleared it out yet. Subculturalists are running the show there. = Cuidado perto do planetário, moça, ainda não limpamos aquilo lá. Quem manda lá são os subculturalistas.
 Move along, I'm not on break. = Circulando, não estou no intervalo.
 What do you want? You some kind of beggar? = O que você quer? É mendiga, por acaso?
 Stop talking to me, I'm busy. = Pare de falar comigo, estou ocupado.
@@ -56,6 +59,7 @@ I've looked past the stars and stared at each constellation, in this infinite mo
 Welcome, I humbly invite you to play with rats. = Bem-vinda. Eu humildemente convido você a brincar com os ratos.
 Charming, aren't they? Do you think frog eggs could hatch in your lungs? = Encantadores, não são? Você acha que ovas de rã poderiam eclodir nos seus pulmões?
 Oh, this place? Just a little lovely atrium. We only visit it on special ocassions, it's a bit too American for me. = Ah, este lugar? Só um pequeno e adorável átrio. Só o visitamos em ocasiões especiais, é um pouco americano demais para mim.
+Hostilities are postponed until we discover who can SHRED the most. = As hostilidades estão adiadas até descobrirmos quem ARREBENTA mais.
 
 # Others
 Speak to me repeatedly, ask again, and I'll tell you the secret. = Fale comigo várias vezes, pergunte de novo, e eu lhe contarei o segredo.

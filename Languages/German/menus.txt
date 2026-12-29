@@ -273,6 +273,7 @@ Memorial Tower; a district of mysteries and corruption. = Gedenkturm: Ein Vierte
 The Chasm: A battleground between towers long gone. = Die Schlucht: Ein Schlachtfeld zwischen längst verfallenen Türmen.
 Reclamation: (No Data, Error, error). = Rückgewinnung: (Keine Daten, Fehler, Fehler).
 Outskirts: Trains on the periphery. = Stadtrand: Züge an der Peripherie.
+Inventory too full to travel. Store items in your basement stash or drop some to continue. = Inventar zu voll zum Reisen. Lagere etwas in deinem Versteck im Keller ein oder wirf etwas weg.
 
 # Screens and signs in the levels
 BLOW IT UP = SPRENGEN
@@ -280,24 +281,28 @@ MEMORIAL TOWER ADMIN = VERWALTUNG GEDENKTURM
 CT Network: Ver 91 = CT-Netzwerk: Vers. 91
 WELCOME = WILLKOMMEN
 UNLOCK\nPEDWAY = FUSSWEG\nENTRIEGELN
-ONLINE = ONLINE
-DRAINING = LÄUFT AB
-PROCEED = FORTFAHREN
+ATTEMPTS\nREMAINING: = ÜBRIGE\n     VERSUCHE:
 
 # Arena and testing ground
 Kills = Abschüsse
 Time Remaining = Restzeit
+Time: = Zeit:
 Round = Runde
 Toggle Menu = Menü umschalten
-Arena Mode Toggle = Arena-Modus umschalten
-Neutral NPC Toggle = Neutrale NPCs umschalten
+Arena Mode Toggle = Arena-Modus
+Neutral NPC Toggle = Neutrale NPCs
 Skateboards: ON = Skateboards: AN
 Skateboards: OFF = Skateboards: AUS
-Entity scale: {n} = Größe der Leute: {n}
-Entity scale = Größe der Leute
-Entity Sim-Speed: {n} = Tempo der Leute: {n}
-Entity Sim-Speed = Tempo der Leute
+Entity scale: {n} = NPC-Größe: {n}
+Entity scale = NPC-Größe
+Entity Sim-Speed: {n} = NPC-Tempo: {n}
+Entity Sim-Speed = NPC-Tempo
 Entity Lifetime: {n} = Lebensdauer: {n}
+Spawnlife: = Lebensdauer:
+Rats: {n} = Ratten: {n}
+Rats: = Ratten:
+Roaches: {n} = Kakerlaken: {n}
+Roaches: = Kakerlaken:
 
 # Crosshair: the names of the presets
 Default = Standard
