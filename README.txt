@@ -1,4 +1,4 @@
-LOCALIZATION FRAMEWORK 1.2.0
+LOCALIZATION FRAMEWORK 1.2.1
 
 Shows the texts of Peripeteia in another language. A language is a folder
 with text files, so anyone can translate without programming.
@@ -138,24 +138,29 @@ folder).
 
 CHANGELOG
 
-1.2.0  The signs and screens in the levels are translated too, like those at
-       the station and in the waterworks of the Outskirts. Translators find
-       them in signs.txt. Names that were still English are translated as
-       well: the club guards, dumpsters, pieces of broken crates and more.
+1.0.0 - First release: German, Polish, Ukrainian, Brazilian Portuguese,
+Russian, Japanese and Korean.
 
-1.1.3  Some people still spoke English, like the civilians in the Outskirts.
-       Also translated: locked doors, the attempts left in the hacking game,
-       the message about a full inventory. The arena menu in Ratical no
-       longer cuts off its numbers.
+1.1.0 - French, Italian, Spanish and Simplified Chinese.
 
-1.1.2  Notes can use any font file from the Fonts folder, without installing
-       it. A language can bring its own font for them.
+1.1.1 - New setting NotesFont: choose the font for Russian, Ukrainian and
+other notes the typewriter font lacks letters for, or keep a font you have
+put into the game's files yourself.
 
-1.1.1  New setting NotesFont: choose the font for Russian, Ukrainian and
-       other notes the typewriter font lacks letters for, or keep a font you
-       have put into the game's files yourself.
+1.1.2 - Notes can use any font file from the Fonts folder, without
+installing it. A language can bring its own font for them.
 
-1.1.0  French, Italian, Spanish and Simplified Chinese.
+1.1.3 - Some people still spoke English, like the civilians in the
+Outskirts.
+- Also translated: locked doors, the attempts left in the hacking game, the
+message about a full inventory.
+- The arena menu in Ratical no longer cuts off its numbers.
 
-1.0.0  First release: German, Polish, Ukrainian, Brazilian Portuguese,
-       Russian, Japanese and Korean.
+1.2.0 - The signs and screens in the levels are translated too, like those
+at the station and in the waterworks of the Outskirts. Translators find them
+in signs.txt.
+- Names that were still English are translated as well: the club guards,
+dumpsters, pieces of broken crates and more.
+
+1.2.1 - Conversations in custom maps (Map Importer) stay in the language
+their author wrote them in. Before, single sentences were translated.

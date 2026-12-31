@@ -8,6 +8,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using VIDE_Data;
 
 namespace LocalizationFramework;
 
@@ -16,7 +17,7 @@ namespace LocalizationFramework;
 /// translation, and right afterwards the English one is back. So the game's own code, which reads some of its texts back, and
 /// other mods, which look for English names, never notice.
 /// There are two exceptions: the dialogue box types a line letter by letter, so it gets the translated line from the start, and the
-/// signs in the levels keep their translation (see Signs).
+/// signs in the levels keep their translation (see Signs). Conversations in people's own maps aren't translated (see MapTalks).
 /// </summary>
 internal static class Patches
 {
@@ -24,8 +25,8 @@ internal static class Patches
 
     /// <summary>
     /// Text parts to leave alone (address and number of the object, because an address is used again later): the ones the dialogue
-    /// box types into, which hold half a translated line most of the time, the ones the player types into, like a save's name, and
-    /// the names of the languages next to their flags.
+    /// box types into, which hold half a translated line most of the time, the ones the player types into, like a save's name,
+    /// the names of the languages next to their flags, and conversations in people's own maps.
     /// </summary>
     private static readonly Dictionary<IntPtr, int> LeftAlone = new();
     /// <summary>Translated lines the dialogue box has got: a click to skip sends the same line through again.</summary>
@@ -56,14 +57,19 @@ internal static class Patches
         bool notes = TryPatch(AccessTools.Method(typeof(newspaper), nameof(newspaper.readobject)), null, Method(nameof(NotePost)));
         bool signs = TryPatch(AccessTools.PropertySetter(typeof(TextMesh), nameof(TextMesh.text)), Method(nameof(SignPre)), null);
         bool level = TryPatch(AccessTools.Method(typeof(SceneManager), nameof(SceneManager.Internal_SceneLoaded)), null, Method(nameof(LevelPost)));
-        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry} flag={flag} notes={notes} signs={signs} level={level}");
+        bool talks = TryPatch(AccessTools.Method(typeof(UIConversationPanel), nameof(UIConversationPanel.displayConversation)), Method(nameof(TalkPre)), null);
+        bool diary = TryPatch(AccessTools.Method(typeof(QuestLog), nameof(QuestLog.clickDialogItem)), Method(nameof(DiaryPre)), Method(nameof(DiaryPost)))
+            && TryPatch(AccessTools.Method(typeof(VD), nameof(VD.GetNodeData), new[] { typeof(string), typeof(int), typeof(bool) }), Method(nameof(DiaryLinePre)), null);
+        Plugin.L.LogInfo($"Hooks: text={text}/3 menu text={mesh} text size={size} dialogue={typing} chatter={chatter} text entry={entry} flag={flag} notes={notes} signs={signs} level={level} map talks={talks} in the diary={diary}");
     }
 
     /// <summary>This text part is never translated.</summary>
-    public static void LeaveAlone(Text text)
+    public static void LeaveAlone(Graphic text)
     {
         if (text is not null) LeftAlone[text.Pointer] = text.GetInstanceID();
     }
+
+    private static bool IsLeftAlone(Graphic text) => LeftAlone.TryGetValue(text.Pointer, out int id) && id == text.GetInstanceID();
 
     private static void MenuPost(MainMenu __instance) => FlagMenu.Tick(__instance);
 
@@ -102,7 +108,7 @@ internal static class Patches
         {
             bool asian = words.Asian;
             if (asian) AsianText.Prefer(__instance.m_FontData?.m_Font, words);
-            if (LeftAlone.TryGetValue(__instance.Pointer, out int id) && id == __instance.GetInstanceID()) return;
+            if (IsLeftAlone(__instance) || MapTalks.Shows(__instance)) return;
             var english = __instance.m_Text;
             var other = words.Of(english);
             if (other == null) return;
@@ -165,6 +171,7 @@ internal static class Patches
         long start = Stopwatch.GetTimestamp();
         try
         {
+            if (MapTalks.InDiary || IsLeftAlone(__instance)) return;
             var english = __instance.m_text;
             var other = words.Of(english);
             if (other == null) return;
@@ -186,7 +193,7 @@ internal static class Patches
     private static void SizePre(TMP_Text __instance, ref string __0)
     {
         var words = Language.Words;
-        if (words == null) return;
+        if (words == null || MapTalks.InDiary) return;
         try
         {
             var other = words.Of(__0);
@@ -197,12 +204,13 @@ internal static class Patches
 
     // ------------------------------------------------------------------ the dialogue box
 
-    private static void TypingPre(ref string __0)
+    private static void TypingPre(TextAnimation __instance, ref string __0)
     {
         var words = Language.Words;
         if (words == null || __0 == null || Given.Contains(__0)) return;
         try
         {
+            if (MapTalks.Types(__instance)) return;
             // The random chatter of people in the street is put together from pieces, no two lines are the same: not for the list.
             var other = _chatter ? words.Exactly(__0) : words.Of(__0);
             if (other == null) return;
@@ -227,6 +235,23 @@ internal static class Patches
     private static void ChatterPre() => _chatter = true;
     private static void ChatterPost() => _chatter = false;
 
+    // ------------------------------------------------------------------ conversations in people's own maps
+
+    private static void TalkPre(UIConversationPanel __instance)
+    {
+        try { MapTalks.Next(__instance); }
+        catch (Exception e) { Util.Warn("map talk", e); }
+    }
+
+    private static void DiaryPre() => MapTalks.DiaryStarts();
+    private static void DiaryLinePre(string __0) => MapTalks.DiaryFetches(__0);
+
+    private static void DiaryPost(QuestLog __instance)
+    {
+        try { MapTalks.DiaryEnds(__instance); }
+        catch (Exception e) { Util.Warn("map talk in the diary", e); }
+    }
+
     // ------------------------------------------------------------------ signs in the levels
 
     private static void SignPre(TextMesh __instance, ref string __0)
@@ -235,7 +260,11 @@ internal static class Patches
         catch (Exception e) { Util.Warn("sign", e); }
     }
 
-    private static void LevelPost() => Signs.Look(false);
+    private static void LevelPost()
+    {
+        MapTalks.Forget();
+        Signs.Look(false);
+    }
 
     // ------------------------------------------------------------------ what the player types
 
