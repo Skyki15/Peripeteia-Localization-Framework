@@ -10,7 +10,7 @@ Comes with German, French, Italian, Spanish, Polish, Ukrainian, Brazilian Portug
 
 ## Credits
 
-The language files contain the game's own texts. These belong to the developers of Peripeteia and are **not** covered by the MIT license.
+The language files contain the game's own texts. These belong to the developers of Peripeteia and are **not** covered by the CC BY 4.0 license.
 
 The letters added to the menus come from the font M PLUS 1p by The M+ Project Authors (SIL Open Font License, see the `Fonts` folder).
 
@@ -30,4 +30,4 @@ The game folder must have BepInEx installed and started once (for the `BepInEx\i
 
 ## License
 
-MIT (the code; for the rest see Credits)
+Copyright (c) 2026 SkyKi. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): you may use, change and share it, as long as you credit SkyKi, link the license and say what you changed. This covers the code; for the rest see Credits.
