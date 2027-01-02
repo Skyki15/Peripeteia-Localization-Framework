@@ -30,4 +30,4 @@ The game folder must have BepInEx installed and started once (for the `BepInEx\i
 
 ## License
 
-Copyright (c) 2026 SkyKi. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): you may use, change and share it, as long as you credit SkyKi, link the license and say what you changed. This covers the code; for the rest see Credits.
+Copyright (c) 2026 SkyKi. [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0): you may use, change and share it, as long as you credit SkyKi, link the license and say if you changed it. This covers the code; for the rest see Credits.
